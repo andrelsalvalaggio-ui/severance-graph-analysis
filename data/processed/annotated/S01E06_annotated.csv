@@ -1,0 +1,304 @@
+﻿season,episode,timestamp,speaker_raw,speaker_canonical,state,context,dialogue
+1,6,52.0,Graner,DougGraner,unsevered,inside_lumon,We ran the data from Kilmer’s head like you asked. We found the signature from the console they used to hack the chip.
+1,6,57.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Whose was it?
+1,6,59.0,Graner,DougGraner,unsevered,inside_lumon,Ours. I think it’s traceable to Reghabi.
+1,6,62.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Reghabi.
+1,6,64.0,Graner,DougGraner,unsevered,inside_lumon,She cracked reintegration. I’ll find her.
+1,6,92.0,Cobel,HarmonyCobel,unsevered,inside_lumon,“Tame in me the tempers four that I may serve thee evermore. Place in me the values nine that I may feel thy touch divine.”
+1,6,294.0,Irving,IrvingInnie,innie,inside_lumon,Can I come in?
+1,6,296.0,Burt,BurtGoodman,innie,inside_lumon,Yeah. Yeah.
+1,6,307.0,Irving,IrvingInnie,innie,inside_lumon,You found this?
+1,6,310.0,Burt,BurtGoodman,innie,inside_lumon,"A while back. I come here sometimes, just me. Now, I want to show it to you."
+1,6,325.0,Irving,IrvingInnie,innie,inside_lumon,It’s beautiful.
+1,6,329.0,Burt,BurtGoodman,innie,inside_lumon,It could be just for us. Our secret place.
+1,6,335.0,Irving,IrvingInnie,innie,inside_lumon,Finally.
+1,6,337.0,Irving,IrvingInnie,innie,inside_lumon,"What I mean to say is that your O&D colleagues are very nice, but they’re also…"
+1,6,343.0,Burt,BurtGoodman,innie,inside_lumon,Always around.
+1,6,353.0,Burt,BurtGoodman,innie,inside_lumon,Is this okay?
+1,6,358.0,Burt,BurtGoodman,innie,inside_lumon,"Irving, you know, the Lumon manual doesn’t say anything about lip-to-lip contact."
+1,6,365.0,Irving,IrvingInnie,innie,inside_lumon,"It does discourage romantic fraternization, though."
+1,6,370.0,Burt,BurtGoodman,innie,inside_lumon,This can’t be romantic then.
+1,6,374.0,Irving,IrvingInnie,innie,inside_lumon,No.
+1,6,377.0,Burt,BurtGoodman,innie,inside_lumon,Not romantic… at all?
+1,6,385.0,Irving,IrvingInnie,innie,inside_lumon,I’m truly sorry… I’m just not ready.
+1,6,394.0,Irving,IrvingInnie,innie,inside_lumon,I’m… I’m sorry.
+1,6,401.0,Burt,BurtGoodman,innie,inside_lumon,It’s fine.
+1,6,405.0,Burt,BurtGoodman,innie,inside_lumon,Just stay. Stay here with me.
+1,6,433.0,Devon,DevonHale,outie,outside_lumon,You did so good. Now we’re gonna go home and see if you’ll eat. Please.
+1,6,465.0,Devon,DevonHale,outie,outside_lumon,Looks like we both made it through.
+1,6,467.0,Gabby,GabbyArteta,outie,outside_lumon,"Oh, hello."
+1,6,470.0,Devon,DevonHale,outie,outside_lumon,Devon. From the retreat. I accosted you for your coffee.
+1,6,476.0,Devon,DevonHale,outie,outside_lumon,He’s beautiful. He looks like a William.
+1,6,480.0,Gabby,GabbyArteta,outie,outside_lumon,"His name’s Bradley, actually."
+1,6,484.0,Devon,DevonHale,outie,outside_lumon,Not William?
+1,6,486.0,Devon,DevonHale,outie,outside_lumon,You changed it?
+1,6,490.0,Gabby,GabbyArteta,outie,outside_lumon,"We must have, yeah."
+1,6,492.0,Angelo,AngeloArteta,outie,outside_lumon,Hi. Angelo Arteta.
+1,6,495.0,Devon,DevonHale,outie,outside_lumon,I’m Devon. Nice to meet you.
+1,6,497.0,Angelo,AngeloArteta,outie,outside_lumon,Congratulations there.
+1,6,499.0,Angelo,AngeloArteta,outie,outside_lumon,You two know each other?
+1,6,501.0,Devon,DevonHale,outie,outside_lumon,"Yeah, I was… We were… Met at the birthing cottages."
+1,6,506.0,Angelo,AngeloArteta,outie,outside_lumon,"Nice to meet you too, Devon."
+1,6,512.0,Devon,DevonHale,outie,outside_lumon,Wow-kazow.
+1,6,515.0,Angelo,AngeloArteta,outie,outside_lumon,We should go.
+1,6,518.0,Gabby,GabbyArteta,outie,outside_lumon,Bye. Bye.
+1,6,521.0,Devon,DevonHale,outie,outside_lumon,"Bye, Bradley."
+1,6,525.0,Angelo,AngeloArteta,outie,outside_lumon,"Declan, Kai, come on."
+1,6,528.0,Devon,DevonHale,outie,outside_lumon,What in the fuckity fuck?
+1,6,531.0,Devon,DevonHale,outie,outside_lumon,Sorry.
+1,6,535.0,Ricken (voiceover),RickenHale,outie,outside_lumon,"What does camaraderie mean? Most linguists agree it comes from the Latin “camera,” which means “a device used to take a photograph.” And of course, the best photographs are of groups of happy friends who love each other deeply."
+1,6,554.0,Ricken (voiceover),RickenHale,outie,outside_lumon,But I think camaraderie is more than smiling together in photos. It’s standing together in hard times. It’s recognizing a common struggle in another person and reaching out to offer them a loving hand.
+1,6,576.0,Irving,IrvingInnie,innie,inside_lumon,We should return to O&D immediately. All of us. Today.
+1,6,581.0,Dylan,DylanInnie,innie,inside_lumon,Someone’s eager to fraternize.
+1,6,583.0,Irving,IrvingInnie,innie,inside_lumon,Fraternization has nothing to do with it. This could be the start of us uniting the departments the way Kier always intended.
+1,6,590.0,Dylan,DylanInnie,innie,inside_lumon,Maybe his ghost can officiate your wedding.
+1,6,592.0,Irving,IrvingInnie,innie,inside_lumon,This is inappropriate workplace commentary. And I’m self-reporting you.
+1,6,595.0,Dylan,DylanInnie,innie,inside_lumon,You’re reporting me to yourself?
+1,6,598.0,Mark,MarkInnie,innie,inside_lumon,Okay. You said they were making things?
+1,6,600.0,Irving,IrvingInnie,innie,inside_lumon,"Yes, in some kind of machines. We didn’t ask what."
+1,6,602.0,Dylan,DylanInnie,innie,inside_lumon,It’s the clubs they murder those goats with.
+1,6,604.0,Helly,HellyR,innie,inside_lumon,Shut up.
+1,6,605.0,Helly,HellyR,innie,inside_lumon,I agree with Irving. O&D is the next piece of this.
+1,6,608.0,Helly,HellyR,innie,inside_lumon,"Now, once we’ve mapped the whole floor…"
+1,6,612.0,Helly,HellyR,innie,inside_lumon,Right.
+1,6,613.0,Helly,HellyR,innie,inside_lumon,What if we go on another “mental health walk”? Could be fun.
+1,6,619.0,Mark,MarkInnie,innie,inside_lumon,"What… I don’t know. I mean, we still have a lot of work to do, so…"
+1,6,624.0,Helly,HellyR,innie,inside_lumon,"Oh, right."
+1,6,627.0,Helly,HellyR,innie,inside_lumon,The work is mysterious and important.
+1,6,632.0,Mark,MarkInnie,innie,inside_lumon,That’s good. That sounds just like me.
+1,6,635.0,Helly,HellyR,innie,inside_lumon,I know.
+1,6,638.0,Helly,HellyR,innie,inside_lumon,"Back to work, slackers."
+1,6,644.0,Helly,HellyR,innie,inside_lumon,Praise Kier.
+1,6,647.0,Dylan,DylanInnie,innie,inside_lumon,Hey. Are you fraternizing too?
+1,6,650.0,Mark,MarkInnie,innie,inside_lumon,"What? No, I…"
+1,6,653.0,Mark,MarkInnie,innie,inside_lumon,I’m a leader who cares about his employees and takes their requests seriously.
+1,6,658.0,Dylan,DylanInnie,innie,inside_lumon,Really?
+1,6,660.0,Dylan,DylanInnie,innie,inside_lumon,Look at you all dewy mouthed.
+1,6,662.0,Dylan,DylanInnie,innie,inside_lumon,You never smile at me.
+1,6,664.0,Irving,IrvingInnie,innie,inside_lumon,You are sparing with the facial encouragements.
+1,6,668.0,Mark,MarkInnie,innie,inside_lumon,That’s ridiculous. I smile all the time.
+1,6,670.0,Milchick,SethMilchick,unsevered,inside_lumon,Hey there. What are you all talking about?
+1,6,675.0,Irving,IrvingInnie,innie,inside_lumon,Just…
+1,6,676.0,Mark,MarkInnie,innie,inside_lumon,We’re…
+1,6,678.0,Mark,MarkInnie,innie,inside_lumon,Discussing the…
+1,6,680.0,Mark,MarkInnie,innie,inside_lumon,Ms. Casey. Ms. Casey.
+1,6,684.0,Mark,MarkInnie,innie,inside_lumon,"Wait, where is she?"
+1,6,688.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"Part-time Innies may not be as socialized and sophisticated as yourself, but they still must be held accountable for their actions."
+1,6,698.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"Ms. Casey was told to supervise Helly, and she failed at that task."
+1,6,704.0,Mark,MarkInnie,innie,inside_lumon,"Because I snuck Helly out. I mean, if anyone should be in the break room, it’s me."
+1,6,711.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"Valiance. Not a core principle, but sweet."
+1,6,717.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Who won’t you go to the break room for?
+1,6,722.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"She’s just a wellness counselor, Mark."
+1,6,726.0,Mark,MarkInnie,innie,inside_lumon,"Yes, but she shouldn’t be punished."
+1,6,727.0,Mark,MarkInnie,innie,inside_lumon,"I mean, I thought Helly needed a walk. I mean, I’m allowed to do that."
+1,6,731.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Just a walk?
+1,6,733.0,Mark,MarkInnie,innie,inside_lumon,Yeah.
+1,6,740.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Or were you sniffing around other departments while your department falls woefully below quota?
+1,6,746.0,Mark,MarkInnie,innie,inside_lumon,She almost died.
+1,6,748.0,Cobel,HarmonyCobel,unsevered,inside_lumon,It’s not your job to play nursemaid to every new refiner.
+1,6,753.0,Mark,MarkInnie,innie,inside_lumon,"Okay, so what is my job?"
+1,6,756.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Are you really asking me that?
+1,6,759.0,Mark,MarkInnie,innie,inside_lumon,Yeah. What is it we actually do here?
+1,6,765.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"We serve Kier, you child!"
+1,6,768.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"And until you get that through your mildewed little brain and hit quota, MDR’s hallway privileges are hereby revoked. So get your little ass back to your desk and stay there until you’re told to move."
+1,6,792.0,Dylan,DylanInnie,innie,inside_lumon,Goddamn tragedy for the ages.
+1,6,794.0,Dylan,DylanInnie,innie,inside_lumon,MDR will mourn the “will-they-won’t-they” energy shared by Ms. Casey and myself.
+1,6,798.0,Helly,HellyR,innie,inside_lumon,"Oh, yeah?"
+1,6,799.0,Dylan,DylanInnie,innie,inside_lumon,And to think I wore this nice-ass shirt for her today.
+1,6,803.0,Helly,HellyR,innie,inside_lumon,"When you picked that shirt, you didn’t know she existed."
+1,6,805.0,Dylan,DylanInnie,innie,inside_lumon,"Well, maybe love transcends severance."
+1,6,808.0,Helly,HellyR,innie,inside_lumon,You think so?
+1,6,812.0,Dylan,DylanInnie,innie,inside_lumon,What about you and Mark?
+1,6,814.0,Helly,HellyR,innie,inside_lumon,What?
+1,6,815.0,Dylan,DylanInnie,innie,inside_lumon,You two enjoy sneaking off the other day? “Baby goats”?
+1,6,821.0,Helly,HellyR,innie,inside_lumon,Why are you saying it like that?
+1,6,825.0,Helly,HellyR,innie,inside_lumon,Are you implying that “baby goats” is code for sex with Mark S.?
+1,6,831.0,Helly,HellyR,innie,inside_lumon,Wow.
+1,6,833.0,Dylan,DylanInnie,innie,inside_lumon,Is “baby goats” code for sex with Mark S.?
+1,6,836.0,Helly,HellyR,innie,inside_lumon,"No, they were actual goats. Why would we call it that?"
+1,6,840.0,Dylan,DylanInnie,innie,inside_lumon,"Okay. Yeah, I believe you."
+1,6,842.0,Helly,HellyR,innie,inside_lumon,Mark.
+1,6,845.0,Dylan,DylanInnie,innie,inside_lumon,You find out what happened?
+1,6,847.0,Mark,MarkInnie,innie,inside_lumon,She’s in the break room.
+1,6,849.0,Helly,HellyR,innie,inside_lumon,Shit. Is that because of us?
+1,6,854.0,Mark,MarkInnie,innie,inside_lumon,"And we’re not allowed in the outer hallways anymore till we hit quota, so no more interdepartmental visits!"
+1,6,863.0,Dylan,DylanInnie,innie,inside_lumon,Are you serious?
+1,6,870.0,Irving,IrvingInnie,innie,inside_lumon,"I’m…I’m sorry, Mark. It’s… It’s my fault… That I’ve been setting a bad example as the senior-most refiner."
+1,6,888.0,Mark,MarkInnie,innie,inside_lumon,Which way did you say it was to O&D?
+1,6,913.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Milchick!
+1,6,915.0,Milchick,SethMilchick,unsevered,inside_lumon,I’m on it.
+1,6,950.0,Helly,HellyR,innie,inside_lumon,This is more people than I’ve ever seen.
+1,6,952.0,Mark,MarkInnie,innie,inside_lumon,Same.
+1,6,956.0,Burt,BurtGoodman,innie,inside_lumon,"It’s okay. I know change can be disorienting, but MDR is here now."
+1,6,967.0,Burt,BurtGoodman,innie,inside_lumon,"You are welcome here, much as I hope all of us will be welcome to visit you at your place of endeavors."
+1,6,974.0,Burt,BurtGoodman,innie,inside_lumon,Now go on. Surely you must have some questions for them.
+1,6,984.0,Elizabeth,Elizabeth,innie,inside_lumon,"So, it’s called Macrodata Refinement? What do you refine?"
+1,6,996.0,Irving,IrvingInnie,innie,inside_lumon,Is that a watering can?
+1,6,1000.0,Burt,BurtGoodman,innie,inside_lumon,We think it might be supplies for the executive wing upstairs.
+1,6,1005.0,Burt,BurtGoodman,innie,inside_lumon,"Then again, last week’s output had more of an aggressive feel."
+1,6,1009.0,Elizabeth,Elizabeth,innie,inside_lumon,The hatchets weren’t aggressive.
+1,6,1011.0,Helly,HellyR,innie,inside_lumon,Hatchets?
+1,6,1014.0,Mark,MarkInnie,innie,inside_lumon,We’ve been trying to figure out how it all fits together.
+1,6,1017.0,Mark,MarkInnie,innie,inside_lumon,"We found a department the opposite way from here that’s, well, raising baby goats."
+1,6,1026.0,Burt,BurtGoodman,innie,inside_lumon,Raising baby goats?
+1,6,1032.0,Burt,BurtGoodman,innie,inside_lumon,"There is a lot unknown to us as well, but we keep plugging along. It’s important work, obviously."
+1,6,1039.0,Irving,IrvingInnie,innie,inside_lumon,Everything we do here is important.
+1,6,1044.0,Helly,HellyR,innie,inside_lumon,It’s important because it actually is or because you’re saying it is?
+1,6,1050.0,Mark,MarkInnie,innie,inside_lumon,"Look, maybe we should work together on this."
+1,6,1055.0,Felicia,Felicia,innie,inside_lumon,"Together doing what, exactly?"
+1,6,1059.0,Mark,MarkInnie,innie,inside_lumon,"I don’t know. Finding out why there are goats. Or, you know, finding out how big this place is or how many of us there are."
+1,6,1074.0,Mark,MarkInnie,innie,inside_lumon,"I mean, why won’t they tell us what we’re doing here? What-What are they so afraid of?"
+1,6,1082.0,Mark,MarkInnie,innie,inside_lumon,If the Eagan philosophy is illumination above all…
+1,6,1086.0,Irving,IrvingInnie,innie,inside_lumon,Illumination beyond all. But yes.
+1,6,1090.0,Mark,MarkInnie,innie,inside_lumon,Then why doesn’t that include us?
+1,6,1093.0,Mark,MarkInnie,innie,inside_lumon,Why are we down here still working in the dark?
+1,6,1105.0,Dylan,DylanInnie,innie,inside_lumon,"That was poetic as shit, man."
+1,6,1107.0,Mark,MarkInnie,innie,inside_lumon,Thanks.
+1,6,1111.0,Burt,BurtGoodman,innie,inside_lumon,Mark is right.
+1,6,1112.0,Irving,IrvingInnie,innie,inside_lumon, He is?
+1,6,1114.0,Burt,BurtGoodman,innie,inside_lumon,"Irving, Kier would want us to feel the warm embrace of knowledge and truth. That way we could be true partners in his teachings."
+1,6,1124.0,Mark,MarkInnie,innie,inside_lumon,Exactly.
+1,6,1126.0,Burt,BurtGoodman,innie,inside_lumon,"I think, as the two department chiefs, Mark and I should make contact with this goat department, see what they know. And we can each bring one aide-de-camp."
+1,6,1164.0,Mark,MarkInnie,innie,inside_lumon,"We’re not children, Mr. Milchick. We didn’t do anything wrong."
+1,6,1190.0,Cobel (singing),HarmonyCobel,unsevered,inside_lumon,"Kier, chosen one, Kier."
+1,6,1227.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"I trusted you, and you abused that trust. Your inefficiency and free-range chicken roaming is ultimately your responsibility."
+1,6,1247.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Escort him to the break room.
+1,6,1322.0,Mark,MarkInnie,innie,inside_lumon,I’m sorry.
+1,6,1342.0,Alexa,Alexa,outie,outside_lumon,What happened to your hand?
+1,6,1346.0,Mark,MarkOutie,outie,outside_lumon,"Apparently, I jammed my hand at work replenishing a watercooler. Or at least that’s what they tell me."
+1,6,1352.0,Alexa,Alexa,outie,outside_lumon,Those jugs are very heavy.
+1,6,1354.0,Mark,MarkOutie,outie,outside_lumon,Indeed they are.
+1,6,1355.0,Waiter,Waiter,outie,outside_lumon,Another merlot?
+1,6,1356.0,Alexa,Alexa,outie,outside_lumon,"I’m fine, thanks."
+1,6,1358.0,Mark,MarkOutie,outie,outside_lumon,"I’m good with water, thank you."
+1,6,1362.0,Mark,MarkOutie,outie,outside_lumon,Have you seen the princess?
+1,6,1365.0,Alexa,Alexa,outie,outside_lumon,"No, not since her birth. But I did talk on the phone with your sister."
+1,6,1370.0,Alexa,Alexa,outie,outside_lumon,I don’t know how much she tells you about her…
+1,6,1372.0,Mark,MarkOutie,outie,outside_lumon,Latching difficulties?
+1,6,1374.0,Mark,MarkOutie,outie,outside_lumon,I-I’m aware. Maybe too aware. I don’t know.
+1,6,1376.0,Alexa,Alexa,outie,outside_lumon,"Well, she just wanted the names of some lactation consultants."
+1,6,1381.0,Mark,MarkOutie,outie,outside_lumon,"Well, it’s not something serious, is it?"
+1,6,1383.0,Alexa,Alexa,outie,outside_lumon,No. It’s very common.
+1,6,1385.0,Mark,MarkOutie,outie,outside_lumon,"Still, it’s probably good to get an expert opinion. I mean, from someone other than…"
+1,6,1389.0,Alexa,Alexa,outie,outside_lumon,Ricken? Yes.
+1,6,1393.0,Alexa,Alexa,outie,outside_lumon,Did you ever think about having kids?
+1,6,1398.0,Mark,MarkOutie,outie,outside_lumon,With Gemma?
+1,6,1400.0,Alexa,Alexa,outie,outside_lumon,Yes.
+1,6,1407.0,Mark,MarkOutie,outie,outside_lumon,"Yeah, we tried for a little while. It wasn’t really working."
+1,6,1412.0,Mark,MarkOutie,outie,outside_lumon,"We talked about adopting at one point, but…I don’t know. Then you think, “Okay, this is the life you’ve been given. And, um, that’s another life, and you don’t get that one. So do something with this.”"
+1,6,1430.0,Alexa,Alexa,outie,outside_lumon,That’s very healthy.
+1,6,1432.0,Mark,MarkOutie,outie,outside_lumon,"Well, it’s mostly stuff she said. She was very pragmatic. Always had a plan B."
+1,6,1442.0,Mark,MarkOutie,outie,outside_lumon,"You know, one time we were supposed to go on this camping trip and… Is it weird that I’m talking about her right now?"
+1,6,1448.0,Mark,MarkOutie,outie,outside_lumon,I feel like…
+1,6,1451.0,Mark,MarkOutie,outie,outside_lumon,"Yeah, but we’re on a date. I…"
+1,6,1454.0,Alexa,Alexa,outie,outside_lumon,I haven’t walked out on you yet.
+1,6,1463.0,Mark,MarkOutie,outie,outside_lumon,"You know, sometimes I think…she’d want me to get off my ass. And sometimes I think she’s not worried about me at all. She’s just pissed that she’s dead."
+1,6,1477.0,Mark,MarkOutie,outie,outside_lumon,"Sorry, I know this doesn’t totally make sense."
+1,6,1481.0,Alexa,Alexa,outie,outside_lumon,She’s a part of you. You know? You can’t just separate yourself…
+1,6,1486.0,Mark,MarkOutie,outie,outside_lumon,"Oh, no, but you can, Alexa."
+1,6,1490.0,Mark,MarkOutie,outie,outside_lumon,With this exciting new procedure.
+1,6,1492.0,Alexa,Alexa,outie,outside_lumon,Walked right into that.
+1,6,1540.0,Ricken,RickenHale,outie,outside_lumon,Love?
+1,6,1543.0,Ricken,RickenHale,outie,outside_lumon,She’s here.
+1,6,1549.0,Ricken,RickenHale,outie,outside_lumon,Careful. Watch your step. Right this way.
+1,6,1552.0,Cobel,MrsSelvig,unsevered,outside_lumon,Love it.
+1,6,1559.0,Ricken,RickenHale,outie,outside_lumon,Okay.
+1,6,1562.0,Cobel,MrsSelvig,unsevered,outside_lumon,You must be Devon.
+1,6,1564.0,Ricken,RickenHale,outie,outside_lumon,"Devon, this is Mrs. Selvig."
+1,6,1566.0,Devon,DevonHale,outie,outside_lumon,"Hi. Yeah, and you’re Mark’s neighbor. Thanks so much for meeting with us."
+1,6,1569.0,Cobel,MrsSelvig,unsevered,outside_lumon,"Oh, it’s a privilege. I went giddy when Mark mentioned you were looking for someone."
+1,6,1573.0,Ricken,RickenHale,outie,outside_lumon,So serendipitous.
+1,6,1576.0,Ricken,RickenHale,outie,outside_lumon,"The kelp worked, huh?"
+1,6,1578.0,Cobel,MrsSelvig,unsevered,outside_lumon,"And this must be little Eleanor. Hello, little Eleanor."
+1,6,1586.0,Cobel,MrsSelvig,unsevered,outside_lumon,"You had a vaginal birth, yes?"
+1,6,1588.0,Cobel,MrsSelvig,unsevered,outside_lumon,We should talk about different nursing positions.
+1,6,1590.0,Cobel,MrsSelvig,unsevered,outside_lumon,"Oh, and I brought you this. Shea butter salve for your nipples. It’s on the house."
+1,6,1597.0,Ricken,RickenHale,outie,outside_lumon,We are talking to a few candidates.
+1,6,1599.0,Devon,DevonHale,outie,outside_lumon,"Oh, here we go."
+1,6,1601.0,Devon,DevonHale,outie,outside_lumon,Sorry. Sorry.
+1,6,1603.0,Cobel,MrsSelvig,unsevered,outside_lumon,"Oh, no, don’t be sorry. That’s what babies do. May I?"
+1,6,1608.0,Devon,DevonHale,outie,outside_lumon,"Yeah, yeah."
+1,6,1612.0,Cobel,MrsSelvig,unsevered,outside_lumon,"Darling. There, there, there. Okay."
+1,6,1645.0,Dylan’s son,DylansSon,outie,outside_lumon,"…seventy hundred one, seventy hundred two, seventy hundred forty-three, seventy hundred forty-six, seventy hundred forty-eight…"
+1,6,1662.0,Milchick,SethMilchick,unsevered,otc_outside,Dylan. I’ve awoken you at home. I need to know where you put it.
+1,6,1668.0,Dylan,DylanInnie,innie,otc_outside,Where I put what?
+1,6,1670.0,Milchick,SethMilchick,unsevered,otc_outside,The ideographic card you took from O&D.
+1,6,1671.0,Milchick,SethMilchick,unsevered,otc_outside,I saw the footage of you taking it. Did you smuggle it out? Is it here?
+1,6,1675.0,Dylan,DylanInnie,innie,otc_outside,"Holy shit, is this my house?"
+1,6,1677.0,Milchick,SethMilchick,unsevered,otc_outside,"Dylan, listen. You have no idea how sensitive this information is. If someone paid you to smuggle out that card…"
+1,6,1684.0,Dylan,DylanInnie,innie,otc_outside,"No, no. I just… I put it in the bathroom. Second stall, behind the toilet."
+1,6,1688.0,Milchick,SethMilchick,unsevered,otc_outside,Thank you.
+1,6,1689.0,Dylan,DylanInnie,innie,otc_outside,I didn’t even know what it was.
+1,6,1690.0,Milchick,SethMilchick,unsevered,otc_outside,That’s fine too.
+1,6,1693.0,Dylan’s son,DylansSon,outie,outside_lumon,Daddy.
+1,6,1694.0,Dylan,DylanInnie,innie,otc_outside,Wh… What the fuck?
+1,6,1696.0,Milchick,SethMilchick,unsevered,otc_outside,We told you to count to a thousand and wait outside.
+1,6,1700.0,Dylan,DylanInnie,innie,otc_outside,Is that my kid?
+1,6,1702.0,Milchick,SethMilchick,unsevered,otc_outside,End it.
+1,6,1709.0,Dylan’s son,DylansSon,outie,outside_lumon,Daddy.
+1,6,1715.0,Dylan,DylanOutie,outie,outside_lumon,We good here?
+1,6,1717.0,Milchick,SethMilchick,unsevered,otc_outside,We’re good.
+1,6,1728.0,Mark,MarkOutie,outie,outside_lumon,"So, should we… We should probably call our cars."
+1,6,1735.0,Alexa,Alexa,outie,outside_lumon,Yeah.
+1,6,1742.0,Mark,MarkOutie,outie,outside_lumon,"Oh, wow. That’s June."
+1,6,1749.0,Mark,MarkOutie,outie,outside_lumon,"Hey, this is tonight. Like, right now. Should… Should we go to this, maybe?"
+1,6,1756.0,Alexa,Alexa,outie,outside_lumon,What is it?
+1,6,1758.0,Mark,MarkOutie,outie,outside_lumon,"Well, it’s this band. I… I kind of know one of them. If it’s lame, we’ll leave."
+1,6,1765.0,Alexa,Alexa,outie,outside_lumon,You mean if it isn’t as cool as we are.
+1,6,1769.0,Mark,MarkOutie,outie,outside_lumon,Exactly.
+1,6,1780.0,Mark,MarkOutie,outie,outside_lumon,I am feeling very old right now.
+1,6,1784.0,Alexa,Alexa,outie,outside_lumon,"No, you totally fit in. Don’t worry about it."
+1,6,1796.0,Mark,MarkOutie,outie,outside_lumon,"Hi. Two beers, please."
+1,6,1804.0,Mark,MarkOutie,outie,outside_lumon,Hello. Thank you.
+1,6,1811.0,Lead Singer,LeadSinger,outie,outside_lumon,"Hi. Who’s doing sound in this alleyway tonight? It’s terrible. All right, let’s get this over with."
+1,6,1830.0,Lead Singer (singing),LeadSinger,outie,outside_lumon,Summer rain As I work these days
+1,6,1843.0,Guy at Venue,GuyAtVenue,outie,outside_lumon,"No filming, you fuck."
+1,6,1844.0,Mark,MarkOutie,outie,outside_lumon,"Sure, thank you."
+1,6,1845.0,Lead Singer (singing),LeadSinger,outie,outside_lumon,You can make this all come true
+1,6,1866.0,June,JuneKilmer,outie,outside_lumon,"Fuck you, Lumon!"
+1,6,1873.0,Lead Singer (singing),LeadSinger,outie,outside_lumon,"Fuck you, Lumon You took my first love"
+1,6,1879.0,Mark (singing),MarkOutie,outie,outside_lumon,"Fuck you, Lumon."
+1,6,1882.0,Mark & Alexa (singing),MarkOutie,outie,outside_lumon,"I hate you, Lumon!"
+1,6,1885.0,Mark (singing),MarkOutie,outie,outside_lumon,"Fuck you, Lumon! I hate you, Lumon!"
+1,6,1889.0,Alexa,Alexa,outie,outside_lumon,What’s happening? This is depraved.
+1,6,1892.0,Mark,MarkOutie,outie,outside_lumon,"Hi. Hey, I’m…"
+1,6,1896.0,June,JuneKilmer,outie,outside_lumon,The guy from work.
+1,6,1901.0,Mark,MarkOutie,outie,outside_lumon,"How are you holding up? Sorry. This is my friend, Alexa. This is June."
+1,6,1913.0,Alexa,Alexa,outie,outside_lumon,Hey. You guys are really good.
+1,6,1916.0,June,JuneKilmer,outie,outside_lumon,Are we? I’m pretty sure we suck.
+1,6,1919.0,Mark,MarkOutie,outie,outside_lumon,"Well, that last song was great."
+1,6,1922.0,June,JuneKilmer,outie,outside_lumon,"Write what you know, right?"
+1,6,1926.0,Mark,MarkOutie,outie,outside_lumon,"Your dad would’ve really liked it, I bet."
+1,6,1929.0,June,JuneKilmer,outie,outside_lumon,Really?
+1,6,1931.0,June,JuneKilmer,outie,outside_lumon,How the fuck would you even know that?
+1,6,1933.0,Guy at Venue,GuyAtVenue,outie,outside_lumon,"Hey, fuck you, man."
+1,6,1939.0,Mark,MarkOutie,outie,outside_lumon,I think we’re gonna take off.
+1,6,1941.0,June,JuneKilmer,outie,outside_lumon,Yeah.
+1,6,1951.0,Mark,MarkOutie,outie,outside_lumon,So…She’s the daughter of someone I worked with. He died. And it’s… It’s been difficult to piece toge…
+1,6,1987.0,Graner,DougGraner,unsevered,inside_lumon,Harmony.
+1,6,1989.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Did you find her?
+1,6,1990.0,Graner,DougGraner,unsevered,inside_lumon,I got a tip from a campus cop at Ganz College. She… What the fuck are you wearing?
+1,6,1997.0,Cobel,HarmonyCobel,unsevered,inside_lumon,I was doing some private research.
+1,6,2001.0,Graner,DougGraner,unsevered,inside_lumon,What’s that a euphemism for?
+1,6,2004.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"Doug, I’ve had a day. And I’m still trying to figure out what part of this conversation couldn’t have happened on the phone."
+1,6,2014.0,Graner,DougGraner,unsevered,inside_lumon,Someone’s holed up in one of Ganz’s old lab buildings. The dean’s told security to look the other way. Probably is Reghabi.
+1,6,2022.0,Cobel,HarmonyCobel,unsevered,inside_lumon,It is her.
+1,6,2024.0,Graner,DougGraner,unsevered,inside_lumon,Wanna come with me and find out?
+1,6,2027.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"No, I do not. Let me know when you have her."
+1,6,2032.0,Graner,DougGraner,unsevered,inside_lumon,"Oh, maintenance is installing tonight. I think it’s a good call."
+1,6,2039.0,Graner,DougGraner,unsevered,inside_lumon,"So, you’re like a nurse or something?"
+1,6,2116.0,Mark,MarkOutie,outie,outside_lumon,Hello?
+1,6,2118.0,Reghabi,Reghabi,outie,outside_lumon,Who is this?
+1,6,2126.0,Mark,MarkOutie,outie,outside_lumon,A friend of Petey’s.
+1,6,2135.0,Mark,MarkOutie,outie,outside_lumon,Hello? Are… Are you there?
+1,6,2141.0,Reghabi,Reghabi,outie,outside_lumon,Is this Mark Scout?
+1,6,2148.0,Reghabi,Reghabi,outie,outside_lumon,What did he tell you before he died?
+1,6,2152.0,Mark,MarkOutie,outie,outside_lumon,Nothing.
+1,6,2153.0,Mark,MarkOutie,outie,outside_lumon,I just…I-I-I… I wanna…I wanna understand.
+1,6,2166.0,Reghabi,Reghabi,outie,outside_lumon,Can you meet me now?
+1,6,2288.0,Reghabi,Reghabi,outie,outside_lumon,Are you alone?
+1,6,2296.0,Mark,MarkOutie,outie,outside_lumon,"Yeah, it’s just me."
+1,6,2302.0,Mark,MarkOutie,outie,outside_lumon,I used to teach at this school.
+1,6,2304.0,Reghabi,Reghabi,outie,outside_lumon,I know.
+1,6,2309.0,Mark,MarkOutie,outie,outside_lumon,Who are you?
+1,6,2316.0,Reghabi,Reghabi,outie,outside_lumon,Come with me.

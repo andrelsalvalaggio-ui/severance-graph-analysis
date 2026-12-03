@@ -1,0 +1,390 @@
+﻿season,episode,timestamp,speaker_raw,speaker_canonical,state,context,dialogue
+1,3,17.0,Mark,MarkOutie,outie,outside_lumon,Petey?
+1,3,19.0,Petey,PeterKilmer,outie,outside_lumon,"Yeah, I’m good. I just slipped. You should invest in a bath mat, maybe."
+1,3,25.0,Mark,MarkOutie,outie,outside_lumon,"Yeah, okay. The robe is a gift from my brother-in-law. I’ve never worn it or anything. Sorry, it’s weird."
+1,3,34.0,Mark,MarkOutie,outie,outside_lumon,I have pillows. Do you need anything else?
+1,3,37.0,Petey,PeterKilmer,outie,outside_lumon,"Yeah, I want you to stop shitting on this awesome robe."
+1,3,41.0,Mark,MarkOutie,outie,outside_lumon,"Well, you can keep it."
+1,3,43.0,Petey,PeterKilmer,outie,outside_lumon,I will.
+1,3,44.0,Petey,PeterKilmer,outie,outside_lumon,Hey. Are you sure nobody can see in any of these transoms?
+1,3,49.0,Mark,MarkOutie,outie,outside_lumon,Yeah. And everything’s locked upstairs.
+1,3,53.0,Petey,PeterKilmer,outie,outside_lumon,Anybody live in that unit next door?
+1,3,56.0,Mark,MarkOutie,outie,outside_lumon,"No, it’s just Mrs. Selvig in the other direction. The neighborhood never really filled up, so it’s nice. Quiet."
+1,3,66.0,Petey,PeterKilmer,outie,outside_lumon,Fortress of solitude.
+1,3,68.0,Irving,IrvingInnie,innie,inside_lumon,"I still think an occasional mixer wouldn’t hurt anything. I checked, and it’s not expressly prohibited in the manual."
+1,3,75.0,Petey,PeterKilmer,outie,outside_lumon,"Yeah, I bet! Dude, I pressed Cobel for an all-floor mixer last quarter. She said you’ll get one when you earn it, whatever that means."
+1,3,82.0,Mark,MarkOutie,outie,outside_lumon,Cobel?
+1,3,88.0,Mark,MarkOutie,outie,outside_lumon,Petey? You okay?
+1,3,95.0,Petey,PeterKilmer,outie,outside_lumon,I’m sorry. Yeah. I just— I get disoriented. It’s temporary.
+1,3,107.0,Mark,MarkOutie,outie,outside_lumon,What’s Sunset Park?
+1,3,112.0,Petey,PeterKilmer,outie,outside_lumon,I don’t know.
+1,3,253.0,Petey,PeterKilmer,outie,outside_lumon,"It’s like having two different lives suddenly stitched together. But the relativity’s fucked. So, my first day at Lumon’s as far back as my fifth birthday."
+1,3,263.0,Petey,PeterKilmer,outie,outside_lumon,"And with two pasts, it blurs the present too. But they said it will get better."
+1,3,273.0,Mark,MarkOutie,outie,outside_lumon,Who’s “they”?
+1,3,277.0,Petey,PeterKilmer,outie,outside_lumon,“They” is a group of people that know severance is a blight on mankind. And they’re gonna do something about it.
+1,3,285.0,Mark,MarkOutie,outie,outside_lumon,The Whole Mind Collective?
+1,3,287.0,Petey,PeterKilmer,outie,outside_lumon,"The kids trolling for signatures downtown? No, not the fucking WMC. Someone else."
+1,3,295.0,Mark,MarkOutie,outie,outside_lumon,"All right. Well— So, what do you want from me?"
+1,3,305.0,Petey,PeterKilmer,outie,outside_lumon,Don’t you wanna know what you’re doing down there?
+1,3,312.0,Mark,MarkOutie,outie,outside_lumon,"Okay, look. You know, I’m not gonna unsever."
+1,3,316.0,Petey,PeterKilmer,outie,outside_lumon,"Well, I don’t want you to unsever because that’s not a word."
+1,3,320.0,Petey,PeterKilmer,outie,outside_lumon,Reintegration.
+1,3,323.0,Mark,MarkOutie,outie,outside_lumon,"You know, it hasn’t been a blight for me. It’s helped me."
+1,3,329.0,Petey,PeterKilmer,outie,outside_lumon,Okay. What if the cost of that help is that you’re murdering people eight hours a day and you don’t even know it?
+1,3,338.0,Mark,MarkOutie,outie,outside_lumon,"Well, am I?"
+1,3,342.0,Petey,PeterKilmer,outie,outside_lumon,"Look, I found a department. One they don’t tell us about. One where you don’t get to leave."
+1,3,351.0,Mark,MarkOutie,outie,outside_lumon,"Well, don’t none of us get to leave?"
+1,3,353.0,Petey,PeterKilmer,outie,outside_lumon,"No, I mean you really don’t get to leave. As in, they’re down there right now."
+1,3,358.0,Mark,MarkOutie,outie,outside_lumon,"Well, what? Like, chained up, or—"
+1,3,363.0,Mark,MarkOutie,outie,outside_lumon,What?
+1,3,369.0,Petey,PeterKilmer,outie,outside_lumon,I’m not gonna talk about it in here. I don’t know if the monitors are bugged. Or if Irving’s gonna walk in.
+1,3,385.0,Mark,MarkOutie,outie,outside_lumon,"Petey, we’re not at Lumon."
+1,3,394.0,Petey,PeterKilmer,outie,outside_lumon,Then where the fuck is June?
+1,3,407.0,Petey,PeterKilmer,outie,outside_lumon,"I’m sorry, Mark."
+1,3,418.0,Mark,MarkOutie,outie,outside_lumon,Who’s June?
+1,3,422.0,Petey,PeterKilmer,outie,outside_lumon,June is my daughter. Greatest kid on Earth and a hell of a guitar player.
+1,3,433.0,Petey,PeterKilmer,outie,outside_lumon,How happy are you that you asked me to stay here?
+1,3,466.0,Cobel,MrsSelvig,unsevered,outside_lumon,"Oh, Mark. Are you all right?"
+1,3,474.0,Steven,Steven,outie,outside_lumon,"But what do you say, Natalie, to the woman who became pregnant at work less than a month after her company went severed?"
+1,3,481.0,Natalie,Natalie,unsevered,inside_lumon,"Well, first, I’d suggest she reveal her identity if she wants an honest conversation"
+1,3,485.0,Natalie,Natalie,unsevered,inside_lumon,about her experience.
+1,3,491.0,Steven,Steven,outie,outside_lumon,"That, as I understand, is the preferred term among—"
+1,3,493.0,Natalie,Natalie,unsevered,inside_lumon,I think it’s exactly the condescending verbiage that I’d expect from a group trying to save people from their own choices.
+1,3,498.0,Steven,Steven,outie,outside_lumon,Choices? Did her insie have a—
+1,3,500.0,Natalie,Natalie,unsevered,inside_lumon,Insie? Where are you getting these terms?
+1,3,502.0,Steven,Steven,outie,outside_lumon,Fine. Call it someone who’s had their brain split in half—
+1,3,505.0,Natalie,Natalie,unsevered,inside_lumon,That has nothing to do with what we do at Lumon nor any severance procedure.
+1,3,509.0,Steven,Steven,outie,outside_lumon,I understand you don’t wanna answer my questions…
+1,3,511.0,Natalie,Natalie,unsevered,inside_lumon,I’m answering your questions.
+1,3,513.0,Steven,Steven,outie,outside_lumon,complicit in something totally immoral.
+1,3,521.0,Television (voice),Television,unsevered,media,Tell me it’s not true.
+1,3,524.0,Television (voice),Television,unsevered,media,"Well, I want to, but I can’t. See?"
+1,3,528.0,Weather Channel (voice),WeatherChannel,unsevered,media,"…continuing through the greater basin, probably into the afternoon, just as we predicted yesterday. The good news is, those clouds should dissipate somewhere over the Ganz area, leaving a clear, sunny day, for our friends in and around Kier. That said, the cold’s not letting up anywhere. And those roads are going to remain icy throughout the week and on into the weekend. So wherever you’re headed, please do commute with care."
+1,3,560.0,Mark,MarkOutie,outie,outside_lumon,"Petey. Wake up, Petey. Petey?"
+1,3,573.0,Petey,PeterKilmer,outie,outside_lumon,Hey.
+1,3,575.0,Mark,MarkOutie,outie,outside_lumon,It’s morning. You are in my basement.
+1,3,580.0,Petey,PeterKilmer,outie,outside_lumon,Right.
+1,3,581.0,Mark,MarkOutie,outie,outside_lumon,"So I’m going to work like you said. You can stay here if you want. I just wanna let you know, I’m not gonna reintegrate, you know?"
+1,3,597.0,Petey,PeterKilmer,outie,outside_lumon,Okay.
+1,3,599.0,Mark,MarkOutie,outie,outside_lumon,"I lost my wife a couple years ago in a car accident. This is— It’s helping me, you know?"
+1,3,606.0,Petey,PeterKilmer,outie,outside_lumon,"I’m sorry, Mark."
+1,3,610.0,Petey,PeterKilmer,outie,outside_lumon,At work…you’d come in sometimes with red eyes. We had a joke that you had an elevator allergy. There was even a song for it. But I always wondered.
+1,3,632.0,Petey,PeterKilmer,outie,outside_lumon,You carry the hurt with you. You feel it down there too. You just don’t know what it is.
+1,3,642.0,Mark,MarkOutie,outie,outside_lumon,Okay. Why don’t you grab whatever you want up in the fridge? I should be back around 6:00.
+1,3,664.0,Cobel,MrsSelvig,unsevered,outside_lumon,Hi!
+1,3,666.0,Mark,MarkOutie,outie,outside_lumon,Hey.
+1,3,670.0,Cobel,MrsSelvig,unsevered,outside_lumon,I’m just deicing my stoop.
+1,3,673.0,Mark,MarkOutie,outie,outside_lumon,No worries. Thanks again for the cookies.
+1,3,677.0,Cobel,MrsSelvig,unsevered,outside_lumon,I’ll bring by more!
+1,3,680.0,Mark,MarkOutie,outie,outside_lumon,Please.
+1,3,715.0,Judd,Judd,outie,outside_lumon,"Mr. Scout, how are you doing?"
+1,3,758.0,Helly,HellyR,innie,inside_lumon,I did a thing. I deleted the scary numbers.
+1,3,761.0,Mark,MarkInnie,innie,inside_lumon,When?
+1,3,762.0,Helly,HellyR,innie,inside_lumon,Yesterday. You were gone.
+1,3,765.0,Irving,IrvingInnie,innie,inside_lumon,"Oh, yeah. Dylan took over training in your stead to great success."
+1,3,769.0,Irving,IrvingInnie,innie,inside_lumon,"You look trim, Mark. I wonder if you were food poisoned."
+1,3,773.0,Dylan,DylanInnie,innie,inside_lumon,"Welcome back, boss. New photos come in?"
+1,3,775.0,Irving,IrvingInnie,innie,inside_lumon,"Oh, good. You can finally get rid of those old ones."
+1,3,782.0,Helly,HellyR,innie,inside_lumon,"You may as well skip it actually, ’cause I put in my resignation request."
+1,3,786.0,Mark,MarkInnie,innie,inside_lumon,You did submit it?
+1,3,789.0,Helly,HellyR,innie,inside_lumon,It’s good. It means you won’t get sent to the break room anymore.
+1,3,794.0,Milchick,SethMilchick,unsevered,inside_lumon,"Hello, Refiners."
+1,3,796.0,Irving,IrvingInnie,innie,inside_lumon,"Hello, Mr. Milchick."
+1,3,797.0,Milchick,SethMilchick,unsevered,inside_lumon,"Mark, I spoke to your Outie yesterday. He sounded just shattered not to be at work. But now that you’re here, care to read your first morning announcements as department head?"
+1,3,807.0,Mark,MarkInnie,innie,inside_lumon,Sure. Should be easier without me in the audience.
+1,3,814.0,Irving,IrvingInnie,innie,inside_lumon,Mark used to find it funny to interrupt Petey’s announcements. With gas having.
+1,3,820.0,Mark,MarkInnie,innie,inside_lumon,"Okay, quiet down, all. I’m Mark, your new announcements person. Just a couple things here."
+1,3,831.0,Dylan,DylanInnie,innie,inside_lumon,Why are you standing weird? Stand normal.
+1,3,835.0,Mark,MarkInnie,innie,inside_lumon,I’m— I’m standing great.
+1,3,837.0,Helly,HellyR,innie,inside_lumon,Are you uncomfortable? We could all look away?
+1,3,840.0,Mark,MarkInnie,innie,inside_lumon,"Okay, there’s been some garbage in the recycling. Please, everybody, don’t do that."
+1,3,848.0,Mark,MarkInnie,innie,inside_lumon,"As a reminder, Post-it Notes are not to be put on faces. They clog your Outie’s pores."
+1,3,855.0,Dylan,DylanInnie,innie,inside_lumon,"That one’s about me. I do this beloved character, Sticky Head."
+1,3,858.0,Mark,MarkInnie,innie,inside_lumon,"Also, please refrain from boasting about previously earned waffle parties?"
+1,3,862.0,Dylan,DylanInnie,innie,inside_lumon,Feeling attacked.
+1,3,865.0,Mark,MarkInnie,innie,inside_lumon,And lastly—
+1,3,871.0,Mark,MarkInnie,innie,inside_lumon,"Well, I’ve never seen a resignation request get such a quick turnaround."
+1,3,876.0,Helly,HellyR,innie,inside_lumon,Do I have to finish out the day or can I skip out now?
+1,3,884.0,Mark,MarkInnie,innie,inside_lumon,"Lastly, Helly’s resignation request…was denied."
+1,3,893.0,Helly,HellyR,innie,inside_lumon,"Yeah, no, that can’t be right. My Outie wouldn’t do that."
+1,3,901.0,Mark,MarkInnie,innie,inside_lumon,"You know, Petey used to say—"
+1,3,922.0,Ricken,RickenHale,outie,outside_lumon,"This is so fun. Shall I, you know, tiptoe up and sneak to the door?"
+1,3,930.0,Devon,DevonHale,outie,outside_lumon,"He’s at work, baby. It doesn’t matter."
+1,3,932.0,Devon,DevonHale,outie,outside_lumon,Because his car’s not here.
+1,3,934.0,Devon,DevonHale,outie,outside_lumon,Can you go do it? ’Cause I gotta pee.
+1,3,936.0,Ricken,RickenHale,outie,outside_lumon,Yes.
+1,3,951.0,Ricken,RickenHale,outie,outside_lumon,"Against the door, or to the side?"
+1,3,954.0,Devon,DevonHale,outie,outside_lumon,I think either’s really good.
+1,3,958.0,Ricken,RickenHale,outie,outside_lumon,Do you think he’ll be surprised?
+1,3,960.0,Ricken,RickenHale,outie,outside_lumon,"My babe, I’m gonna put it off to the side."
+1,3,963.0,Devon,DevonHale,outie,outside_lumon,Awesome.
+1,3,974.0,Ricken,RickenHale,outie,outside_lumon,Perfect.
+1,3,975.0,Ricken,RickenHale,outie,outside_lumon,"I mean, it’s perfect."
+1,3,984.0,Ricken,RickenHale,outie,outside_lumon,He’s gonna be so excited.
+1,3,985.0,Devon,DevonHale,outie,outside_lumon,Yeah.
+1,3,987.0,Devon,DevonHale,outie,outside_lumon,He’s not going to.
+1,3,1048.0,Mark,MarkOutie,outie,outside_lumon,Hey. What’s that? Sudoku?
+1,3,1051.0,Petey,PeterKilmer,outie,outside_lumon,It’s nothing.
+1,3,1053.0,Mark,MarkOutie,outie,outside_lumon,What were you drawing?
+1,3,1054.0,Petey,PeterKilmer,outie,outside_lumon,"You getting back to work, in cubist form."
+1,3,1056.0,Mark,MarkOutie,outie,outside_lumon,"Kay, two things. How do you know what cubist form is? And what the fuck are you wearing?"
+1,3,1065.0,Petey,PeterKilmer,outie,outside_lumon,"Oh, fuck."
+1,3,1135.0,Cobel,HarmonyCobel,unsevered,inside_lumon,No.
+1,3,1162.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Yes?
+1,3,1169.0,Cobel,HarmonyCobel,unsevered,inside_lumon,What did he tell her after the announcement?
+1,3,1184.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"No, it’s not so bad."
+1,3,1192.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Just mildly aggressive.
+1,3,1198.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Did you give her directed praise?
+1,3,1202.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Uh-huh. Uh-huh. I’m coming.
+1,3,1269.0,Mark,MarkInnie,innie,inside_lumon,"Hey, Helly?"
+1,3,1271.0,Helly,HellyR,innie,inside_lumon,Go away.
+1,3,1272.0,Mark,MarkInnie,innie,inside_lumon,Are you okay?
+1,3,1274.0,Mark,MarkInnie,innie,inside_lumon,"I mean, it’s been, like, 45 minutes."
+1,3,1281.0,Helly,HellyR,innie,inside_lumon,I’m using the bathroom.
+1,3,1283.0,Mark,MarkInnie,innie,inside_lumon,Okay. It’s just— It has been a while.
+1,3,1287.0,Helly,HellyR,innie,inside_lumon,"I’m fine, Mark."
+1,3,1290.0,Mark,MarkInnie,innie,inside_lumon,That’s— Okay?
+1,3,1293.0,Mark,MarkInnie,innie,inside_lumon,"I am going to come in, so get ready. Do the things you need to do ’cause I’m comin’ in."
+1,3,1298.0,Helly,HellyR,innie,inside_lumon,No!
+1,3,1299.0,Mark,MarkInnie,innie,inside_lumon,"Okay, here I come. I’m sorry."
+1,3,1301.0,Helly,HellyR,innie,inside_lumon,Do— Jesus.
+1,3,1306.0,Mark,MarkInnie,innie,inside_lumon,"Writing the note directly on your skin. Well, unfortunately, the detectors can pick up lettering anywhere."
+1,3,1311.0,Helly,HellyR,innie,inside_lumon,Does this look like lettering to you?
+1,3,1313.0,Mark,MarkInnie,innie,inside_lumon,"Well, if you put your arms together."
+1,3,1318.0,Mark,MarkInnie,innie,inside_lumon,"Not bad. I thought you were starting to, like, be okay here."
+1,3,1324.0,Helly,HellyR,innie,inside_lumon,"What, ’cause I did the numbers thing?"
+1,3,1326.0,Mark,MarkInnie,innie,inside_lumon,"Well, you got a win. You know, a lot of people find joy in that."
+1,3,1329.0,Helly,HellyR,innie,inside_lumon,It literally causes fear.
+1,3,1331.0,Mark,MarkInnie,innie,inside_lumon,That’s just one subset of numbers. The others are more comforting—
+1,3,1334.0,Helly,HellyR,innie,inside_lumon,"Mark, I don’t wanna work here with you. So don’t burst into the bathroom with your pathetic boss voice on and try to convince me that I do."
+1,3,1344.0,Mark,MarkInnie,innie,inside_lumon,"Okay, I’ll give you five minutes to scrub your arms."
+1,3,1346.0,Helly,HellyR,innie,inside_lumon,Or what?
+1,3,1349.0,Mark,MarkInnie,innie,inside_lumon,Do you want Graner to use the bad soap?
+1,3,1353.0,Helly,HellyR,innie,inside_lumon,There’s bad soap?
+1,3,1359.0,Helly,HellyR,innie,inside_lumon,"Thanks, boss. Yeah, I fucking love working here."
+1,3,1364.0,Irving,IrvingInnie,innie,inside_lumon,Mark.
+1,3,1365.0,Irving,IrvingInnie,innie,inside_lumon,I was listening at the door. I heard it all.
+1,3,1367.0,Mark,MarkInnie,innie,inside_lumon,Okay.
+1,3,1373.0,Mark,MarkInnie,innie,inside_lumon,It’s fine.
+1,3,1374.0,Irving,IrvingInnie,innie,inside_lumon,The loathing with which she spoke to you.
+1,3,1377.0,Mark,MarkInnie,innie,inside_lumon,"Well, acclimating takes time."
+1,3,1378.0,Irving,IrvingInnie,innie,inside_lumon,And guidance.
+1,3,1381.0,Mark,MarkInnie,innie,inside_lumon,"What’s on your mind, Irving?"
+1,3,1385.0,Irving,IrvingInnie,innie,inside_lumon,"Dylan was going on all yesterday about incentives, pencil erasers and waffle parties, as though that’s why we’re here. That’s not why we’re here. If it’s a deeper meaning she craves, she should see the Perpetuity Wing."
+1,3,1401.0,Mark,MarkInnie,innie,inside_lumon,She can read about all that stuff in the handbook.
+1,3,1403.0,Irving,IrvingInnie,innie,inside_lumon,You know it’s different to be there. To see it.
+1,3,1409.0,Mark,MarkInnie,innie,inside_lumon,"It just seems premature. I mean, that place is a lot."
+1,3,1411.0,Irving,IrvingInnie,innie,inside_lumon,Correct. That place is everything.
+1,3,1421.0,Milchick,SethMilchick,unsevered,inside_lumon,How’d the check go?
+1,3,1422.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"There was a package left at his door from someone. Open it, would you?"
+1,3,1429.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"Oh, God."
+1,3,1431.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Ricken. His fifth book.
+1,3,1437.0,Milchick,SethMilchick,unsevered,inside_lumon,“Chapter 12: On Learning to Be Emotionally Nude in Front of My Wife.”
+1,3,1441.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"Check it for messages, just to be safe."
+1,3,1444.0,Milchick,SethMilchick,unsevered,inside_lumon,Mark.
+1,3,1447.0,Milchick,SethMilchick,unsevered,inside_lumon,Can I help you?
+1,3,1449.0,Milchick,SethMilchick,unsevered,inside_lumon,Did you fill out an official request for supervisory interaction?
+1,3,1454.0,Mark,MarkInnie,innie,inside_lumon,"No, I—"
+1,3,1456.0,Mark,MarkInnie,innie,inside_lumon,Sorry. I can fill out the form.
+1,3,1459.0,Cobel,HarmonyCobel,unsevered,inside_lumon,What is it? Get the door.
+1,3,1468.0,Mark,MarkInnie,innie,inside_lumon,Irving thought we should take Helly to the Perpetuity Wing today.
+1,3,1471.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"Well, it’s a good thing I made Irving department chief."
+1,3,1474.0,Mark,MarkInnie,innie,inside_lumon,Sorry. I think I should take Helly and the team to the Perpetuity Wing.
+1,3,1480.0,Cobel,HarmonyCobel,unsevered,inside_lumon,And have you filled out a common-space reservation slip?
+1,3,1486.0,Mark,MarkInnie,innie,inside_lumon,"No, I—"
+1,3,1488.0,Mark,MarkInnie,innie,inside_lumon,"I’m sorry. I’ve just been— I don’t know. It’s been weird since Petey left. I mean, you know, he was— He set the tone."
+1,3,1502.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"If Petey were the tone-setter you’re lionizing him as, he’d still be here."
+1,3,1512.0,Mark,MarkInnie,innie,inside_lumon,What does that mean?
+1,3,1514.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Are you gonna make me throw my mug at you?
+1,3,1519.0,Mark,MarkInnie,innie,inside_lumon,I— Why would you—
+1,3,1522.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Get MDR to its numbers.
+1,3,1528.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Mark?
+1,3,1531.0,Cobel,HarmonyCobel,unsevered,inside_lumon,What I just did was something I knew that you could handle and grow from. It was very painful for me. I hope that you’ll let it help you.
+1,3,1550.0,Mark,MarkInnie,innie,inside_lumon,Open or closed?
+1,3,1558.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Both.
+1,3,1563.0,Mark,MarkInnie,innie,inside_lumon,I’ll just—
+1,3,1569.0,Dylan,DylanInnie,innie,inside_lumon,My delts are embarrassingly good today. My Outie does muscle shows for sure.
+1,3,1575.0,Irving,IrvingInnie,innie,inside_lumon,"If your Outie did muscle shows, you wouldn’t have to work here."
+1,3,1577.0,Dylan,DylanInnie,innie,inside_lumon,"I’m sorry, do you know how much muscle shows pay? No, none of us can know that."
+1,3,1581.0,Irving,IrvingInnie,innie,inside_lumon,"I imagine it’s a tiered system. Perhaps there are monetary prizes for gold, silver and bronze."
+1,3,1587.0,Dylan,DylanInnie,innie,inside_lumon,No. My guess is that they do it piecemeal per muscle. So…
+1,3,1591.0,Irving,IrvingInnie,innie,inside_lumon,"No, I don’t think so."
+1,3,1594.0,Dylan,DylanInnie,innie,inside_lumon,"Best ab, 20 bucks. Biceps are a little flashier, 75 bucks."
+1,3,1598.0,Irving,IrvingInnie,innie,inside_lumon,I would think lats carry a high value. They’re considered very attractive in muscle-building circles. And in society at large.
+1,3,1604.0,Dylan,DylanInnie,innie,inside_lumon,"Lats are bullshit, dude—"
+1,3,1606.0,Irving,IrvingInnie,innie,inside_lumon,The center of a good physique.
+1,3,1609.0,Irving,IrvingInnie,innie,inside_lumon,You’ve never noticed my lats?
+1,3,1611.0,Irving,IrvingInnie,innie,inside_lumon,You don’t understand why my posture’s ramrod straight. You see how…
+1,3,1624.0,Mark,MarkInnie,innie,inside_lumon,Thirsty?
+1,3,1629.0,Mark,MarkInnie,innie,inside_lumon,"Hey, just in case you find this relevant for some reason, the code detectors can read messages hidden inside the body as well. Also, when that happens, it’s Milchick’s job to extract the message from you. And when he asks how long ago you ingested it, I really can’t recommend honesty enough. It’s easier for you both if he knows which end to start from."
+1,3,1670.0,Mark,MarkInnie,innie,inside_lumon,Another good try though.
+1,3,1676.0,Mark,MarkInnie,innie,inside_lumon,Go shut down your workstation. We’re taking a trip.
+1,3,1678.0,Dylan,DylanInnie,innie,inside_lumon,The power is in your calves.
+1,3,1680.0,Irving,IrvingInnie,innie,inside_lumon,"…and it’s always been that way. I can tell you that right now, young boy."
+1,3,1685.0,Irving,IrvingInnie,innie,inside_lumon,All eight CEOs have been of the Eagan lineage. A line dating back to the founder.
+1,3,1689.0,Irving,IrvingInnie,innie,inside_lumon,"I have a mnemonic poem to help you remember their names. I authored it myself, and of course, it falls outside corporate canon, and it’s poetically imperfect, to be sure. There’s a slant rhyme in the second verse. of “Ambrose” to “ban those,” which was necessary to further the narrative, but regrettable."
+1,3,1706.0,Irving,IrvingInnie,innie,inside_lumon,Ambrose is sometimes unfairly maligned as a black sheep in the annals of the family.
+1,3,1710.0,Helly,HellyR,innie,inside_lumon,What’s this?
+1,3,1711.0,Irving,IrvingInnie,innie,inside_lumon,"And it certainly wasn’t my intent to slight him further,"
+1,3,1714.0,Irving,IrvingInnie,innie,inside_lumon,but I think you’ll find…
+1,3,1717.0,Dylan,DylanInnie,innie,inside_lumon,Hey. Eagan Bingo.
+1,3,1718.0,Mark,MarkInnie,innie,inside_lumon,"We shouldn’t, right? This—"
+1,3,1722.0,Helly,HellyR,innie,inside_lumon,"Hey, what the hell is Eagan Bingo?"
+1,3,1724.0,Dylan,DylanInnie,innie,inside_lumon,"It’s how you don’t die of boredom in the perpetuity wing. And come on, it’ll be an excellent opportunity for everyone except Irv to bond."
+1,3,1742.0,Mark,MarkInnie,innie,inside_lumon,Optics and Design.
+1,3,1744.0,Burt,BurtGoodman,innie,inside_lumon,Macrodata Refinement.
+1,3,1748.0,Irving,IrvingInnie,innie,inside_lumon,Burt.
+1,3,1749.0,Burt,BurtGoodman,innie,inside_lumon,Hi. I trust that your session was good.
+1,3,1753.0,Irving,IrvingInnie,innie,inside_lumon,"Great, very restorative."
+1,3,1755.0,Mark,MarkInnie,innie,inside_lumon,Wa— You two know each other?
+1,3,1756.0,Irving,IrvingInnie,innie,inside_lumon,"We were just admiring some Lumon artwork together, very briefly."
+1,3,1761.0,Burt,BurtGoodman,innie,inside_lumon,"Remember, we’ll have those new handbook totes soon."
+1,3,1764.0,Irving,IrvingInnie,innie,inside_lumon,So exciting.
+1,3,1765.0,Dylan,DylanInnie,innie,inside_lumon,Thanks for the tip. You got some business or are you just out for a fucking stroll?
+1,3,1768.0,Mark,MarkInnie,innie,inside_lumon,Dylan.
+1,3,1770.0,Dylan,DylanInnie,innie,inside_lumon,and I’m just wondering what you’re up to. It’s rare seeing you out of your hole.
+1,3,1774.0,Felicia,Felicia,innie,inside_lumon,Egg drop challenge in the Team-building Space. Tight department like us gotta keep our synergy up.
+1,3,1780.0,Dylan,DylanInnie,innie,inside_lumon,Egg drop challenge. You buy this fucking shit?
+1,3,1783.0,Felicia,Felicia,innie,inside_lumon,And what are you guys doing?
+1,3,1784.0,Mark,MarkInnie,innie,inside_lumon,"Perpetuity wing visit. This is Helly, our new refiner."
+1,3,1788.0,Irving,IrvingInnie,innie,inside_lumon,This is—
+1,3,1790.0,Burt,BurtGoodman,innie,inside_lumon,"Well, we should get back. Can’t leave the nest empty."
+1,3,1796.0,Mark,MarkInnie,innie,inside_lumon,"Good to see you, O&D."
+1,3,1800.0,Dylan,DylanInnie,innie,inside_lumon,Those eggs look like shit.
+1,3,1807.0,Mark,MarkInnie,innie,inside_lumon,"Irving, come on."
+1,3,1816.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Seth?
+1,3,1823.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Natalie.
+1,3,1824.0,Natalie,Natalie,unsevered,inside_lumon,"Harmony, hello."
+1,3,1827.0,Cobel,HarmonyCobel,unsevered,inside_lumon,I wasn’t expecting— Is this about Helena?
+1,3,1831.0,Natalie,Natalie,unsevered,inside_lumon,"No, this is about Peter Kilmer. And I should tell you that the Board is joining us."
+1,3,1863.0,Natalie,Natalie,unsevered,inside_lumon,The Board would like you to speak first.
+1,3,1865.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"Oh, yes. Of course."
+1,3,1867.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Salutations.
+1,3,1875.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"So, the search for Kilmer continues. I will say this. Not to be alarmist, but prior to his departure, there were some troubling signs of possible… reintegration."
+1,3,1907.0,Natalie,Natalie,unsevered,inside_lumon,"Okay. So, the Board is conveying pretty strongly that the severance procedure is provenly irreversible."
+1,3,1916.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Yes—
+1,3,1917.0,Natalie,Natalie,unsevered,inside_lumon,And that this knowledge should be a given for a person managing a severed floor.
+1,3,1921.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"Yes, of course."
+1,3,1922.0,Natalie,Natalie,unsevered,inside_lumon,"While, of course, getting MDR to their projected numbers by the quarterly deadline in three weeks."
+1,3,1927.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"Yes, of course. We are quickly rekindling our yield down here with our nimble new refiner."
+1,3,1935.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"And for what it’s worth, I’d like—"
+1,3,1941.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"Yes, okay. Thank you."
+1,3,1946.0,Cobel,HarmonyCobel,unsevered,inside_lumon,And may I ask—
+1,3,1954.0,Helly,HellyR,innie,inside_lumon,"There’s seriously a two-person department? Like, they only ever see each other?"
+1,3,1957.0,Irving,IrvingInnie,innie,inside_lumon,"For the most part. It’s lonely, I suspect."
+1,3,1961.0,Dylan,DylanInnie,innie,inside_lumon,And unnatural. Perverse.
+1,3,1963.0,Mark,MarkInnie,innie,inside_lumon,O&D is nice.
+1,3,1964.0,Dylan,DylanInnie,innie,inside_lumon,"No, they’re not. Nor do they share our values. Kier sorted the departments by virtue. Macrodats are clever and true, while O&D’s more cruelty-centered."
+1,3,1973.0,Helly,HellyR,innie,inside_lumon,How many departments are there?
+1,3,1974.0,Dylan,DylanInnie,innie,inside_lumon,Probably 30.
+1,3,1975.0,Irving,IrvingInnie,innie,inside_lumon,No one’s quite sure.
+1,3,1977.0,Dylan,DylanInnie,innie,inside_lumon,"O&D tried a violent coup on the others decades ago, and that’s why they reduced them down to two. And that’s why they keep us all so far apart now."
+1,3,1983.0,Irving,IrvingInnie,innie,inside_lumon,That’s an absolute fiction.
+1,3,1985.0,Helly,HellyR,innie,inside_lumon,Did they ever kill anyone?
+1,3,1986.0,Mark,MarkInnie,innie,inside_lumon,Nope. There was no coup. No one killed anyone.
+1,3,1989.0,Helly,HellyR,innie,inside_lumon,Then why don’t we ever hang out?
+1,3,1992.0,Mark,MarkInnie,innie,inside_lumon,"I mean, I’m 99% sure there was no coup."
+1,3,1997.0,Helly,HellyR,innie,inside_lumon,"If they come back and attack us, I think we should kill Mark."
+1,3,2000.0,Mark,MarkInnie,innie,inside_lumon,"Oh, yeah?"
+1,3,2001.0,Helly,HellyR,innie,inside_lumon,So they think we’re crazy with nothing to lose.
+1,3,2003.0,Dylan,DylanInnie,innie,inside_lumon,Smart. That’s smart.
+1,3,2005.0,Helly,HellyR,innie,inside_lumon,"Like, I’m imagining them rounding a corner, and we’re all blood-soaked, and I’m wearing your face, and they’re like, “Whose face is that?” And I’m like, “The last person who fucked with us.” And that’s just feeling like a really powerful image to me."
+1,3,2018.0,Mark,MarkInnie,innie,inside_lumon,Just— Seems like they’d recognize my face. Maybe if you wore it inside out?
+1,3,2033.0,Irving,IrvingInnie,innie,inside_lumon,We’re here.
+1,3,2050.0,Irving,IrvingInnie,innie,inside_lumon,"“Come now, children of my industry, and know the children of my blood.”"
+1,3,2059.0,Helly,HellyR,innie,inside_lumon,Whoa.
+1,3,2061.0,Irving,IrvingInnie,innie,inside_lumon,That’s Jame Eagan. Current CEO. Remarkable man.
+1,3,2068.0,Dylan,DylanInnie,innie,inside_lumon,Handsome too. See those brows?
+1,3,2094.0,Irving,IrvingInnie,innie,inside_lumon,All the center displays are for a past Eagan CEO. But the whole back part is Kier.
+1,3,2125.0,Kier Eagan (recording),KierEagan,unsevered,inside_lumon,"I know that death is near upon me, because people have begun to ask what I see as my life’s great achievement. They wish to know how they should remember me as I rot. In my life, I have identified four components, which I call tempers, from which are derived every human soul. Woe. Frolic. Dread. Malice. Each man’s character is defined by the precise ratio that resides in him. I walked into the cave of my own mind, and there I tamed them. Should you tame the tempers as I did mine, then the world shall become but your appendage. It is this great and consecrated power that I hope to pass on to all of you, my children."
+1,3,2192.0,Myrtle Eagan (recording),MyrtleEagan,unsevered,inside_lumon,"I think that to be an Eagan, either a true Eagan or anyone working in this Lumon family, what you are is the keeper of an ethos, a compact of values that we have long held as precious, and which I do believe will one day save this world. And that ethos goes all the way back through my blood…"
+1,3,2214.0,Mark,MarkInnie,innie,inside_lumon,"Look, you got one."
+1,3,2216.0,Myrtle Eagan (recording),MyrtleEagan,unsevered,inside_lumon,"to where we all started, with Kier."
+1,3,2218.0,Irving,IrvingInnie,innie,inside_lumon,It’s okay if you cry.
+1,3,2223.0,Irving,IrvingInnie,innie,inside_lumon,"She was five CEOs ago. They’d never had a woman before. And she told her father at age seven, she was going to be the first."
+1,3,2234.0,Myrtle Eagan (recording),MyrtleEagan,unsevered,inside_lumon,Vision. Verve.
+1,3,2236.0,Irving,IrvingInnie,innie,inside_lumon,Isn’t that lovely?
+1,3,2237.0,Helly,HellyR,innie,inside_lumon,It’s beautiful.
+1,3,2239.0,Helly,HellyR,innie,inside_lumon,It almost makes me wish I remembered my own childhood.
+1,3,2242.0,Myrtle Eagan (recording),MyrtleEagan,unsevered,inside_lumon,Nimbleness. Probity. Wiles.
+1,3,2248.0,Irving,IrvingInnie,innie,inside_lumon,"It’s an unnatural state for a person to have no history. History makes us someone. Gives us a context. A shape. But waking up on that table, I was shapeless. But then I learned that I work for a company that has been actively caring for mankind since 1866."
+1,3,2279.0,Irving,IrvingInnie,innie,inside_lumon,Look. Each of these is a real smile from someone on the outside. Someone Lumon Industries has helped. And they rotate these through. The true number of smiles may well be in the millions.
+1,3,2298.0,Helly,HellyR,innie,inside_lumon,"So what are we, like, a dental company?"
+1,3,2300.0,Irving,IrvingInnie,innie,inside_lumon,No. My point is you’re part of a history now.
+1,3,2304.0,Mark,MarkInnie,innie,inside_lumon,A noble one.
+1,3,2307.0,Dylan,DylanInnie,innie,inside_lumon,They update the mouth wall?
+1,3,2308.0,Irving,IrvingInnie,innie,inside_lumon,It’s not called the “mouth wall.”
+1,3,2311.0,Dylan,DylanInnie,innie,inside_lumon,"Damn, they took down the chick I like."
+1,3,2314.0,Dylan,DylanInnie,innie,inside_lumon,Are you guys ready to go?
+1,3,2318.0,Irving,IrvingInnie,innie,inside_lumon,She hasn’t even seen the Kier part yet.
+1,3,2324.0,Irving,IrvingInnie,innie,inside_lumon,Gerhardt.
+1,3,2340.0,Helly,HellyR,innie,inside_lumon,Jesus.
+1,3,2343.0,Helly,HellyR,innie,inside_lumon,It’s his house?
+1,3,2345.0,Irving,IrvingInnie,innie,inside_lumon,A perfect replica.
+1,3,2347.0,Mark,MarkInnie,innie,inside_lumon,"Pretty cool, huh?"
+1,3,2349.0,Helly,HellyR,innie,inside_lumon,"Yeah, pretty cool."
+1,3,2380.0,Irving,IrvingInnie,innie,inside_lumon,"The bedroom of Kier, just as he might have left it."
+1,3,2389.0,Helly,HellyR,innie,inside_lumon,"Well, this is thorough."
+1,3,2391.0,Dylan,DylanInnie,innie,inside_lumon,I hate this place. It smells like 19th century ass.
+1,3,2395.0,Irving,IrvingInnie,innie,inside_lumon,Stop treating this like some kind of beer party.
+1,3,2399.0,Dylan,DylanInnie,innie,inside_lumon,"That’s not fair. Up till now, I’ve been reverent as shit."
+1,3,2403.0,Irving,IrvingInnie,innie,inside_lumon,Mark.
+1,3,2406.0,Irving,IrvingInnie,innie,inside_lumon,Were you about to… bed sit?
+1,3,2410.0,Mark,MarkInnie,innie,inside_lumon,No. Nuh-uh.
+1,3,2415.0,Irving,IrvingInnie,innie,inside_lumon,"What’s that in your pocket, Mark?"
+1,3,2420.0,Mark,MarkInnie,innie,inside_lumon,I—
+1,3,2422.0,Irving,IrvingInnie,innie,inside_lumon,"Oh, God, Mark. Still?"
+1,3,2427.0,Mark,MarkInnie,innie,inside_lumon,It’s… for fun.
+1,3,2429.0,Irving,IrvingInnie,innie,inside_lumon,"It’s the Perpetuity Wing. It’s the Eagans. It’s the living soul of Lumon and everything she stands for, not a bingo match."
+1,3,2439.0,Mark,MarkInnie,innie,inside_lumon,"Look, Kier said, “Keep a merry humor ever in your heart.”"
+1,3,2444.0,Irving,IrvingInnie,innie,inside_lumon,"Did you give one to the trainee? Of course, you did. She’s starved for meaning here. So, of course, you’d pervert our founder’s message with jokes and impiety. That’s definitely what she needs from her department chief."
+1,3,2461.0,Mark,MarkInnie,innie,inside_lumon,"Hey, I didn’t want to be department chief. I didn’t ask for Petey to disappear and for—"
+1,3,2470.0,Mark,MarkInnie,innie,inside_lumon,Helly?
+1,3,2473.0,Dylan,DylanInnie,innie,inside_lumon,Uh-oh.
+1,3,2475.0,Mark,MarkInnie,innie,inside_lumon,Helly? Shit.
+1,3,2507.0,Mark,MarkInnie,innie,inside_lumon,Helly!
+1,3,2512.0,Milchick,SethMilchick,unsevered,inside_lumon,This is… Jesus.
+1,3,2535.0,Mark,MarkInnie,innie,inside_lumon,Helly!
+1,3,2550.0,Mark,MarkInnie,innie,inside_lumon,Helly!
+1,3,2556.0,Mark,MarkInnie,innie,inside_lumon,Helly!
+1,3,2560.0,Helly,HellyR,innie,inside_lumon,No!
+1,3,2563.0,Mark,MarkInnie,innie,inside_lumon,"Goddamn it, Helly."
+1,3,2577.0,Graner,DougGraner,unsevered,inside_lumon,"This way, please, Helly R."
+1,3,2619.0,Graner,DougGraner,unsevered,inside_lumon,On you go.
+1,3,2654.0,Milchick,SethMilchick,unsevered,inside_lumon,"I’m truly sorry to see you here, Helly. I hoped you’d just settle in. I know Mark’s been trying so hard to get you to feel happy."
+1,3,2683.0,Helly,HellyR,innie,inside_lumon,"Look, you seem like a smart person. But don’t you see how fucked up this is?"
+1,3,2689.0,Helly,HellyR,innie,inside_lumon,You can’t keep—
+1,3,2693.0,Milchick,SethMilchick,unsevered,inside_lumon,"Sit. Please. Hands on the table, please."
+1,3,2752.0,Milchick,SethMilchick,unsevered,inside_lumon,I’m bringing up the compunction statement for Helly R.
+1,3,2761.0,Helly,HellyR,innie,inside_lumon,What is this?
+1,3,2766.0,Milchick,SethMilchick,unsevered,inside_lumon,Read it.
+1,3,2770.0,Helly,HellyR,innie,inside_lumon,I don’t want to.
+1,3,2773.0,Milchick,SethMilchick,unsevered,inside_lumon,No. Do.
+1,3,2781.0,Helly,HellyR,innie,inside_lumon,"“Forgive me for the harm I have caused this world. None may atone for my actions but me, and only in me shall their stain live on. I am thankful to have been caught, my fall cut short by those with wizened hands. All I can be is sorry, and that is all I am.”"
+1,3,2805.0,Milchick,SethMilchick,unsevered,inside_lumon,I’m afraid you don’t mean it.
+1,3,2809.0,Helly,HellyR,innie,inside_lumon,Excuse me?
+1,3,2812.0,Milchick,SethMilchick,unsevered,inside_lumon,"Again, please."
+1,3,2816.0,Helly,HellyR,innie,inside_lumon,"“Forgive me for the harm I have caused this world. None may atone for my actions but me, and only in me shall their stain live on. I am thankful to have been caught, my fall cut short by those with wizened hands. All I can be is sorry, and that is all I am.”"
+1,3,2843.0,Milchick,SethMilchick,unsevered,inside_lumon,Again.
+1,3,2847.0,Helly,HellyR,innie,inside_lumon,Really?
+1,3,2853.0,Dylan,DylanInnie,innie,inside_lumon,Fun day. See you tomorrow.
+1,3,2859.0,Mark,MarkInnie,innie,inside_lumon,Yeah.
+1,3,2862.0,Dylan,DylanInnie,innie,inside_lumon,Do you want me to get these?
+1,3,2864.0,Mark,MarkInnie,innie,inside_lumon,"Yeah, go ahead."
+1,3,3002.0,Petey,PeterKilmer,outie,outside_lumon,I haven’t any tokens. I can’t eat with no tokens.
+1,3,3013.0,Petey,PeterKilmer,outie,outside_lumon,Hey! I need tokens so I can eat!
+1,3,3027.0,Checkout Girl,CheckoutGirl,outie,outside_lumon,"Oh, my God."
+1,3,3094.0,Mark,MarkOutie,outie,outside_lumon,Petey? Petey?
+1,3,3185.0,Cop 1 (voice),Cop,outie,outside_lumon,All right now. Take it slow.
+1,3,3191.0,Cop 2 (voice),Cop,outie,outside_lumon,Did you happen to see which direction he came from?
+1,3,3195.0,Cop 3 (voice),Cop,outie,outside_lumon,I’m just gonna grab the stretcher. I’ll be right back.
+1,3,3198.0,Cop 4 (voice),Cop,outie,outside_lumon,Can you get an ID on this guy?
+1,3,3203.0,BYSTANDER (voice),Bystander,outie,outside_lumon,I guess he’s from nearby. He came in with a robe on. That was it.
+1,3,3218.0,Cop 3 (voice),Cop,outie,outside_lumon,He’s down. He’s down.
+1,3,3219.0,Cop 1 (voice),Cop,outie,outside_lumon,"Sir. Sir, sir, sir. Can you hear me?"
+1,3,3222.0,Cop 2 (voice),Cop,outie,outside_lumon,You got that? Just stand back.
+1,3,3223.0,Cop 2 (voice),Cop,outie,outside_lumon,"Yeah, dispatch, I got a 10-53 at a convenience store on 42nd."
+1,3,3228.0,Cop 2 (voice),Cop,outie,outside_lumon,"Call that in, please."
+1,3,3231.0,Cop 3 (voice),Cop,outie,outside_lumon,Is he breathing?
+1,3,3233.0,Cop 3 (voice),Cop,outie,outside_lumon,"Yeah, yeah, yeah. Give me the bpm."
+1,3,3236.0,Cop 2 (voice),Cop,outie,outside_lumon,You okay? You okay?

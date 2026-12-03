@@ -1,0 +1,1483 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE SEVERED FLOOR -2A | Mapa de Interações Lumon</title>
+  <style>
+    :root {
+      --bg-app: #142219;
+      --bg-panel: #1b2d22;
+      --bg-panel-elevated: #23382b;
+      --lumon-sage: #7ea885;
+      --lumon-sage-light: #93ba99;
+      --ink-light: #f1f6f2;
+      --ink-muted: #b6cab9;
+      --ink-dark: #102016;
+      --accent-teal: #5eead4;
+      --net-pos: #2a9d8f;
+      --net-neu: #cbd5e1;
+      --net-neg: #e63946;
+      --focus-ring: #fde047;
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 14px;
+      --font-sans: "Segoe UI", "Trebuchet MS", system-ui, -apple-system, sans-serif;
+      --font-display: "Eurostile", "Bank Gothic", "Bahnschrift", "Segoe UI", sans-serif;
+      --font-mono: ui-monospace, "Cascadia Code", "Consolas", monospace;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      block-size: 100%;
+      background-color: var(--bg-app);
+      color: var(--ink-light);
+      font-family: var(--font-sans);
+      line-height: 1.45;
+    }
+
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important;
+      clip-path: inset(50%) !important;
+      overflow: hidden !important;
+      width: 1px !important;
+      height: 1px !important;
+      margin: -1px !important;
+      padding: 0 !important;
+      border: 0 !important;
+      white-space: nowrap !important;
+    }
+
+    .skip-link {
+      position: fixed;
+      inset-block-start: 0.75rem;
+      inset-inline-start: 0.75rem;
+      z-index: 200;
+      padding: 0.6rem 1rem;
+      border-radius: var(--radius-sm);
+      background: var(--focus-ring);
+      color: var(--ink-dark);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    :where(a:any-link, button, input, [tabindex="0"]):focus-visible {
+      outline: 3px solid var(--focus-ring);
+      outline-offset: 2px;
+    }
+
+    .app-shell {
+      display: grid;
+      grid-template-rows: auto 1fr;
+      grid-template-columns: 1fr;
+      grid-template-areas:
+        "header"
+        "main";
+      block-size: 100dvb;
+      min-block-size: 520px;
+      overflow: clip;
+    }
+
+    .topbar {
+      grid-area: header;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.65rem 1rem;
+      padding: 0.65rem 1.1rem;
+      background: var(--bg-panel);
+      border-block-end: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      min-inline-size: 0;
+    }
+
+    .brand-logo {
+      display: block;
+      inline-size: 52px;
+      block-size: 24px;
+      flex-shrink: 0;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: clamp(0.95rem, 1.5vw, 1.18rem);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .brand-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.15rem 0.5rem;
+      border-radius: 999px;
+      background: rgba(126, 168, 133, 0.22);
+      border: 1px solid rgba(147, 186, 153, 0.45);
+      color: var(--lumon-sage-light);
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .search-box {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      flex: 1 1 220px;
+      max-inline-size: 320px;
+      min-inline-size: 0;
+    }
+
+    .search-box input {
+      inline-size: 100%;
+      min-block-size: 36px;
+      padding: 0.35rem 0.7rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: var(--bg-app);
+      color: var(--ink-light);
+      font: inherit;
+      font-size: 0.88rem;
+    }
+
+    .search-box input::placeholder {
+      color: var(--ink-muted);
+      opacity: 0.75;
+    }
+
+    .toolbar-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem;
+      margin-inline-start: auto;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.38rem;
+      min-inline-size: 36px;
+      min-block-size: 36px;
+      padding: 0.35rem 0.75rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: var(--bg-panel-elevated);
+      color: var(--ink-light);
+      font: inherit;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+    }
+
+    .btn:hover {
+      background: #2c4736;
+      border-color: rgba(255, 255, 255, 0.36);
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn[aria-pressed="true"] {
+      background: var(--lumon-sage);
+      color: var(--ink-dark);
+      border-color: #d6ead9;
+    }
+
+    .btn-ghost {
+      background: transparent;
+    }
+
+    .map-stage-wrap {
+      grid-area: main;
+      position: relative;
+      display: grid;
+      place-items: stretch;
+      background: radial-gradient(circle at 35% 30%, #243b2c 0%, #111d16 100%);
+      overflow: clip;
+      min-inline-size: 0;
+      min-block-size: 0;
+    }
+
+    .map-viewport {
+      position: relative;
+      inline-size: 100%;
+      block-size: 100%;
+      overflow: clip;
+      touch-action: none;
+      cursor: grab;
+      user-select: none;
+    }
+
+    .map-viewport.is-panning {
+      cursor: grabbing;
+    }
+
+    .map-transform-layer {
+      inline-size: 100%;
+      block-size: 100%;
+      display: grid;
+      place-items: center;
+      padding: 0.85rem;
+      transform-origin: 0 0;
+      will-change: transform;
+    }
+
+    .severed-svg {
+      display: block;
+      inline-size: min(100%, 1340px);
+      block-size: auto;
+      max-block-size: 100%;
+      aspect-ratio: 1200 / 780;
+      filter: drop-shadow(0 22px 48px rgba(0, 0, 0, 0.52));
+    }
+
+    .zoom-hud {
+      position: absolute;
+      inset-block-end: 1rem;
+      inset-inline-start: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.35rem;
+      border-radius: var(--radius-md);
+      background: rgba(16, 32, 22, 0.88);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(8px);
+      z-index: 15;
+    }
+
+    .zoom-readout {
+      min-inline-size: 3.3rem;
+      text-align: center;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+    }
+
+    /* Environment detail modal contents */
+    .env-subtitle {
+      margin: 0 0 0.85rem 0;
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+    }
+
+    .env-hero {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.7rem 0.85rem;
+      margin-block-end: 0.85rem;
+      border-radius: var(--radius-sm);
+      background: rgba(12, 22, 16, 0.72);
+      border: 1px solid rgba(94, 234, 212, 0.28);
+    }
+
+    .env-total {
+      font-family: var(--font-mono);
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: var(--accent-teal);
+      line-height: 1.1;
+    }
+
+    .env-share {
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+    }
+
+    .env-desc {
+      margin: 0 0 0.85rem 0;
+      font-size: 0.9rem;
+      color: #d9e6dc;
+    }
+
+    .env-stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.45rem;
+      margin-block-end: 0.55rem;
+    }
+
+    .env-stat {
+      background: rgba(12, 22, 16, 0.68);
+      border-radius: var(--radius-sm);
+      padding: 0.45rem 0.5rem;
+      text-align: center;
+    }
+
+    .env-stat strong {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 1.05rem;
+      color: var(--ink-light);
+    }
+
+    .env-stat span {
+      font-size: 0.7rem;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+    }
+
+    .polarity-bar {
+      display: flex;
+      block-size: 8px;
+      border-radius: 999px;
+      overflow: clip;
+      background: rgba(255, 255, 255, 0.08);
+      margin-block: 0.35rem 0.85rem;
+    }
+
+    .pol-pos { background: var(--net-pos); flex: var(--pos, 0); }
+    .pol-neu { background: var(--net-neu); flex: var(--neu, 0); }
+    .pol-neg { background: var(--net-neg); flex: var(--neg, 0); }
+
+    .env-chars-heading {
+      margin: 0 0 0.45rem 0;
+      font-size: 0.82rem;
+      color: var(--lumon-sage-light);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .env-chars-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .env-chip {
+      padding: 0.22rem 0.56rem;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.07);
+      color: var(--ink-light);
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+
+    /* Interactive SVG styles */
+    .svg-hotspot {
+      cursor: pointer;
+      transition: opacity 0.18s ease, filter 0.18s ease;
+    }
+
+    .svg-hotspot:focus-visible {
+      outline: none;
+    }
+
+    .svg-hotspot:focus-visible .hotspot-focus {
+      opacity: 1;
+    }
+
+    .hotspot-focus {
+      opacity: 0;
+      fill: none;
+      stroke: var(--focus-ring);
+      stroke-width: 3;
+      stroke-dasharray: 5 3;
+      pointer-events: none;
+    }
+
+    .net-bubble .bubble-ring {
+      opacity: 0;
+      fill: none;
+      stroke: var(--focus-ring);
+      stroke-width: 3;
+      transition: opacity 0.15s ease;
+      pointer-events: none;
+    }
+
+    .net-bubble:hover .bubble-ring,
+    .net-bubble.is-selected .bubble-ring,
+    .net-bubble:focus-visible .bubble-ring {
+      opacity: 1;
+    }
+
+    .net-bubble .bubble-count {
+      opacity: 0;
+      transition: opacity 0.15s ease;
+      pointer-events: none;
+    }
+
+    .show-all-numbers .net-bubble .bubble-count,
+    .net-bubble.is-selected .bubble-count,
+    .net-bubble:hover .bubble-count {
+      opacity: 1;
+    }
+
+    .net-bubble .bubble-label {
+      transition: opacity 0.15s ease;
+    }
+
+    .hide-labels .net-bubble .bubble-label {
+      opacity: 0;
+    }
+
+    .net-bubble.is-selected .bubble-label,
+    .net-bubble:hover .bubble-label {
+      opacity: 1;
+    }
+
+    .is-dimmed {
+      opacity: 0.18;
+    }
+
+    .is-highlighted {
+      filter: drop-shadow(0 0 8px rgba(253, 224, 71, 0.75));
+    }
+
+    .watermark-layer {
+      transition: opacity 0.2s ease;
+    }
+
+    .watermark-layer.is-hidden {
+      opacity: 0;
+    }
+
+    /* Map Tooltip */
+    .map-tooltip {
+      position: fixed;
+      inset-block-start: 0;
+      inset-inline-start: 0;
+      transform: translate3d(var(--tx, -9999px), var(--ty, -9999px), 0);
+      z-index: 60;
+      max-inline-size: 260px;
+      padding: 0.45rem 0.65rem;
+      border-radius: var(--radius-sm);
+      background: rgba(12, 24, 17, 0.94);
+      border: 1px solid rgba(147, 186, 153, 0.55);
+      color: var(--ink-light);
+      font-size: 0.8rem;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+      pointer-events: none;
+    }
+
+    .map-tooltip[hidden] {
+      display: none;
+    }
+
+    .map-tooltip strong {
+      display: block;
+      color: var(--lumon-sage-light);
+      font-size: 0.82rem;
+    }
+
+    /* Native Modal Dialog */
+    dialog.lumon-dialog {
+      max-inline-size: min(560px, calc(100dvw - 2rem));
+      border: 1px solid rgba(147, 186, 153, 0.45);
+      border-radius: var(--radius-lg);
+      background: var(--bg-panel);
+      color: var(--ink-light);
+      padding: 1.3rem 1.4rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+    }
+
+    dialog.lumon-dialog::backdrop {
+      background: rgba(8, 15, 11, 0.72);
+      backdrop-filter: blur(4px);
+    }
+
+    .dialog-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-block-end: 0.8rem;
+    }
+
+    .dialog-header h1 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--lumon-sage-light);
+    }
+
+    .kbd {
+      display: inline-block;
+      padding: 0.1rem 0.4rem;
+      border-radius: 4px;
+      background: var(--bg-app);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-map" class="skip-link visually-hidden">Ir para o mapa interativo</a>
+
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <svg class="brand-logo" viewBox="0 0 120 48" role="img" aria-label="Logotipo Lumon">
+          <ellipse cx="60" cy="24" rx="56" ry="20" fill="none" stroke="#dde4df" stroke-width="2.2"/>
+          <ellipse cx="60" cy="24" rx="28" ry="20" fill="none" stroke="#dde4df" stroke-width="1.3"/>
+          <line x1="4" y1="24" x2="116" y2="24" stroke="#dde4df" stroke-width="1.2"/>
+          <text x="60" y="28" text-anchor="middle" fill="#f1f6f2" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700" letter-spacing="2">LUMON</text>
+        </svg>
+        <h1>The Severed Floor</h1>
+        <span class="brand-badge">-2A · 259 Interações (S01)</span>
+      </div>
+
+      <search class="search-box">
+        <label for="map-search" class="visually-hidden">Buscar ambiente ou personagem</label>
+        <input id="map-search" type="search" placeholder="Buscar ambiente ou personagem…">
+      </search>
+
+      <div class="toolbar-group" role="toolbar" aria-label="Opções de visualização do mapa">
+        <button id="btn-toggle-numbers" type="button" class="btn" aria-pressed="false" title="Exibir contagens dentro de todos os círculos">
+          Números nos círculos
+        </button>
+        <button id="btn-toggle-labels" type="button" class="btn" aria-pressed="true">
+          Rótulos
+        </button>
+        <button id="btn-layer-watermark" type="button" class="btn" aria-pressed="true">
+          Marca d'água
+        </button>
+        <button id="btn-open-help" type="button" class="btn btn-ghost">
+          Sobre / Ajuda
+        </button>
+      </div>
+    </header>
+
+    <main id="main-map" tabindex="-1" class="map-stage-wrap" aria-label="Planta interativa de interações do piso Severed -2A">
+      <div id="map-viewport" class="map-viewport" aria-label="Área panorâmica e com zoom do mapa">
+        <div id="map-transform-layer" class="map-transform-layer">
+          <svg id="severed-svg" class="severed-svg" viewBox="0 0 1200 780" role="img" aria-labelledby="svg-map-title svg-map-desc">
+            <title id="svg-map-title">Mapa de Interações do Piso Severed -2A da Lumon Industries</title>
+            <desc id="svg-map-desc">Planta do Piso Severed -2A com círculos proporcionais ao total de interações da 1ª temporada em 19 ambientes da Lumon. Clique em qualquer círculo para exibir o total de interações.</desc>
+
+            <defs>
+              <linearGradient id="bg-card-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#8bb391"/>
+                <stop offset="55%" stop-color="#7ca483"/>
+                <stop offset="100%" stop-color="#6c9674"/>
+              </linearGradient>
+
+              <pattern id="watermark-pat" width="240" height="120" patternUnits="userSpaceOnUse" patternTransform="rotate(-24)">
+                <text x="10" y="55" fill="#18301e" fill-opacity="0.06" font-family="Segoe UI, sans-serif" font-weight="800" font-size="22" letter-spacing="3">LUMON · LEVEL -2A</text>
+              </pattern>
+
+              <clipPath id="card-clip">
+                <rect x="0" y="0" width="1200" height="780" rx="22" ry="22"/>
+              </clipPath>
+            </defs>
+
+            <g clip-path="url(#card-clip)">
+              <rect x="0" y="0" width="1200" height="780" fill="url(#bg-card-grad)"/>
+              <rect id="watermark-layer" class="watermark-layer" x="0" y="0" width="1200" height="780" fill="url(#watermark-pat)"/>
+
+              <!-- Top Poster Header -->
+              <g aria-hidden="true">
+                <g transform="translate(108, 48)">
+                  <ellipse cx="0" cy="0" rx="60" ry="22" fill="none" stroke="#eef4ef" stroke-width="2"/>
+                  <ellipse cx="0" cy="0" rx="34" ry="22" fill="none" stroke="#eef4ef" stroke-width="1.2"/>
+                  <line x1="-60" y1="0" x2="60" y2="0" stroke="#eef4ef" stroke-width="1.1"/>
+                  <rect x="-36" y="-8" width="72" height="16" fill="#84ac8a"/>
+                  <text x="0" y="5" text-anchor="middle" fill="#f7fbf8" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700" letter-spacing="2.2">LUMON</text>
+                </g>
+
+                <text x="204" y="56" fill="#f5faf6" font-family="Eurostile, Bahnschrift, Segoe UI, sans-serif" font-size="23" font-weight="700" letter-spacing="4">THE SEVERED FLOOR</text>
+                <text x="1148" y="64" text-anchor="end" fill="#f5faf6" font-family="Eurostile, Bahnschrift, Segoe UI, sans-serif" font-size="48" font-weight="800" letter-spacing="2">-2A</text>
+                <line x1="42" y1="86" x2="1158" y2="86" stroke="#edf4ee" stroke-width="1.5" opacity="0.85"/>
+              </g>
+
+              <!-- INTERACTIONS LEGEND CARD -->
+              <g transform="translate(64, 180)" aria-hidden="true">
+                <rect x="0" y="0" width="188" height="232" rx="10" fill="#eef4f0" fill-opacity="0.9"/>
+                <text x="16" y="26" fill="#3a5941" font-family="Segoe UI, sans-serif" font-size="11" font-weight="800" letter-spacing="1.2">INTERAÇÕES (S01)</text>
+                <text x="16" y="42" fill="#527059" font-family="Segoe UI, sans-serif" font-size="9.5" font-weight="600">Raio proporcional ao volume</text>
+
+                <circle cx="34" cy="70" r="9" fill="#2a9d8f" fill-opacity="0.85" stroke="#0f172a" stroke-width="1.6"/>
+                <text x="58" y="74" fill="#1e3524" font-family="Segoe UI, sans-serif" font-size="10" font-weight="700">1–7 interações</text>
+
+                <circle cx="34" cy="100" r="15" fill="#2a9d8f" fill-opacity="0.85" stroke="#0f172a" stroke-width="1.6"/>
+                <text x="58" y="104" fill="#1e3524" font-family="Segoe UI, sans-serif" font-size="10" font-weight="700">20–35 interações</text>
+
+                <circle cx="34" cy="136" r="21" fill="#2a9d8f" fill-opacity="0.85" stroke="#0f172a" stroke-width="1.6"/>
+                <text x="64" y="140" fill="#1e3524" font-family="Segoe UI, sans-serif" font-size="10" font-weight="700">129 (MDR)</text>
+
+                <line x1="16" y1="165" x2="172" y2="165" stroke="#bfd0c3" stroke-width="1"/>
+                <text x="16" y="182" fill="#3a5941" font-family="Segoe UI, sans-serif" font-size="9.5" font-weight="800" letter-spacing="0.8">SALDO AFETIVO (+ vs -)</text>
+
+                <rect x="16" y="191" width="12" height="12" rx="3" fill="#2a9d8f" stroke="#0f172a" stroke-width="1"/>
+                <text x="34" y="201" fill="#1e3524" font-family="Segoe UI, sans-serif" font-size="9.5" font-weight="700">Positivo (+)</text>
+
+                <rect x="98" y="191" width="12" height="12" rx="3" fill="#cbd5e1" stroke="#0f172a" stroke-width="1"/>
+                <text x="116" y="201" fill="#1e3524" font-family="Segoe UI, sans-serif" font-size="9.5" font-weight="700">Neutro (0)</text>
+
+                <rect x="16" y="210" width="12" height="12" rx="3" fill="#e63946" stroke="#0f172a" stroke-width="1"/>
+                <text x="34" y="220" fill="#1e3524" font-family="Segoe UI, sans-serif" font-size="9.5" font-weight="700">Conflituoso (-)</text>
+              </g>
+
+              <!-- DEPARTMENTS LIST (Bottom-Left inside poster) -->
+              <g transform="translate(64, 540)" aria-hidden="true">
+                <text x="0" y="0" fill="#f3f8f4" font-family="Segoe UI, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.6">DEPARTMENTS</text>
+                <text x="136" y="0" fill="#e1ece3" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1">[LEVEL -2A]</text>
+                <line x1="0" y1="10" x2="294" y2="10" stroke="#edf4ee" stroke-width="0.9" opacity="0.65"/>
+
+                <text x="0" y="34" fill="#f3f8f4" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">01</text>
+                <text x="44" y="34" fill="#eef4f0" font-family="Segoe UI, sans-serif" font-size="11" letter-spacing="1.3">WELLNESS</text>
+
+                <text x="0" y="56" fill="#f3f8f4" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">02</text>
+                <text x="44" y="56" fill="#eef4f0" font-family="Segoe UI, sans-serif" font-size="11" letter-spacing="1.3">MACRODATA REFINEMENT [MDR]</text>
+
+                <text x="0" y="78" fill="#f3f8f4" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">03</text>
+                <text x="44" y="78" fill="#eef4f0" font-family="Segoe UI, sans-serif" font-size="11" letter-spacing="1.3">M.I.N.D</text>
+
+                <text x="0" y="100" fill="#f3f8f4" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">04</text>
+                <text x="44" y="100" fill="#eef4f0" font-family="Segoe UI, sans-serif" font-size="11" letter-spacing="1.3">PERPETUITY WING</text>
+
+                <text x="0" y="122" fill="#f3f8f4" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">05</text>
+                <text x="44" y="122" fill="#eef4f0" font-family="Segoe UI, sans-serif" font-size="11" letter-spacing="1.3">REST &amp; RECOVERY [R&amp;R]</text>
+
+                <text x="0" y="144" fill="#f3f8f4" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">06</text>
+                <text x="44" y="144" fill="#eef4f0" font-family="Segoe UI, sans-serif" font-size="11" letter-spacing="1.3">TEAM BUILDING</text>
+              </g>
+
+              <!-- COMPASS ROSE (Top-Right) -->
+              <g id="svg-compass" class="svg-hotspot" data-action="reset-view" role="button" tabindex="0" aria-label="Bússola Norte — Clique para centralizar mapa" transform="translate(1118, 224)">
+                <rect class="hotspot-focus" x="-30" y="-52" width="60" height="90" rx="8"/>
+                <text x="0" y="-30" text-anchor="middle" fill="#f5faf6" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">N</text>
+                <polygon points="8,-18 -14,24 6,14 24,26" fill="#f5faf6" transform="rotate(14)"/>
+              </g>
+
+              <!-- TRANSLUCENT DEPARTMENT ZONES -->
+              <g aria-hidden="true">
+                <rect x="544" y="170" width="258" height="98" fill="#d9e7dc" fill-opacity="0.3"/>
+                <rect x="492" y="356" width="110" height="184" fill="#d9e7dc" fill-opacity="0.32"/>
+                <rect x="454" y="422" width="38" height="106" fill="#4f7457" fill-opacity="0.45"/>
+                <rect x="858" y="254" width="134" height="98" fill="#d9e7dc" fill-opacity="0.26"/>
+                <rect x="780" y="320" width="94" height="84" fill="#b7cfb9" fill-opacity="0.4"/>
+                <rect x="780" y="410" width="106" height="58" fill="#d9e7dc" fill-opacity="0.24"/>
+                <rect x="932" y="366" width="186" height="160" fill="#4f7457" fill-opacity="0.3" stroke="#dce9df" stroke-opacity="0.25" stroke-width="1"/>
+                <rect x="616" y="676" width="188" height="64" fill="#d9e7dc" fill-opacity="0.26"/>
+                <rect x="916" y="582" width="178" height="142" fill="#d9e7dc" fill-opacity="0.2"/>
+              </g>
+
+              <!-- CORRIDOR LABYRINTH -->
+              <g id="corridors-layer" stroke="#dde4df" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter" fill="none" aria-hidden="true">
+                <path d="M 326 164 L 326 198 L 412 198"/>
+                <path d="M 412 198 L 412 178 L 438 178 L 438 224 L 456 224 L 456 250 L 498 250 L 498 224 L 516 224 L 516 286"/>
+                <path d="M 396 198 L 396 304"/>
+                <path d="M 396 304 L 378 304 L 378 336 L 426 336 L 426 304 L 396 304"/>
+                <path d="M 396 336 L 396 376"/>
+                <path d="M 414 336 L 414 376"/>
+                <path d="M 426 304 L 458 304 L 458 286 L 642 286"/>
+
+                <path d="M 458 354 L 458 386 L 444 386 L 444 418 L 488 418"/>
+                <path d="M 488 350 L 608 350 L 608 534 L 488 534 Z"/>
+                <path d="M 534 514 L 576 514"/>
+                <path d="M 488 534 L 488 588 L 606 588 L 606 616"/>
+
+                <path d="M 632 306 L 632 414 L 664 414 L 664 306 Z"/>
+                <path d="M 622 414 L 622 492 L 754 492"/>
+                <path d="M 664 414 L 714 414 L 714 456 L 736 456"/>
+                <path d="M 622 492 L 622 534 L 652 534"/>
+                <path d="M 706 534 L 734 534 L 734 548 L 758 548 L 758 492"/>
+                <path d="M 680 492 L 680 462"/>
+
+                <path d="M 672 306 L 724 306 L 724 344 L 778 344 L 778 292 L 826 292"/>
+                <path d="M 778 344 L 778 408 L 876 408 L 876 348 L 930 348"/>
+                <path d="M 862 292 L 862 262 L 914 262 L 914 282 L 946 282 L 946 254 L 976 254 L 976 348 L 930 348"/>
+
+                <path d="M 758 518 L 888 518 L 888 544 L 1062 544"/>
+                <path d="M 888 518 L 888 478 L 928 478"/>
+                <path d="M 926 544 L 926 604 L 966 604 L 966 656"/>
+                <path d="M 966 604 L 966 574 L 1004 574 L 1004 624 L 1044 624 L 1044 584 L 1062 584 L 1062 544"/>
+                <path d="M 1004 624 L 1004 686 L 1048 686 L 1048 724 L 1094 724"/>
+                <path d="M 966 686 L 966 726 L 1004 726 L 1004 686"/>
+              </g>
+
+              <!-- Architectural Entry Funnel + Sub-room block -->
+              <g aria-hidden="true">
+                <line x1="326" y1="112" x2="326" y2="132" stroke="#eef4ef" stroke-width="1.5"/>
+                <polyline points="321,126 326,133 331,126" fill="none" stroke="#eef4ef" stroke-width="1.5"/>
+                <polygon points="314,140 338,140 331,164 321,164" fill="#dde4df"/>
+                <rect x="652" y="520" width="56" height="64" fill="#eef4f0" fill-opacity="0.82"/>
+              </g>
+
+              <!-- Department Floor Labels -->
+              <g aria-hidden="true" fill="#f5faf6" font-family="Segoe UI, sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.8">
+                <text x="372" y="253" text-anchor="end">01 | WELLNESS</text>
+                <text x="506" y="382">02 | MDR</text>
+                <text x="673" y="224" text-anchor="middle">03 | M.I.N.D</text>
+                <text x="687" y="495" text-anchor="middle" fill="#4f6d55" font-size="8.2" font-weight="800">BREAK ROOM</text>
+                <text x="644" y="704">04 | PERPETUITY WING</text>
+                <text x="925" y="307" text-anchor="middle">05 | R&amp;R</text>
+                <text x="935" y="665" stroke="#6f9777" stroke-width="3.5" paint-order="stroke">06 | TEAM BUILDING</text>
+              </g>
+
+              <!-- PROPORTIONAL INTERACTION CIRCLES (19 Lumon Environments) -->
+              <g id="network-layer"></g>
+
+              <!-- ACTIVE SELECTION CALLOUT (Shows total interactions on click) -->
+              <g id="active-callout" aria-hidden="true" pointer-events="none"></g>
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <div class="zoom-hud" role="group" aria-label="Controles de zoom do mapa">
+        <button id="btn-zoom-out" type="button" class="btn" aria-label="Diminuir zoom">-</button>
+        <span id="zoom-readout" class="zoom-readout" aria-live="off">100%</span>
+        <button id="btn-zoom-in" type="button" class="btn" aria-label="Aumentar zoom">+</button>
+        <button id="btn-zoom-reset" type="button" class="btn">Centralizar</button>
+      </div>
+    </main>
+  </div>
+
+  <!-- Environment Details Native Modal Dialog -->
+  <dialog id="env-dialog" class="lumon-dialog" closedby="any" aria-labelledby="env-dialog-title">
+    <div class="dialog-header">
+      <h1 id="env-dialog-title">Ambiente</h1>
+      <form method="dialog">
+        <button type="submit" class="btn">Fechar</button>
+      </form>
+    </div>
+    <p id="env-dialog-sub" class="env-subtitle"></p>
+    <div class="env-hero">
+      <span id="env-dialog-total" class="env-total"></span>
+      <span id="env-dialog-share" class="env-share"></span>
+    </div>
+    <p id="env-dialog-desc" class="env-desc"></p>
+    <div class="env-stats-grid">
+      <div class="env-stat">
+        <strong id="env-dialog-pos">0</strong>
+        <span>Positivas (+)</span>
+      </div>
+      <div class="env-stat">
+        <strong id="env-dialog-neu">0</strong>
+        <span>Neutras (0)</span>
+      </div>
+      <div class="env-stat">
+        <strong id="env-dialog-neg">0</strong>
+        <span>Conflito (-)</span>
+      </div>
+    </div>
+    <div class="polarity-bar" aria-hidden="true">
+      <div id="env-bar-pos" class="pol-pos"></div>
+      <div id="env-bar-neu" class="pol-neu"></div>
+      <div id="env-bar-neg" class="pol-neg"></div>
+    </div>
+    <h2 id="env-dialog-chars-heading" class="env-chars-heading">Personagens presentes</h2>
+    <ul id="env-dialog-chars" class="env-chars-list"></ul>
+  </dialog>
+
+  <!-- Hover/Focus Tooltip -->
+  <div id="map-tooltip" class="map-tooltip" role="tooltip" hidden>
+    <strong id="tooltip-title"></strong>
+    <span id="tooltip-sub"></span>
+  </div>
+
+  <!-- Live region for screen-reader status announcements -->
+  <div id="sr-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- About / Shortcuts Native Modal Dialog -->
+  <dialog id="help-dialog" class="lumon-dialog" closedby="any" aria-labelledby="dialog-title">
+    <div class="dialog-header">
+      <h1 id="dialog-title">Mapa de Interações — Piso Severed -2A</h1>
+      <form method="dialog">
+        <button type="submit" class="btn">Fechar</button>
+      </form>
+    </div>
+    <p>
+      Esta visualização projeta as <strong>259 interações</strong> (<code>68,5%</code> da 1ª temporada em <code>interacoes_severance.txt</code>) distribuídas pelos <strong>19 ambientes internos da Lumon</strong> sobre a planta do Piso Severed (-2A).
+    </p>
+    <p>
+      Círculos maiores representam maior volume de interações (<code>MDR = 129</code>, <code>LumonCorridors = 33</code>, <code>CobelOffice = 31</code>, <code>O&amp;D = 23</code>). Clique em qualquer círculo para ver o total exato de interações, a distribuição <code>+ / 0 / -</code> e os personagens envolvidos.
+    </p>
+    <h2 style="font-size:0.9rem;margin-block:0.9rem 0.4rem;color:var(--lumon-sage-light);">Atalhos e Controles</h2>
+    <ul style="margin:0;padding-inline-start:1.2rem;font-size:0.88rem;">
+      <li><strong>Mover (Pan):</strong> Arraste o mapa com o mouse ou toque.</li>
+      <li><strong>Zoom:</strong> Roda do mouse, botões <span class="kbd">+</span> / <span class="kbd">-</span> ou <span class="kbd">0</span> para centralizar.</li>
+      <li><strong>Busca:</strong> Pressione <span class="kbd">/</span> para focar o campo de pesquisa.</li>
+      <li><strong>Teclado:</strong> Use <span class="kbd">Tab</span> pelos círculos e <span class="kbd">Enter</span> ou <span class="kbd">Espaço</span> para exibir o total.</li>
+    </ul>
+  </dialog>
+
+  <script>
+    (() => {
+      "use strict";
+
+      /* ------------------------------------------------------------------
+         1. DATA MODEL: 19 Lumon Environments from interacoes_severance.txt
+      ------------------------------------------------------------------ */
+      const TOTAL_LUMON_INTERACTIONS = 259;
+
+      const ENVIRONMENTS = {
+        MDR: {
+          id: "MDR",
+          title: "MDR (Macrodata Refinement)",
+          subtitle: "Refinamento de Macrodados · Setor 02",
+          total: 129, pos: 43, neu: 73, neg: 13,
+          x: 552, y: 462,
+          chars: ["BurtGoodman", "DylanInnie", "HelenaEagan", "HellyR", "IrvingInnie", "MarkInnie", "MsCasey", "SethMilchick"],
+          eps: "S01E01–S01E08",
+          desc: "Epicentro social da Lumon: concentra quase metade das interações internas (49,8%), reunindo as 3 esferas ontológicas (Innies, Gestão e vídeo de HelenaEagan)."
+        },
+        LumonCorridors: {
+          id: "LumonCorridors",
+          title: "LumonCorridors",
+          subtitle: "Eixo Central de Corredores",
+          total: 33, pos: 11, neu: 12, neg: 10,
+          x: 742, y: 346,
+          chars: ["BurtGoodman", "DougGraner", "DylanInnie", "Felicia", "HarmonyCobel", "HellyR", "IrvingInnie", "MarkInnie", "MsCasey", "Natalie", "SethMilchick"],
+          eps: "S01E01–S01E08",
+          desc: "Artéria de transição entre departamentos onde 11 personagens diferentes se cruzam ao longo da temporada, com equilíbrio entre encontros cooperativos e vigilância."
+        },
+        CobelOffice: {
+          id: "CobelOffice",
+          title: "CobelOffice",
+          subtitle: "Sala da Gerência / Chefia",
+          total: 31, pos: 2, neu: 19, neg: 10,
+          x: 514, y: 274,
+          chars: ["DougGraner", "HarmonyCobel", "HellyR", "MarkInnie", "MsCasey", "Natalie", "SethMilchick", "TheBoard"],
+          eps: "S01E01–S01E06, S01E08",
+          desc: "Polo administrativo de controle e reprimendas, incluindo conexões remotas com TheBoard e Natalie, marcado por forte saldo negativo (-10 vs +2)."
+        },
+        "O&D": {
+          id: "O&D",
+          title: "O&D (Optics & Design)",
+          subtitle: "Óptica e Design",
+          total: 23, pos: 17, neu: 5, neg: 1,
+          x: 830, y: 372,
+          chars: ["BurtGoodman", "DylanInnie", "Elizabeth", "Felicia", "HellyR", "IrvingInnie", "MarkInnie", "SethMilchick"],
+          eps: "S01E04–S01E07",
+          desc: "Principal polo de cooperação positiva dentro da Lumon (+17 em 23 interações), onde nasce a aliança entre IrvingInnie e BurtGoodman."
+        },
+        ElevatorLumon: {
+          id: "ElevatorLumon",
+          title: "ElevatorLumon",
+          subtitle: "Elevador Severed",
+          total: 7, pos: 2, neu: 2, neg: 3,
+          x: 310, y: 174,
+          chars: ["DougGraner", "HarmonyCobel", "HellyR", "MarkInnie"],
+          eps: "S01E02, S01E04, S01E05",
+          desc: "Fronteira física de transição Innie ↔ Outie, palco de momentos críticos envolvendo HellyR, MarkInnie e DougGraner."
+        },
+        SurveyRoom: {
+          id: "SurveyRoom",
+          title: "SurveyRoom",
+          subtitle: "Sala de Entrevista / Orientação",
+          total: 7, pos: 1, neu: 3, neg: 3,
+          x: 396, y: 360,
+          chars: ["HarmonyCobel", "HellyR", "IrvingInnie", "MarkInnie", "SethMilchick"],
+          eps: "S01E01",
+          desc: "Sala do questionário inicial de HellyR no episódio piloto, marcada por desorientação e tensão com a equipe."
+        },
+        PerpetuityWing: {
+          id: "PerpetuityWing",
+          title: "PerpetuityWing",
+          subtitle: "Ala da Perpetuidade · Setor 04",
+          total: 5, pos: 0, neu: 2, neg: 3,
+          x: 742, y: 722,
+          chars: ["DylanInnie", "HellyR", "IrvingInnie", "MarkInnie", "SethMilchick"],
+          eps: "S01E03, S01E08",
+          desc: "Museu da família Eagan visitado em excursão departamental, sem interações positivas registradas na temporada."
+        },
+        ConferenceRoom: {
+          id: "ConferenceRoom",
+          title: "ConferenceRoom",
+          subtitle: "Sala de Conferência (MDR)",
+          total: 4, pos: 1, neu: 0, neg: 3,
+          x: 564, y: 572,
+          chars: ["BurtGoodman", "DylanInnie", "IrvingInnie"],
+          eps: "S01E05",
+          desc: "Encontro tenso entre MDR e O&D conduzido por DylanInnie e IrvingInnie."
+        },
+        SecurityRoom: {
+          id: "SecurityRoom",
+          title: "SecurityRoom",
+          subtitle: "Sala de Segurança (OTC)",
+          total: 4, pos: 3, neu: 0, neg: 1,
+          x: 648, y: 310,
+          chars: ["DylanInnie", "HellyR", "MarkInnie", "SethMilchick"],
+          eps: "S01E07, S01E09",
+          desc: "Câmara de vigilância central onde os Innies executam o protocolo Overtime Contingency (OTC) no clímax da temporada."
+        },
+        BreakRoom: {
+          id: "BreakRoom",
+          title: "BreakRoom",
+          subtitle: "Câmara de Punição",
+          total: 3, pos: 0, neu: 1, neg: 2,
+          x: 744, y: 472,
+          chars: ["HellyR", "MarkInnie", "MsCasey", "SethMilchick"],
+          eps: "S01E03, S01E04, S01E06",
+          desc: "Sala disciplinar para leitura repetitiva da Declaração de Compunção."
+        },
+        WellnessRoom: {
+          id: "WellnessRoom",
+          title: "WellnessRoom",
+          subtitle: "Consultório de Bem-Estar · Setor 01",
+          total: 3, pos: 2, neu: 0, neg: 1,
+          x: 396, y: 224,
+          chars: ["IrvingInnie", "MarkInnie", "MsCasey"],
+          eps: "S01E02, S01E04, S01E08",
+          desc: "Sessões de bem-estar conduzidas por MsCasey com fatos sobre o Outie."
+        },
+        WellnessLobby: {
+          id: "WellnessLobby",
+          title: "WellnessLobby",
+          subtitle: "Sala de Espera · Wellness",
+          total: 2, pos: 2, neu: 0, neg: 0,
+          x: 326, y: 294,
+          chars: ["BurtGoodman", "IrvingInnie", "MsCasey"],
+          eps: "S01E02",
+          desc: "Recepção de Wellness onde IrvingInnie e BurtGoodman conversam em tom cordial."
+        },
+        GoatRoom: {
+          id: "GoatRoom",
+          title: "GoatRoom",
+          subtitle: "Setor dos Cabritos",
+          total: 2, pos: 0, neu: 0, neg: 2,
+          x: 1025, y: 444,
+          chars: ["GoatWrangler", "HellyR", "MarkInnie"],
+          eps: "S01E05",
+          desc: "Sala pastoral descoberta por MarkInnie e HellyR, com recepção hostil de GoatWrangler."
+        },
+        ExportsHall: {
+          id: "ExportsHall",
+          title: "ExportsHall",
+          subtitle: "Corredor de Exportações / Testing Floor",
+          total: 1, pos: 0, neu: 1, neg: 0,
+          x: 901, y: 584,
+          chars: ["MsCasey", "SethMilchick"],
+          eps: "S01E08",
+          desc: "Acesso restrito ao elevador descendente usado no envio de MsCasey."
+        },
+        MDRBathroom: {
+          id: "MDRBathroom",
+          title: "MDRBathroom",
+          subtitle: "Banheiro de MDR",
+          total: 1, pos: 0, neu: 0, neg: 1,
+          x: 454, y: 400,
+          chars: ["HellyR", "MarkInnie"],
+          eps: "S01E03",
+          desc: "Diálogo isolado entre HellyR e MarkInnie adjacente à sala de MDR."
+        },
+        PlantRoom: {
+          id: "PlantRoom",
+          title: "PlantRoom",
+          subtitle: "Sala Botânica · Próximo a R&R",
+          total: 1, pos: 1, neu: 0, neg: 0,
+          x: 874, y: 438,
+          chars: ["BurtGoodman", "IrvingInnie"],
+          eps: "S01E06",
+          desc: "Encontro reservado e afetivo entre IrvingInnie e BurtGoodman."
+        },
+        PrepRoom: {
+          id: "PrepRoom",
+          title: "PrepRoom",
+          subtitle: "Sala de Preparação Cirúrgica",
+          total: 1, pos: 1, neu: 0, neg: 0,
+          x: 372, y: 150,
+          chars: ["HelenaEagan", "SethMilchick"],
+          eps: "S01E02",
+          desc: "Preparação de HelenaEagan antes do procedimento de severação."
+        },
+        Stairwell: {
+          id: "Stairwell",
+          title: "Stairwell",
+          subtitle: "Escadaria de Emergência",
+          total: 1, pos: 0, neu: 1, neg: 0,
+          x: 444, y: 184,
+          chars: ["HelenaEagan", "SethMilchick"],
+          eps: "S01E02",
+          desc: "Saída de emergência testada durante a orientação inicial de HelenaEagan."
+        },
+        LumonExterior: {
+          id: "LumonExterior",
+          title: "LumonExterior",
+          subtitle: "Estacionamento / Entrada Externa",
+          total: 1, pos: 0, neu: 1, neg: 0,
+          x: 256, y: 128,
+          chars: ["HelenaEagan", "MarkOutie"],
+          eps: "S01E01",
+          desc: "Quase-colisão no estacionamento da Lumon entre MarkOutie e HelenaEagan."
+        }
+      };
+
+      /* ------------------------------------------------------------------
+         2. STATE
+      ------------------------------------------------------------------ */
+      const state = {
+        selectedEnvId: null,
+        searchQuery: "",
+        showNumbers: false,
+        showLabels: true,
+        showWatermark: true,
+        scale: 1,
+        tx: 0,
+        ty: 0
+      };
+
+      /* ------------------------------------------------------------------
+         3. DOM REFERENCES
+      ------------------------------------------------------------------ */
+      const svg = document.getElementById("severed-svg");
+      const mapViewport = document.getElementById("map-viewport");
+      const transformLayer = document.getElementById("map-transform-layer");
+      const zoomReadout = document.getElementById("zoom-readout");
+      const networkLayer = document.getElementById("network-layer");
+      const activeCallout = document.getElementById("active-callout");
+      const watermarkLayer = document.getElementById("watermark-layer");
+      const searchInput = document.getElementById("map-search");
+      const tooltip = document.getElementById("map-tooltip");
+      const tooltipTitle = document.getElementById("tooltip-title");
+      const tooltipSub = document.getElementById("tooltip-sub");
+      const announcer = document.getElementById("sr-announcer");
+      const helpDialog = document.getElementById("help-dialog");
+      const envDialog = document.getElementById("env-dialog");
+      const envDialogTitle = document.getElementById("env-dialog-title");
+      const envDialogSub = document.getElementById("env-dialog-sub");
+      const envDialogTotal = document.getElementById("env-dialog-total");
+      const envDialogShare = document.getElementById("env-dialog-share");
+      const envDialogDesc = document.getElementById("env-dialog-desc");
+      const envDialogPos = document.getElementById("env-dialog-pos");
+      const envDialogNeu = document.getElementById("env-dialog-neu");
+      const envDialogNeg = document.getElementById("env-dialog-neg");
+      const envBarPos = document.getElementById("env-bar-pos");
+      const envBarNeu = document.getElementById("env-bar-neu");
+      const envBarNeg = document.getElementById("env-bar-neg");
+      const envDialogCharsHeading = document.getElementById("env-dialog-chars-heading");
+      const envDialogChars = document.getElementById("env-dialog-chars");
+
+      function announce(msg) {
+        announcer.textContent = "";
+        requestAnimationFrame(() => {
+          announcer.textContent = msg;
+        });
+      }
+
+      function envColor(d) {
+        const score = (d.pos - d.neg) / Math.max(1, d.total);
+        if (score > 0.15) return "#2a9d8f";
+        if (score < -0.15) return "#e63946";
+        return "#cbd5e1";
+      }
+
+      function circleRadius(total) {
+        return 7 + Math.sqrt(total) * 2.35;
+      }
+
+      /* ------------------------------------------------------------------
+         4. PAN & ZOOM
+      ------------------------------------------------------------------ */
+      function applyTransform() {
+        transformLayer.style.transform = `translate(${state.tx}px, ${state.ty}px) scale(${state.scale})`;
+        zoomReadout.textContent = `${Math.round(state.scale * 100)}%`;
+      }
+
+      function zoomAt(factor, clientX, clientY) {
+        const rect = mapViewport.getBoundingClientRect();
+        const cx = clientX !== undefined ? clientX - rect.left : rect.width / 2;
+        const cy = clientY !== undefined ? clientY - rect.top : rect.height / 2;
+        const nextScale = Math.min(3.5, Math.max(0.65, state.scale * factor));
+        const ratio = nextScale / state.scale;
+        state.tx = cx - (cx - state.tx) * ratio;
+        state.ty = cy - (cy - state.ty) * ratio;
+        state.scale = nextScale;
+        applyTransform();
+      }
+
+      function resetView() {
+        state.scale = 1;
+        state.tx = 0;
+        state.ty = 0;
+        applyTransform();
+        announce("Visualização do mapa centralizada em 100%.");
+      }
+
+      let dragState = null;
+      let suppressClick = false;
+
+      mapViewport.addEventListener("pointerdown", (e) => {
+        if (e.button !== 0) return;
+        dragState = {
+          id: e.pointerId,
+          startX: e.clientX,
+          startY: e.clientY,
+          origTx: state.tx,
+          origTy: state.ty,
+          moved: false
+        };
+      });
+
+      mapViewport.addEventListener("pointermove", (e) => {
+        if (!dragState || e.pointerId !== dragState.id) return;
+        const dx = e.clientX - dragState.startX;
+        const dy = e.clientY - dragState.startY;
+        if (!dragState.moved && Math.hypot(dx, dy) > 5) {
+          dragState.moved = true;
+          mapViewport.setPointerCapture(e.pointerId);
+          mapViewport.classList.add("is-panning");
+        }
+        if (dragState.moved) {
+          state.tx = dragState.origTx + dx;
+          state.ty = dragState.origTy + dy;
+          applyTransform();
+        }
+      });
+
+      function endDrag(e) {
+        if (!dragState || e.pointerId !== dragState.id) return;
+        if (dragState.moved) {
+          suppressClick = true;
+          setTimeout(() => { suppressClick = false; }, 40);
+          if (mapViewport.hasPointerCapture(e.pointerId)) {
+            mapViewport.releasePointerCapture(e.pointerId);
+          }
+        }
+        mapViewport.classList.remove("is-panning");
+        dragState = null;
+      }
+
+      mapViewport.addEventListener("pointerup", endDrag);
+      mapViewport.addEventListener("pointercancel", endDrag);
+
+      mapViewport.addEventListener("wheel", (e) => {
+        e.preventDefault();
+        const factor = e.deltaY < 0 ? 1.12 : 1 / 1.12;
+        zoomAt(factor, e.clientX, e.clientY);
+      }, { passive: false });
+
+      document.getElementById("btn-zoom-in").addEventListener("click", () => zoomAt(1.22));
+      document.getElementById("btn-zoom-out").addEventListener("click", () => zoomAt(1 / 1.22));
+      document.getElementById("btn-zoom-reset").addEventListener("click", resetView);
+
+      /* ------------------------------------------------------------------
+         5. RENDER PROPORTIONAL INTERACTION CIRCLES & CALLOUT
+      ------------------------------------------------------------------ */
+      function renderCircles() {
+        const svgNS = "http://www.w3.org/2000/svg";
+        networkLayer.replaceChildren();
+
+        const sorted = Object.values(ENVIRONMENTS).sort((a, b) => b.total - a.total);
+        sorted.forEach((d) => {
+          const r = circleRadius(d.total);
+          const color = envColor(d);
+
+          const g = document.createElementNS(svgNS, "g");
+          g.setAttribute("class", "svg-hotspot net-bubble");
+          g.setAttribute("data-env", d.id);
+          g.setAttribute("role", "button");
+          g.setAttribute("tabindex", "0");
+          g.setAttribute("aria-label", `${d.id}: ${d.total} interações`);
+
+          const ring = document.createElementNS(svgNS, "circle");
+          ring.setAttribute("class", "bubble-ring");
+          ring.setAttribute("cx", d.x);
+          ring.setAttribute("cy", d.y);
+          ring.setAttribute("r", (r + 5).toFixed(1));
+
+          const focus = document.createElementNS(svgNS, "circle");
+          focus.setAttribute("class", "hotspot-focus");
+          focus.setAttribute("cx", d.x);
+          focus.setAttribute("cy", d.y);
+          focus.setAttribute("r", (r + 6).toFixed(1));
+
+          const circle = document.createElementNS(svgNS, "circle");
+          circle.setAttribute("cx", d.x);
+          circle.setAttribute("cy", d.y);
+          circle.setAttribute("r", r.toFixed(1));
+          circle.setAttribute("fill", color);
+          circle.setAttribute("fill-opacity", "0.88");
+          circle.setAttribute("stroke", "#0f172a");
+          circle.setAttribute("stroke-width", "2");
+
+          const countText = document.createElementNS(svgNS, "text");
+          countText.setAttribute("class", "bubble-count");
+          countText.setAttribute("x", d.x);
+          countText.setAttribute("y", d.y + 4);
+          countText.setAttribute("text-anchor", "middle");
+          countText.setAttribute("fill", "#0f172a");
+          countText.setAttribute("font-family", "Consolas, monospace");
+          countText.setAttribute("font-size", d.total >= 20 ? "12" : "10");
+          countText.setAttribute("font-weight", "800");
+          countText.textContent = String(d.total);
+
+          const label = document.createElementNS(svgNS, "text");
+          label.setAttribute("class", "bubble-label");
+          label.setAttribute("x", d.x);
+          label.setAttribute("y", d.y + r + 12);
+          label.setAttribute("text-anchor", "middle");
+          label.setAttribute("fill", "#f8fafc");
+          label.setAttribute("stroke", "#0f172a");
+          label.setAttribute("stroke-width", "2.8");
+          label.setAttribute("paint-order", "stroke");
+          label.setAttribute("font-family", "Segoe UI, sans-serif");
+          label.setAttribute("font-size", "9.5");
+          label.setAttribute("font-weight", "700");
+          label.textContent = d.id;
+
+          g.append(ring, focus, circle, countText, label);
+          networkLayer.appendChild(g);
+        });
+      }
+
+      function renderCallout() {
+        const d = state.selectedEnvId ? ENVIRONMENTS[state.selectedEnvId] : null;
+        activeCallout.replaceChildren();
+        if (!d) return;
+
+        const svgNS = "http://www.w3.org/2000/svg";
+        const r = circleRadius(d.total);
+        const word = d.total === 1 ? "interação" : "interações";
+        const textStr = `${d.id}: ${d.total} ${word}`;
+        const pillW = Math.max(132, textStr.length * 7.1 + 24);
+        const pillH = 26;
+        const cx = Math.min(1190 - pillW / 2, Math.max(265 + pillW / 2, d.x));
+        const cy = Math.max(114, d.y - r - 24);
+
+        const rect = document.createElementNS(svgNS, "rect");
+        rect.setAttribute("x", cx - pillW / 2);
+        rect.setAttribute("y", cy - pillH / 2);
+        rect.setAttribute("width", pillW);
+        rect.setAttribute("height", pillH);
+        rect.setAttribute("rx", "13");
+        rect.setAttribute("fill", "#0f1e15");
+        rect.setAttribute("stroke", "#5eead4");
+        rect.setAttribute("stroke-width", "1.6");
+
+        const txt = document.createElementNS(svgNS, "text");
+        txt.setAttribute("x", cx);
+        txt.setAttribute("y", cy + 4);
+        txt.setAttribute("text-anchor", "middle");
+        txt.setAttribute("fill", "#f8fafc");
+        txt.setAttribute("font-family", "Consolas, Segoe UI, sans-serif");
+        txt.setAttribute("font-size", "11");
+        txt.setAttribute("font-weight", "700");
+        txt.textContent = textStr;
+
+        activeCallout.append(rect, txt);
+      }
+
+      function openEnvModal(d) {
+        const word = d.total === 1 ? "interação" : "interações";
+        const pct = ((d.total / TOTAL_LUMON_INTERACTIONS) * 100).toFixed(1).replace(".", ",");
+        envDialogTitle.textContent = d.title;
+        envDialogSub.textContent = `${d.subtitle} · ${d.eps}`;
+        envDialogTotal.textContent = `${d.total} ${word}`;
+        envDialogShare.textContent = `${pct}% da Lumon (259 total)`;
+        envDialogDesc.textContent = d.desc;
+        envDialogPos.textContent = String(d.pos);
+        envDialogNeu.textContent = String(d.neu);
+        envDialogNeg.textContent = String(d.neg);
+        envBarPos.style.setProperty("--pos", d.pos);
+        envBarNeu.style.setProperty("--neu", d.neu);
+        envBarNeg.style.setProperty("--neg", d.neg);
+        envDialogCharsHeading.textContent = `Personagens presentes (${d.chars.length})`;
+
+        envDialogChars.replaceChildren();
+        d.chars.forEach((c) => {
+          const li = document.createElement("li");
+          li.className = "env-chip";
+          li.textContent = c;
+          envDialogChars.appendChild(li);
+        });
+
+        hideTooltip();
+        if (!envDialog.open) {
+          envDialog.showModal();
+        }
+      }
+
+      /* ------------------------------------------------------------------
+         6. SELECTION & SEARCH FILTER
+      ------------------------------------------------------------------ */
+      function selectEnv(envId, shouldOpenModal = true) {
+        if (!ENVIRONMENTS[envId]) return;
+        state.selectedEnvId = envId;
+        renderCallout();
+        updateVisualStates();
+        const d = ENVIRONMENTS[envId];
+        announce(`${d.id}: ${d.total} interações`);
+        if (shouldOpenModal) {
+          openEnvModal(d);
+        }
+      }
+
+      function updateVisualStates() {
+        const q = state.searchQuery.trim().toLowerCase();
+        networkLayer.querySelectorAll(".net-bubble").forEach((el) => {
+          const id = el.getAttribute("data-env");
+          const d = ENVIRONMENTS[id];
+          let ok = true;
+          if (q) {
+            const hay = `${d.id} ${d.title} ${d.subtitle} ${d.chars.join(" ")}`.toLowerCase();
+            ok = hay.includes(q);
+          }
+          el.classList.toggle("is-selected", id === state.selectedEnvId);
+          el.classList.toggle("is-dimmed", !ok);
+          el.classList.toggle("is-highlighted", Boolean(q) && ok);
+        });
+      }
+
+      /* ------------------------------------------------------------------
+         7. TOOLTIPS
+      ------------------------------------------------------------------ */
+      function showTooltipFor(el, clientX, clientY) {
+        const envId = el.getAttribute("data-env");
+        if (!envId || !ENVIRONMENTS[envId]) return;
+        const d = ENVIRONMENTS[envId];
+        tooltipTitle.textContent = d.title;
+        tooltipSub.textContent = "Clique para ver o total de interações";
+
+        const rect = el.getBoundingClientRect();
+        const x = Math.min(window.innerWidth - 270, Math.max(12, (clientX ?? rect.left + rect.width / 2) + 14));
+        const y = Math.min(window.innerHeight - 90, Math.max(12, (clientY ?? rect.top) - 12));
+        tooltip.style.setProperty("--tx", `${x}px`);
+        tooltip.style.setProperty("--ty", `${y}px`);
+        tooltip.hidden = false;
+      }
+
+      function hideTooltip() {
+        tooltip.hidden = true;
+      }
+
+      /* ------------------------------------------------------------------
+         8. EVENT BINDINGS
+      ------------------------------------------------------------------ */
+      function handleHotspotActivate(el) {
+        if (el.getAttribute("data-action") === "reset-view") {
+          resetView();
+          return;
+        }
+        const envId = el.getAttribute("data-env");
+        if (envId) selectEnv(envId);
+      }
+
+      svg.addEventListener("click", (e) => {
+        if (suppressClick) return;
+        const hotspot = e.target.closest(".svg-hotspot");
+        if (hotspot) handleHotspotActivate(hotspot);
+      });
+
+      svg.addEventListener("keydown", (e) => {
+        const hotspot = e.target.closest(".svg-hotspot");
+        if (!hotspot) return;
+        if (e.key === "Enter") {
+          e.preventDefault();
+          handleHotspotActivate(hotspot);
+        } else if (e.key === " ") {
+          e.preventDefault();
+        }
+      });
+
+      svg.addEventListener("keyup", (e) => {
+        const hotspot = e.target.closest(".svg-hotspot");
+        if (!hotspot) return;
+        if (e.key === " ") {
+          e.preventDefault();
+          handleHotspotActivate(hotspot);
+        }
+      });
+
+      svg.addEventListener("pointerover", (e) => {
+        const hotspot = e.target.closest(".svg-hotspot");
+        if (hotspot) showTooltipFor(hotspot, e.clientX, e.clientY);
+      });
+      svg.addEventListener("pointerout", (e) => {
+        if (e.target.closest(".svg-hotspot")) hideTooltip();
+      });
+      svg.addEventListener("focusin", (e) => {
+        const hotspot = e.target.closest(".svg-hotspot");
+        if (hotspot) showTooltipFor(hotspot);
+      });
+      svg.addEventListener("focusout", (e) => {
+        if (e.target.closest(".svg-hotspot")) hideTooltip();
+      });
+
+      const btnNumbers = document.getElementById("btn-toggle-numbers");
+      btnNumbers.addEventListener("click", () => {
+        state.showNumbers = !state.showNumbers;
+        btnNumbers.setAttribute("aria-pressed", String(state.showNumbers));
+        svg.classList.toggle("show-all-numbers", state.showNumbers);
+      });
+
+      const btnLabels = document.getElementById("btn-toggle-labels");
+      btnLabels.addEventListener("click", () => {
+        state.showLabels = !state.showLabels;
+        btnLabels.setAttribute("aria-pressed", String(state.showLabels));
+        svg.classList.toggle("hide-labels", !state.showLabels);
+      });
+
+      const btnWm = document.getElementById("btn-layer-watermark");
+      btnWm.addEventListener("click", () => {
+        state.showWatermark = !state.showWatermark;
+        btnWm.setAttribute("aria-pressed", String(state.showWatermark));
+        watermarkLayer.classList.toggle("is-hidden", !state.showWatermark);
+      });
+
+      searchInput.addEventListener("input", () => {
+        state.searchQuery = searchInput.value;
+        updateVisualStates();
+      });
+
+      document.getElementById("btn-open-help").addEventListener("click", () => {
+        helpDialog.showModal();
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          hideTooltip();
+          return;
+        }
+        if (document.activeElement === searchInput || helpDialog.open || envDialog.open) return;
+        if (e.key === "/") {
+          e.preventDefault();
+          searchInput.focus();
+        } else if (e.key === "+" || e.key === "=") {
+          zoomAt(1.2);
+        } else if (e.key === "-") {
+          zoomAt(1 / 1.2);
+        } else if (e.key === "0") {
+          resetView();
+        }
+      });
+
+      /* ------------------------------------------------------------------
+         9. INIT
+      ------------------------------------------------------------------ */
+      renderCircles();
+      renderCallout();
+      updateVisualStates();
+      applyTransform();
+    })();
+  </script>
+</body>
+</html>

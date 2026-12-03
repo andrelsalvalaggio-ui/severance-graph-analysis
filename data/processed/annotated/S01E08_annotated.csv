@@ -1,0 +1,262 @@
+﻿season,episode,timestamp,speaker_raw,speaker_canonical,state,context,dialogue
+1,8,325.0,Mark,MarkInnie,innie,inside_lumon,Going good?
+1,8,326.0,Mark,MarkInnie,innie,inside_lumon,Yeah?
+1,8,329.0,Mark,MarkInnie,innie,inside_lumon,Think you’ll have it by…
+1,8,354.0,Dylan,DylanInnie,innie,inside_lumon,"She’s not gonna make it, is she?"
+1,8,357.0,Dylan,DylanInnie,innie,inside_lumon,We’ve both been done a week. What is there to do?
+1,8,359.0,Dylan,DylanInnie,innie,inside_lumon,Is she gonna make it?
+1,8,361.0,Irving,IrvingInnie,innie,inside_lumon,Mark.
+1,8,362.0,Mark,MarkInnie,innie,inside_lumon,Yes?
+1,8,363.0,Irving,IrvingInnie,innie,inside_lumon,Don’t laugh.
+1,8,366.0,Irving,IrvingInnie,innie,inside_lumon,I just wonder if it might be helpful for us to stand behind her and perhaps chant her name.
+1,8,375.0,Mark,MarkInnie,innie,inside_lumon,Okay. She’ll make it. Just let her focus.
+1,8,388.0,Cobel,HarmonyCobel,unsevered,inside_lumon,How’s she doing?
+1,8,390.0,Milchick,SethMilchick,unsevered,inside_lumon,Gonna be down to the wire.
+1,8,398.0,Cobel,HarmonyCobel,unsevered,inside_lumon,She’ll make it.
+1,8,400.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Let’s prep for when she makes it.
+1,8,408.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Oh. And I want to schedule a end-of-the quarter wellness session for Mark…one last time.
+1,8,417.0,Milchick,SethMilchick,unsevered,inside_lumon,Really?
+1,8,424.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"Seth. I know that this has been a trying quarter, and you have availed yourself well. Mr. Graner sits with Kier now, and I imagine they’re both very satisfied with you."
+1,8,472.0,Helly,HellyR,innie,inside_lumon,Hey.
+1,8,475.0,Mark,MarkInnie,innie,inside_lumon,Did you…
+1,8,477.0,Helly,HellyR,innie,inside_lumon,I think I did.
+1,8,493.0,Dylan,DylanInnie,innie,inside_lumon,She do it?
+1,8,497.0,Dylan,DylanInnie,innie,inside_lumon,Fuck and yes.
+1,8,499.0,Irving,IrvingInnie,innie,inside_lumon,"Oh, my goodness."
+1,8,521.0,Kier Eagan,KierEagan,unsevered,inside_lumon,"I knew you could do it, Helly R. Even in your darkest moments, I could see you arriving here. In refining your macrodata file, you have brought glory to this company and to me. Kier Eagan. I… I love you. But now I must away, for there are others who need me around the world. Goodbye, Helly.R, and thank you."
+1,8,566.0,Dylan,DylanInnie,innie,inside_lumon,Boom! That’s quota. We did it.
+1,8,570.0,Mark,MarkInnie,innie,inside_lumon,Good work.
+1,8,576.0,Irving,IrvingInnie,innie,inside_lumon,So it’s on now?
+1,8,593.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"Oh, Mark. I don’t know how you knew for the end of the quarter I wanted a heart attack."
+1,8,602.0,Mark,MarkInnie,innie,inside_lumon,"Well, we made it, despite a staffing shake-up."
+1,8,605.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"Yes, and spending half of your time farting around the halls. Still, yes. You made it. Have you decided who you want to stay for the Waffle Party?"
+1,8,616.0,Mark,MarkInnie,innie,inside_lumon,I was thinking Dylan.
+1,8,621.0,Cobel,HarmonyCobel,unsevered,inside_lumon,You know you can choose yourself or anyone but Dylan.
+1,8,625.0,Mark,MarkInnie,innie,inside_lumon,"Yeah, but it’s more his thing, and he really worked hard."
+1,8,637.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"Well, I’ll make the arrangements."
+1,8,639.0,Mark,MarkInnie,innie,inside_lumon,Great.
+1,8,643.0,Mark,MarkInnie,innie,inside_lumon,Really?
+1,8,644.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"Yes. I’m having all department heads do it end-of-quarter. With all this stress, and Mr. Graner retiring and everything. "
+1,8,654.0,Mark,MarkInnie,innie,inside_lumon,Of course.
+1,8,661.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"Mark, all sarcasm aside…"
+1,8,664.0,Mark,MarkInnie,innie,inside_lumon,Yeah.
+1,8,667.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Thank you.
+1,8,670.0,Cobel,HarmonyCobel,unsevered,inside_lumon,I…Lumon needed this. 
+1,8,686.0,Ms. Casey,MsCasey,innie,inside_lumon,Mark.
+1,8,689.0,Mark,MarkInnie,innie,inside_lumon,Ms. Casey.
+1,8,698.0,Mark,MarkInnie,innie,inside_lumon,Where’d the tree go?
+1,8,703.0,Ms. Casey,MsCasey,innie,inside_lumon,You can have a seat.
+1,8,709.0,Mark,MarkInnie,innie,inside_lumon,Why’s everything in boxes?
+1,8,713.0,Ms. Casey,MsCasey,innie,inside_lumon,"Evidently Lumon’s been blessed with a new wellness director. So I’ll be retiring at the conclusion of this session, and the room is…"
+1,8,721.0,Mark,MarkInnie,innie,inside_lumon,What? Wait. When did they tell you?
+1,8,727.0,Ms. Casey,MsCasey,innie,inside_lumon,Just now. Just a moment ago.
+1,8,750.0,Ms. Casey,MsCasey,innie,inside_lumon,"Mark S., you have successfully led your department, Macrodata Refinement, to meet their quarterly quota, and are thus eligible for this special, augmented wellness session."
+1,8,764.0,Mark,MarkInnie,innie,inside_lumon,I didn’t think you’d get fired.
+1,8,769.0,Ms. Casey,MsCasey,innie,inside_lumon,"“Your Outie is kind. Your Outie has brightened people’s days by merely smiling. Your Outie makes time for people, even when…"
+1,8,782.0,Mark,MarkInnie,innie,inside_lumon,"Hey, let me talk to somebody."
+1,8,796.0,Ms. Casey,MsCasey,innie,inside_lumon,I really liked being in the office with you all that day.
+1,8,802.0,Ms. Casey,MsCasey,innie,inside_lumon,I know I vexed you. I know I’m… strange.
+1,8,807.0,Mark,MarkInnie,innie,inside_lumon,"No, you’re not strange."
+1,8,811.0,Ms. Casey,MsCasey,innie,inside_lumon,My life has been 107 hours long. Most of that has been these half-hour sessions.
+1,8,819.0,Ms. Casey,MsCasey,innie,inside_lumon,"For me, my favorite time was the eight hours I spent in your department watching Helly. It’s the longest I’ve ever been awake. I suppose it’s what you could call my good old days."
+1,8,844.0,Mark,MarkInnie,innie,inside_lumon,There must be something we can do.
+1,8,856.0,Ms. Casey,MsCasey,innie,inside_lumon,Why do you care what happens to me?
+1,8,871.0,Mark,MarkInnie,innie,inside_lumon,"Because we’re people, not parts of people."
+1,8,876.0,Mark,MarkInnie,innie,inside_lumon,"Even with what little they gave us, these are our lives."
+1,8,880.0,Mark,MarkInnie,innie,inside_lumon,No one gets to just turn you off.
+1,8,888.0,Ms. Casey,MsCasey,innie,inside_lumon,"You’re nice, Mark."
+1,8,907.0,Ms. Casey,MsCasey,innie,inside_lumon,“Your Outie is kind. Your Outie can set up a tent in under three minutes. Your Outie knows a beautiful rock from a plain one. Your Outie likes giving…
+1,8,927.0,Milchick,SethMilchick,unsevered,inside_lumon,"You know it’s good, right? That they don’t remember each other?"
+1,8,934.0,Milchick,SethMilchick,unsevered,inside_lumon,It means the chips work. It’s a win.
+1,8,943.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"Take her back down to the testing floor, please."
+1,8,1005.0,Ms. Casey,MsCasey,innie,inside_lumon,Do you know if I’m happy up there?
+1,8,1010.0,Milchick,SethMilchick,unsevered,inside_lumon,Of course. You do all sorts of wonderful things.
+1,8,1032.0,Ms. Casey,MsCasey,innie,inside_lumon,Could I just…
+1,8,1035.0,Milchick,SethMilchick,unsevered,inside_lumon,I just have so much to do today.
+1,8,1037.0,Milchick,SethMilchick,unsevered,inside_lumon,On you go.
+1,8,1078.0,Helly,HellyR,innie,inside_lumon,Mark.
+1,8,1080.0,Mark,MarkInnie,innie,inside_lumon,They gave me a wellness check.
+1,8,1083.0,Mark,MarkInnie,innie,inside_lumon,Okay. You’re all set for the waffle party.
+1,8,1086.0,Dylan,DylanInnie,innie,inside_lumon,"How’s Ms. Casey? I mean, I’m over her, but I still wanna be friends."
+1,8,1092.0,Mark,MarkInnie,innie,inside_lumon,They fired her.
+1,8,1094.0,Mark,MarkInnie,innie,inside_lumon,Yeah. She just found out.
+1,8,1095.0,Helly,HellyR,innie,inside_lumon,"Well, can we help her? Is there anything we can do?"
+1,8,1098.0,Mark,MarkInnie,innie,inside_lumon,I don’t know.
+1,8,1102.0,Mark,MarkInnie,innie,inside_lumon,Is everyone sure they wanna do this?
+1,8,1105.0,Milchick,SethMilchick,unsevered,inside_lumon,Any Macrodats ready to party?
+1,8,1108.0,Mark,MarkInnie,innie,inside_lumon,Yeah.
+1,8,1113.0,Milchick,SethMilchick,unsevered,inside_lumon,"Dylan G.’s waffle party will commence at close of day. In the meantime, I’ve ordered the pre-Waffle Party egg bar social for everyone."
+1,8,1122.0,Dylan,DylanInnie,innie,inside_lumon,Yes! Pay dirt! Yeah!
+1,8,1125.0,Milchick,SethMilchick,unsevered,inside_lumon,All of you deserve this for reaching quota.
+1,8,1129.0,Milchick,SethMilchick,unsevered,inside_lumon,But before we begin…a very special gift for a very special Dylan.
+1,8,1138.0,Milchick,SethMilchick,unsevered,inside_lumon,Our three-time R of the Q! A man whose mind is as sharp as his incisors.
+1,8,1145.0,Milchick,SethMilchick,unsevered,inside_lumon,"Right, bud?"
+1,8,1154.0,Helly,HellyR,innie,inside_lumon,Open it.
+1,8,1155.0,Dylan,DylanInnie,innie,inside_lumon,"Yeah, I bet you’d like that, fuckers. But my prize, my eyes, so…"
+1,8,1159.0,Milchick,SethMilchick,unsevered,inside_lumon,"Maybe you should show them, Dylan. Show them what you requested."
+1,8,1165.0,Mark,MarkInnie,innie,inside_lumon,"Yeah, show us, man."
+1,8,1167.0,Dylan,DylanInnie,innie,inside_lumon,Fine.
+1,8,1181.0,Milchick,SethMilchick,unsevered,inside_lumon,"Okay, yeah. Let’s switch up the vibe in here."
+1,8,1190.0,Mark,MarkInnie,innie,inside_lumon,Good?
+1,8,1213.0,Helly,HellyR,innie,inside_lumon,"Jesus, this is actually good."
+1,8,1216.0,Dylan,DylanInnie,innie,inside_lumon,"Yeah, the egg bar is coveted as fuck."
+1,8,1227.0,Milchick,SethMilchick,unsevered,inside_lumon,Look at this thing over here. Looking good.
+1,8,1239.0,Helly,HellyR,innie,inside_lumon,I should be the one to stay behind.
+1,8,1241.0,Dylan,DylanInnie,innie,inside_lumon,Nope.
+1,8,1244.0,Helly,HellyR,innie,inside_lumon,Don’t you wanna see your kid again?
+1,8,1247.0,Dylan,DylanInnie,innie,inside_lumon,What we’re doing tonight is just the first step.
+1,8,1254.0,Helly,HellyR,innie,inside_lumon,Are you sure?
+1,8,1283.0,Natalie,Natalie,unsevered,inside_lumon,Helly R. attempted suicide three weeks ago.
+1,8,1288.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"Yes, she did."
+1,8,1292.0,Natalie,Natalie,unsevered,inside_lumon,How could you not tell us?
+1,8,1296.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Did Milchick give you those?
+1,8,1299.0,Natalie,Natalie,unsevered,inside_lumon,Answer the question.
+1,8,1303.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Am I speaking with the Board?
+1,8,1307.0,Natalie,Natalie,unsevered,inside_lumon,We also know that you’ve been spending time at the home of Mark Scout’s sister.
+1,8,1315.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Right.
+1,8,1317.0,Natalie,Natalie,unsevered,inside_lumon,"It has been decided that you be suspended from your position, effective immediately. You are fired. "
+1,8,1327.0,Cobel,HarmonyCobel,unsevered,inside_lumon,Go—
+1,8,1330.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"Oh, fuck off, Natalie! Is the Board even there?"
+1,8,1342.0,The Board,TheBoard,unsevered,inside_lumon,Yes.
+1,8,1353.0,Cobel,HarmonyCobel,unsevered,inside_lumon,I’m sorry. That was rude.
+1,8,1356.0,Cobel,HarmonyCobel,unsevered,inside_lumon,"I can explain everything to the Board tonight, please."
+1,8,1364.0,Natalie,Natalie,unsevered,inside_lumon,The Board has concluded the call.
+1,8,1402.0,Irving,IrvingInnie,innie,inside_lumon,"“Endow in each swing of your ax or swipe of your pen the sum of your affections, that through me they may be purified and returned. No higher purpose may be found than this. Nor any… higher love.”"
+1,8,1458.0,Helly,HellyR,innie,inside_lumon,I figured it out. The goats lay the eggs.
+1,8,1462.0,Mark,MarkInnie,innie,inside_lumon,"Oh, my God. You got it!"
+1,8,1479.0,Helly,HellyR,innie,inside_lumon,You scared about tonight?
+1,8,1484.0,Mark,MarkInnie,innie,inside_lumon,Yeah. I’m scared of getting caught.
+1,8,1495.0,Helly,HellyR,innie,inside_lumon,"They left us unattended, and thought we’d be too dumb to notice. They won’t see this coming."
+1,8,1505.0,Mark,MarkInnie,innie,inside_lumon,Or we won’t wake up.
+1,8,1517.0,Mark,MarkInnie,innie,inside_lumon,Or we’re all assholes out there.
+1,8,1520.0,Helly,HellyR,innie,inside_lumon,"Well, that’s a given for me."
+1,8,1526.0,Mark,MarkInnie,innie,inside_lumon,"You know, I just hope it turns out I have things I care about. Like, for real."
+1,8,1535.0,Helly,HellyR,innie,inside_lumon,You pretended to care about me pretty well.
+1,8,1543.0,Mark,MarkInnie,innie,inside_lumon,You’re easy to pretend to care about.
+1,8,1553.0,Helly,HellyR,innie,inside_lumon,Thank you. As are you.
+1,8,1558.0,Mark,MarkInnie,innie,inside_lumon,Thanks.
+1,8,1563.0,Milchick,SethMilchick,unsevered,inside_lumon,"Okay, Refiners!"
+1,8,1565.0,Milchick,SethMilchick,unsevered,inside_lumon,"I need to see about a management issue, and this party is over."
+1,8,1569.0,Milchick,SethMilchick,unsevered,inside_lumon,I’ll leave the food.
+1,8,1571.0,Irving,IrvingInnie,innie,inside_lumon,"Thank you, Mr. Milchick."
+1,8,1573.0,Milchick,SethMilchick,unsevered,inside_lumon,"Dylan, I’ll be back to escort you to Perpetuity shortly."
+1,8,1613.0,Milchick,SethMilchick,unsevered,inside_lumon,Key card.
+1,8,1630.0,Milchick,SethMilchick,unsevered,inside_lumon,On you go then.
+1,8,1654.0,Mark,MarkInnie,innie,inside_lumon,"Okay, look, you don’t mess with any other departments."
+1,8,1657.0,Mark,MarkInnie,innie,inside_lumon,It’s just us three.
+1,8,1659.0,Helly,HellyR,innie,inside_lumon,The machine’s designed to be operated by two—
+1,8,1661.0,Dylan,DylanInnie,innie,inside_lumon,"Two people. I’ll be fine. Can I have the stuff, please?"
+1,8,1671.0,Mark,MarkInnie,innie,inside_lumon,"Now, look, it’s likely we’ll all wake up around people. Could be driving or skiing, whatever we do up there. So be ready for anything as you go up the elevator. Okay?"
+1,8,1681.0,Mark,MarkInnie,innie,inside_lumon,"The important thing is you find someone it seems you can trust, and you tell them everything."
+1,8,1687.0,Helly,HellyR,innie,inside_lumon,"And we don’t know how long Dylan will be able to give us, so we can’t get distracted digging into our lives."
+1,8,1691.0,Irving,IrvingInnie,innie,inside_lumon,Right. The mission is the priority.
+1,8,1700.0,Mark,MarkInnie,innie,inside_lumon,I probably should’ve told you guys…
+1,8,1707.0,Mark,MarkInnie,innie,inside_lumon,But I kept this. And there was a part of it that— Well…
+1,8,1722.0,Mark,MarkInnie,innie,inside_lumon,“Our job… is to taste free air.” Your so-called boss may own the clock that taunts you from the wall.
+1,8,1734.0,Mark,MarkInnie,innie,inside_lumon,"But, my…”"
+1,8,1742.0,Dylan,DylanInnie,innie,inside_lumon,Page 197 slaps.
+1,8,1760.0,Irving,IrvingInnie,innie,inside_lumon,"Okay, kids. Let’s find out what’s for dinner."
+1,8,1774.0,Helly,HellyR,innie,inside_lumon,You think we’re about to meet our spouses?
+1,8,1777.0,Mark,MarkInnie,innie,inside_lumon,Maybe.
+1,8,1779.0,Helly,HellyR,innie,inside_lumon,Maybe it’s each other. That’d be a hoot.
+1,8,1783.0,Mark,MarkInnie,innie,inside_lumon,Yeah.
+1,8,1785.0,Mark,MarkInnie,innie,inside_lumon,"Yeah, like, mid-argument over car wash coupons."
+1,8,1790.0,Helly,HellyR,innie,inside_lumon,"“Honey, you’re cutting them wrong!”"
+1,8,1800.0,Helly,HellyR,innie,inside_lumon,Okay.
+1,8,1826.0,Helly,HellyR,innie,inside_lumon,"In case we don’t come back. Or, I don’t know, in case we do?"
+1,8,1831.0,Mark,MarkInnie,innie,inside_lumon,Right.
+1,8,1839.0,Helly,HellyR,innie,inside_lumon,"Good luck out there, boss."
+1,8,1871.0,Dylan,DylanInnie,innie,inside_lumon,“Type. Trackball. Type. Flip. Trackball. Enter. Shift. Enter.” Okay.
+1,8,1882.0,Milchick,SethMilchick,unsevered,inside_lumon,"Are you ready, Dylan G.?"
+1,8,1888.0,Milchick,SethMilchick,unsevered,inside_lumon,Dylan G.?
+1,8,1890.0,Dylan,DylanInnie,innie,inside_lumon,I’ll be out in a minute!
+1,8,1891.0,Dylan,DylanInnie,innie,inside_lumon,"“Select, flip….”"
+1,8,1955.0,Milchick,SethMilchick,unsevered,inside_lumon,Enjoy.
+1,8,2020.0,Cobel,MrsSelvig,unsevered,outside_lumon,Fuck her goddamn soul forever into hell! Filth and fucking fire until she fucking dies! Fuck her and her fucking fake smile!
+1,8,2035.0,Cobel,MrsSelvig,unsevered,outside_lumon,"Oh, God. Fuck her goddamn soul!"
+1,8,2170.0,Cobel,MrsSelvig,unsevered,outside_lumon,No.
+1,8,2185.0,Cobel,MrsSelvig,unsevered,outside_lumon,Why?
+1,8,2252.0,Cobel,MrsSelvig,unsevered,outside_lumon,Mark.
+1,8,2255.0,Mark,MarkOutie,outie,outside_lumon,"Hi, Mrs. Selvig. Sorry to just pop over…"
+1,8,2257.0,Cobel,MrsSelvig,unsevered,outside_lumon,Yes? What is it?
+1,8,2260.0,Mark,MarkOutie,outie,outside_lumon,"Well, I’m headed to Devon and Ricken’s."
+1,8,2263.0,Mark,MarkOutie,outie,outside_lumon,They have that party tonight.
+1,8,2265.0,Mark,MarkOutie,outie,outside_lumon,"Well, Devon asked me to double-check, see if you’re interested in coming."
+1,8,2272.0,Cobel,MrsSelvig,unsevered,outside_lumon,"I am sorry, Mark. I’m just… I’m not feeling quite myself this evening."
+1,8,2278.0,Mark,MarkOutie,outie,outside_lumon,"Oh, no. I get it. I mean, it’s not a funeral. So…"
+1,8,2290.0,Cobel,MrsSelvig,unsevered,outside_lumon,"You know, maybe I could drive my own car."
+1,8,2294.0,Mark,MarkOutie,outie,outside_lumon,Yes!
+1,8,2296.0,Cobel,MrsSelvig,unsevered,outside_lumon,And that way I could leave if I’m uncomfortable or afraid.
+1,8,2299.0,Mark,MarkOutie,outie,outside_lumon,"Sure, yeah. That sounds great."
+1,8,2310.0,Irving,IrvingOutie,outie,outside_lumon,Hey. Did you miss me?
+1,8,2359.0,Ricken,RickenHale,outie,outside_lumon,The elusive Mark.
+1,8,2364.0,Ricken,RickenHale,outie,outside_lumon,Welcome. Welcome.
+1,8,2366.0,Ricken,RickenHale,outie,outside_lumon,"Okay. The reading starts in eight minutes. Mark, you’ve got your copy to follow along, yes?"
+1,8,2374.0,Mark,MarkOutie,outie,outside_lumon,"I… You know, I think I left it by my bed."
+1,8,2380.0,Ricken,RickenHale,outie,outside_lumon,Shoot. Really?
+1,8,2382.0,Ricken,RickenHale,outie,outside_lumon,"Okay, shoot!"
+1,8,2384.0,Ricken,RickenHale,outie,outside_lumon,"And it’s a 15-minute drive back, so you could still catch…You know what? It’s fine."
+1,8,2389.0,Ricken,RickenHale,outie,outside_lumon,Unless you want to.
+1,8,2391.0,Devon,DevonHale,outie,outside_lumon,My friends.
+1,8,2392.0,Mark,MarkOutie,outie,outside_lumon,Hey.
+1,8,2393.0,Ricken,RickenHale,outie,outside_lumon,Baby’s first party for Daddy.
+1,8,2396.0,Mark,MarkOutie,outie,outside_lumon,"Look, she’s so drunk."
+1,8,2397.0,Devon,DevonHale,outie,outside_lumon,"So, there is so much food in there."
+1,8,2399.0,Ricken,RickenHale,outie,outside_lumon,"Rebeck! She may be willing to share her copy with you. But I should ask her directly, or she might be offended."
+1,8,2406.0,Ricken,RickenHale,outie,outside_lumon,Excuse me.
+1,8,2409.0,Mark,MarkOutie,outie,outside_lumon,He is on it.
+1,8,2412.0,Devon,DevonHale,outie,outside_lumon,Sister and brother.
+1,8,2413.0,Devon,DevonHale,outie,outside_lumon,"Gross. Hey, do you wanna give me your coat?"
+1,8,2417.0,Mark,MarkOutie,outie,outside_lumon,This is nice.
+1,8,2418.0,Devon,DevonHale,outie,outside_lumon,Yeah?
+1,8,2420.0,Mark,MarkOutie,outie,outside_lumon,You’re a good wife and mother and stuff.
+1,8,2424.0,Devon,DevonHale,outie,outside_lumon,"Oh, yeah. All glory unto Devon."
+1,8,2427.0,Mark,MarkOutie,outie,outside_lumon,"Yeah, all glory, and screw you."
+1,8,2429.0,Mark,MarkOutie,outie,outside_lumon,"Hey, we should talk later."
+1,8,2431.0,Mark,MarkOutie,outie,outside_lumon,Yeah. I’ve been pondering a decently-sized life change.
+1,8,2435.0,Devon,DevonHale,outie,outside_lumon,Uh-oh.
+1,8,2436.0,Devon,DevonHale,outie,outside_lumon,"Well, I gotta float around and host, but thank you for being here."
+1,8,2439.0,Mark,MarkOutie,outie,outside_lumon,"Yeah, of course. Yeah."
+1,8,2444.0,Cobel,MrsSelvig,unsevered,outside_lumon,"Watch for leakies, Mark."
+1,8,2445.0,Devon,DevonHale,outie,outside_lumon,"Hi, Mrs. Selvig."
+1,8,2479.0,Cobel,MrsSelvig,unsevered,outside_lumon,"But, Mark,"
+1,8,2481.0,Cobel,MrsSelvig,unsevered,outside_lumon,I am sorry I was so terse before.
+1,8,2484.0,Mark,MarkOutie,outie,outside_lumon,"Oh, no, no, no."
+1,8,2487.0,Cobel,MrsSelvig,unsevered,outside_lumon,I just had a bad day at the shop.
+1,8,2490.0,Mark,MarkOutie,outie,outside_lumon,"Well, I’m sorry to hear that. But it’s… Glad you’re here now."
+1,8,2496.0,Cobel,MrsSelvig,unsevered,outside_lumon,Yeah.
+1,8,2498.0,Mark,MarkOutie,outie,outside_lumon,"Work’s just work, right?"
+1,8,2505.0,Cobel,MrsSelvig,unsevered,outside_lumon,Yes.
+1,8,2543.0,Dylan,DylanInnie,innie,inside_lumon,Okay.
+1,8,2547.0,Dylan,DylanInnie,innie,inside_lumon,"Okay, “Trackball, track… Flip timing switch. Type in. Trackball.”"
+1,8,2553.0,Dylan,DylanInnie,innie,inside_lumon,"Okay, so this is…Where’s… Where’s MDR?"
+1,8,2559.0,Dylan,DylanInnie,innie,inside_lumon,Shift.
+1,8,2565.0,Dylan,DylanInnie,innie,inside_lumon,Manage. Confirm. Okay.
+1,8,2575.0,Dylan,DylanInnie,innie,inside_lumon,That’s…
+1,8,2580.0,Dylan,DylanInnie,innie,inside_lumon,“Function.” Boom.
+1,8,2587.0,Dylan,DylanInnie,innie,inside_lumon,Okay. Helly R.
+1,8,2593.0,Dylan,DylanInnie,innie,inside_lumon,Come on. Come on. Come on.
+1,8,2595.0,Dylan,DylanInnie,innie,inside_lumon,Mark. All right. Irving.
+1,8,2623.0,Dylan,DylanInnie,innie,inside_lumon,Fuck.
+1,8,2625.0,Dylan,DylanInnie,innie,inside_lumon,"Okay, “flip.” Irving, Helly, Mark."
+1,8,2634.0,Mark,MarkOutie,outie,outside_lumon,"Well, anyway, I should probabl…"
+1,8,2635.0,Cobel,MrsSelvig,unsevered,outside_lumon,"I don’t mean to be nosy, but…"
+1,8,2637.0,Cobel,MrsSelvig,unsevered,outside_lumon,…I heard you say to Devon something about a life change?
+1,8,2645.0,Mark,MarkOutie,outie,outside_lumon,"Well, I was gonna have a talk with her about my job actually."
+1,8,2651.0,Cobel,MrsSelvig,unsevered,outside_lumon,At Lumon?
+1,8,2652.0,Mark,MarkOutie,outie,outside_lumon,Yeah.
+1,8,2654.0,Mark,MarkOutie,outie,outside_lumon,I was gonna tell her that I’m thinking I might quit.
+1,8,2660.0,Cobel,MrsSelvig,unsevered,outside_lumon,Quit?
+1,8,2665.0,Dylan,DylanInnie,innie,inside_lumon,“Beehive.”
+1,8,2669.0,Dylan,DylanInnie,innie,inside_lumon,"“Lullaby, Open House, Overtime.” Yes."
+1,8,2672.0,Cobel,MrsSelvig,unsevered,outside_lumon,Are you serious?
+1,8,2674.0,Mark,MarkOutie,outie,outside_lumon,Yeah. I just…
+1,8,2677.0,Mark,MarkOutie,outie,outside_lumon,"This severance thing, it… Not sure I need it anymore."
+1,8,2696.0,Dylan,DylanInnie,innie,inside_lumon,Okay.
+1,8,2699.0,Dylan,DylanInnie,innie,inside_lumon,“Now find… A.”
+1,8,2705.0,Dylan,DylanInnie,innie,inside_lumon,Great.
+1,8,2706.0,Cobel,MrsSelvig,unsevered,outside_lumon,Do it.
+1,8,2708.0,Cobel,MrsSelvig,unsevered,outside_lumon,Shit.
+1,8,2712.0,Dylan,DylanInnie,innie,inside_lumon,Come on.
+1,8,2714.0,Cobel,MrsSelvig,unsevered,outside_lumon,"Get away from them, Mark."
+1,8,2725.0,Dylan,DylanInnie,innie,inside_lumon,Come here.

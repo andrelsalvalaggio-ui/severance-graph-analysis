@@ -1,0 +1,92 @@
+﻿season,episode,time,character,pitch,io,action,note,location
+1.0,1.0,31680.0,oMark,Bb,outie,elevator opens,"enters elevator: ID beeps, down arrow turns on",upstairs
+1.0,1.0,32820.0,oMark,G,outie,sleeps,goes to sleep in the elevator,
+1.0,1.0,33120.0,iMark,C#,innie,wakes up,wakes up in the elevator,
+1.0,1.0,120420.0,iMark,Bb,innie,elevator opens,"enters elevator: ID beeps, up arrow turns on",severed floor
+1.0,1.0,121140.0,iMark,G,innie,sleeps,goes to sleep in the elevator,
+1.0,1.0,121380.0,oMark,C#,outie,wakes up,wakes up in the elevator,
+1.0,2.0,18840.0,Helena,C#,outie,wakes up,wakes up in the elevator,
+1.0,2.0,75300.0,Helly,,innie,elevator opens,"scans into the elevator, no ding at all",
+1.0,3.0,181140.0,iMark,Bb,innie,elevator opens,"enters elevator: ID beeps, up arrow turns on",severed floor
+1.0,3.0,181620.0,iMark,G,innie,sleeps,goes to sleep in the elevator,
+1.0,3.0,182220.0,oMark,C#,outie,wakes up,wakes up in the elevator,
+1.0,4.0,6960.0,Helly,Bb,innie,elevator opens,Milchick signs Helly into the elevator. The elevator doors make the high frequency as they open,severed floor
+1.0,4.0,7860.0,Helly,G,innie,sleeps,goes to sleep in the elevator,
+1.0,4.0,7920.0,Helly,C#,innie,wakes up,wakes up in the elevator,
+1.0,4.0,76020.0,Helly,Bb,innie,elevator opens,signs into the elevator,severed floor
+1.0,4.0,76140.0,,Bb,,,The elevator seems to BEGIN descending. Doors do not open. Sound of movement is apparent,upstairs
+1.0,4.0,77040.0,,Bb,,,The elevator arrives and the doors open,severed floor
+1.0,4.0,78060.0,Helly,G,innie,sleeps,goes to sleep in the elevator,
+1.0,4.0,78180.0,Helly,C#,innie,wakes up,wakes up in the elevator,
+1.0,4.0,159180.0,Helly,Bb,innie,elevator opens,scans into the elevator,severed floor
+1.0,5.0,720.0,Helly,G,innie,sleeps,goes to sleep in the elevator,
+1.0,5.0,960.0,Helena,C#,outie,wakes up,wakes up in the elevator,
+1.0,5.0,2100.0,Helena,B natural,outie,elevator opens,"Elevator doors open, Helena inside",severed floor
+1.0,5.0,2580.0,Helena,B natural,outie,elevator opens,"Elevator doors close again, Helena still inside",severed floor
+1.0,5.0,5160.0,Helena,B natural,outie,elevator opens,Elevator doors open to Mark,severed floor
+1.0,5.0,8160.0,iMark,Bb,innie,elevator opens,"Graner scans Mark into the elevator, doors begin to close",severed floor
+1.0,5.0,8640.0,iMark,G,innie,sleeps,goes to sleep in the elevator,
+1.0,5.0,8940.0,oMark,C#,outie,wakes up,wakes up in the elevator,
+1.0,5.0,9360.0,oMark,Bb,outie,elevator opens,Elevator doors close behind oMark,upstairs
+1.0,5.0,16080.0,oMark,G,outie,sleeps,goes to sleep in the elevator,
+1.0,5.0,16140.0,iMark,C#,innie,wakes up,wakes up in the elevator,
+1.0,5.0,30720.0,iMark,Bb,innie,elevator opens,Elevator up button turns on; cut to oMark leaving,severed floor
+1.0,5.0,70320.0,iMark,Bb,innie,elevator opens,"Elevator doors open to Mark, Helly inside",severed floor
+1.0,6.0,99660.0,iDylan,C#,innie,wakes up,wakes up at home,
+1.0,6.0,102360.0,oDylan,C#,outie,wakes up,wakes back up,
+1.0,8.0,17100.0,oMark,G,outie,sleeps,"MDR's outie forms go to sleep in the elevator, four G pitches",
+1.0,8.0,17160.0,oDylan,G,outie,sleeps,"MDR's outie forms go to sleep in the elevator, four G pitches",
+1.0,8.0,17220.0,oIrving,G,outie,sleeps,"MDR's outie forms go to sleep in the elevator, four G pitches",
+1.0,8.0,17280.0,Helena,G,outie,sleeps,"MDR's outie forms go to sleep in the elevator, four G pitches",
+1.0,8.0,17340.0,MDR,C#,innie,wakes up,The innies wake up in the elevator,
+1.0,8.0,63780.0,Gemma,Bb,,testing,is sent down to the testing floor,severed floor
+1.0,8.0,105420.0,iIrving,Bb,innie,elevator opens,Elevator opens for Irving. Does not ding for Helly soon after.,severed floor
+1.0,8.0,108900.0,Helly,Bb,innie,elevator opens,Doors close for Helly. Did not ding for Irving soon before.,severed floor
+1.0,8.0,110460.0,Helly,Bb,innie,elevator opens,Doors close again for Helly,severed floor
+1.0,8.0,111900.0,iMark,Bb,innie,elevator opens,Doors open for Mark,severed floor
+1.0,9.0,780.0,oMDR,G,outie,sleeps,go to sleep on the outside,
+1.0,9.0,960.0,iMDR,C#,innie,wakes up,wake up on the outside,
+1.0,9.0,139200.0,,C#,,,Last sound of Episode 9,
+2.0,1.0,1800.0,iMark,C#,innie,wakes up,wakes up in long hallway,
+2.0,1.0,47220.0,iMark,Bb,innie,elevator opens,Doors open for Mark,severed floor
+2.0,1.0,47520.0,iMark,G,innie,sleeps,goes to sleep in elevator,
+2.0,1.0,47700.0,iMark,C#,outie,wakes up,wakes up in elevator,
+2.0,1.0,48060.0,iMark,G,innie,wakes up,wakes up in elevator,
+2.0,1.0,55440.0,iMark,Bb,innie,elevator opens,Doors open for Mark,severed floor
+2.0,1.0,55740.0,iMark,Bb,innie,elevator opens,Doors open for Mark,severed floor
+2.0,1.0,67200.0,iMark,Bb,innie,elevator opens,Doors open for Mark,severed floor
+2.0,1.0,69120.0,iMark,G,innie,sleeps,goes to sleep in elevator,
+2.0,1.0,72360.0,iMark,C#,innie,wakes up,wakes up in elevator,
+2.0,1.0,75000.0,iDylan,Bb,innie,elevator opens,Doors open for Dylan,severed floor
+2.0,1.0,76680.0,iIrving,Bb,innie,elevator opens,Doors open for Irving,severed floor
+2.0,1.0,79200.0,Helena,B natural,innie,elevator opens,Doors open for 'Helly',severed floor
+2.0,2.0,133200.0,oMark,Bb,outie,elevator opens,Doors open for Mark,upstairs
+2.0,2.0,133320.0,oMark,Bb,outie,elevator opens,Doors open for Mark,upstairs
+2.0,2.0,133800.0,oMark,Bb,outie,elevator opens,Doors open for Mark,upstairs
+2.0,2.0,134760.0,oMark,G,outie,sleeps,goes to sleep in elevator,
+2.0,2.0,135060.0,oMark,C#,outie,wakes up,we see a zoom in on Mark's eye,
+2.0,2.0,135420.0,oMark,C#,outie,wakes up,we see the door and presume Mark is inside waking up (but no visual confirmation),
+2.0,2.0,135540.0,oMark,Bb,outie,elevator opens,Doors open for Mark,upstairs
+2.0,2.0,143100.0,oMark,Bb,outie,elevator opens,Doors open for Mark,upstairs
+2.0,2.0,143520.0,oMark,G,outie,sleeps,goes to sleep in elevator,
+2.0,2.0,145200.0,oDylan,Bb,outie,elevator opens,Doors open for Dylan,upstairs
+2.0,2.0,145620.0,oDylan,G,outie,sleeps,goes to sleep in elevator,
+2.0,2.0,147060.0,oIrving,Bb,outie,elevator opens,Doors open for Irving,upstairs
+2.0,2.0,147420.0,oIrving,G,outie,sleeps,goes to sleep in elevator,
+2.0,2.0,149580.0,Helena,Bb,outie,elevator opens,Doors open for Helena,upstairs
+2.0,4.0,900.0,iIrving,G,innie,wakes up,Irving wakes up on a frozen lake at Woe's Hollow,
+2.0,4.0,170040.0,Helly,C#,innie,wakes up,Helly wakes up after Milchick removes the Glasgow,
+2.0,5.0,12600.0,Exports hall man [Doctor],Bb,innie,elevator opens,Export hall doors open,severed floor
+2.0,5.0,13380.0,Exports hall man [Doctor],Bb,innie,elevator opens,Export hall doors close,severed floor
+2.0,5.0,34020.0,Helena,Bb,outie,elevator opens,Doors open for Helena,upstairs
+2.0,5.0,35220.0,Helena,C#,innie,wakes up,Helly wakes up on severed floor,
+2.0,5.0,122700.0,iMark,Bb,innie,elevator opens,Doors open for Mark,severed floor
+2.0,5.0,129360.0,iMark,Bb,innie,elevator opens,Doors close for Mark after Milchick threatens him on the elevator,severed floor
+2.0,7.0,39000.0,Gemma,C#,innie,wakes up,Gemma wakes up in Dentist room (Wellington),
+2.0,7.0,124140.0,Gemma,C#,innie,wakes up,Gemma wakes up to a Christmas scene where she is writing thank you notes (Allentown),
+2.0,7.0,152280.0,Gemma,Bb,outie,elevator opens,Doors open for Gemma,severed floor
+2.0,7.0,152700.0,Gemma,G,outie,sleeps,Gemma transitions in exports hall elevator,
+2.0,7.0,156720.0,Gemma,C#,innie,wakes up,Ms.Casey wakes up in exports hall,
+2.0,7.0,162900.0,Gemma,Bb,innie,elevator opens,Doors open for Ms. Casey in exports hall,severed floor
+2.0,9.0,47580.0,Helena,B natural,innie,elevator opens,Doors open for Helly/Helena on the severed floor,severed floor
+2.0,9.0,144300.0,iDylan,Bb,innie,elevator opens,Doors close for Dylan,severed floor

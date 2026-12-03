@@ -1,0 +1,292 @@
+﻿season,episode,timestamp,speaker_raw,speaker_canonical,state,context,dialogue
+1,9,18.0,Cobel,MrsSelvig,unsevered,otc_outside,"I said, “Are you all right?”"
+1,9,22.0,Cobel,MrsSelvig,unsevered,otc_outside,Maybe you should talk to your sister. It’s an important decision.
+1,9,26.0,Mark,MarkInnie,innie,otc_outside,My sister?
+1,9,30.0,Cobel,MrsSelvig,unsevered,otc_outside,Mark?
+1,9,31.0,Cobel,MrsSelvig,unsevered,otc_outside,Are you sure you’re okay?
+1,9,34.0,Mark,MarkInnie,innie,otc_outside,"Yes. I’m sorry, I just… I got a little woozy and then… I’m gonna stop by the bathroom."
+1,9,42.0,Cobel,MrsSelvig,unsevered,otc_outside,Uh-uh. I think it’s the other way.
+1,9,49.0,Mark,MarkInnie,innie,otc_outside,Right.
+1,9,96.0,Natalie,Natalie,unsevered,otc_outside,I don’t know if I hate senators or congressmen more.
+1,9,101.0,Natalie,Natalie,unsevered,otc_outside,How many of those have you had?
+1,9,103.0,Helly,HellyR,innie,otc_outside,Just this one.
+1,9,104.0,Natalie,Natalie,unsevered,otc_outside,Good. We need you nimble. We gotta get down there. You’re on in 20.
+1,9,108.0,Natalie,Natalie,unsevered,otc_outside,I was on with the Board earlier. They’re really grateful for this.
+1,9,112.0,Natalie,Natalie,unsevered,otc_outside,Gabby.
+1,9,115.0,Gabby,GabbyArteta,outie,otc_outside,Hi.
+1,9,117.0,Natalie,Natalie,unsevered,otc_outside,"Gabby, this is Helena Eagan."
+1,9,121.0,Gabby,GabbyArteta,outie,otc_outside,"My gosh. Helena, so good to finally meet you."
+1,9,128.0,Helly,HellyR,innie,otc_outside,Likewise.
+1,9,253.0,Dylan,DylanInnie,innie,inside_lumon,"This better be working, assholes."
+1,9,274.0,Mark,MarkInnie,innie,otc_outside,Where am I? Where am I?
+1,9,286.0,Devon,DevonHale,outie,otc_outside,"Mark. You okay, milady?"
+1,9,290.0,Devon,DevonHale,outie,otc_outside,"So, Rebeck smells weird."
+1,9,292.0,Mark,MarkInnie,innie,otc_outside,Rebeck smells weird?
+1,9,294.0,Devon,DevonHale,outie,otc_outside,"Yeah, she was making chewing noises, but she was not chewing. Just be prepared ’cause you might have to share a book with her."
+1,9,300.0,Mark,MarkInnie,innie,otc_outside,"A book, right."
+1,9,302.0,Devon,DevonHale,outie,otc_outside,The one you forgot to bring even though I did remind you.
+1,9,304.0,Mark,MarkInnie,innie,otc_outside,"Right. Yeah, I’m sure… Sorry."
+1,9,306.0,Devon,DevonHale,outie,otc_outside,That’s okay. Okay. Okay.
+1,9,312.0,Mark,MarkInnie,innie,otc_outside,How’s our baby?
+1,9,315.0,Devon,DevonHale,outie,otc_outside,Our… I’m gonna assume you mean that in the “it takes a village” sense. And she’s good. She’s hungry.
+1,9,321.0,Devon,DevonHale,outie,otc_outside,I wanna have the life change talk. I just need to pump before I die.
+1,9,325.0,Devon,DevonHale,outie,otc_outside,I’ll be really fast. Okay.
+1,9,372.0,Irving,IrvingInnie,innie,otc_outside,Hey. Hi. Hi.
+1,9,386.0,Irving,IrvingInnie,innie,otc_outside,“Radar.”
+1,9,388.0,Patton,Patton,outie,otc_outside,What’s the thesis?
+1,9,390.0,Danise,Danise,outie,otc_outside,I agree. It’s very confused.
+1,9,392.0,Patton,Patton,outie,otc_outside,"Mark, hello."
+1,9,396.0,Mark,MarkInnie,innie,otc_outside,"Hey, guys. What’s up?"
+1,9,397.0,Danise,Danise,outie,otc_outside,"Patton, no."
+1,9,399.0,Patton,Patton,outie,otc_outside,we were just discussing whether it might have been a wiser move for your sister to put off introducing the child until after tonight’s event.
+1,9,405.0,Danise,Danise,outie,otc_outside,"Mark, you don’t have to weigh in on that."
+1,9,407.0,Patton,Patton,outie,otc_outside,Obviously the child is an absolute angel.
+1,9,411.0,Danise,Danise,outie,otc_outside,"Exactly, it’s his sister."
+1,9,413.0,Mark,MarkInnie,innie,otc_outside,Excuse me.
+1,9,417.0,Danise,Danise,outie,otc_outside,"Well, that was awkward."
+1,9,420.0,Mark,MarkInnie,innie,otc_outside,"Okay, so my sister has the baby. And Cobel is here?"
+1,9,428.0,Rebeck,Rebeck,outie,otc_outside,I’ve been asked to share my book with you.
+1,9,431.0,Mark,MarkInnie,innie,otc_outside,So I’ve heard. Rebecca?
+1,9,433.0,Rebeck,Rebeck,outie,otc_outside,"Rebeck. I have small eyes, so I have to read pretty close."
+1,9,436.0,Mark,MarkInnie,innie,otc_outside,"Okay. Well, I’m…I’m sure that’ll be fine. If you’ll excuse me?"
+1,9,439.0,Rebeck,Rebeck,outie,otc_outside,And I have some sores on the back of my head from my bird.
+1,9,442.0,Rebeck,Rebeck,outie,otc_outside,You might see them.
+1,9,445.0,Mark,MarkInnie,innie,otc_outside,Hey.
+1,9,447.0,Devon,DevonHale,outie,otc_outside,"Hello, Mark."
+1,9,449.0,Devon,DevonHale,outie,otc_outside,"I pumped, so it’s Miller time. Okay, so life change. What’s happening?"
+1,9,456.0,Mark,MarkInnie,innie,otc_outside,"We’re, this is gonna sound weird… We’re close, you and I?"
+1,9,464.0,Devon,DevonHale,outie,otc_outside,What do you… What’s going on?
+1,9,467.0,Mark,MarkInnie,innie,otc_outside,Can we talk privately?
+1,9,468.0,Mark,MarkInnie,innie,otc_outside,I just have to…
+1,9,471.0,Ricken,RickenHale,outie,otc_outside,"we are nearing that hour, so if you’d all peacefully waft in the living room…"
+1,9,475.0,Devon,DevonHale,outie,otc_outside,Okay. Let’s talk at the first reflection break.
+1,9,477.0,Devon,DevonHale,outie,otc_outside,Okay?
+1,9,511.0,Gabby,GabbyArteta,outie,otc_outside,You just don’t realize how much kids are gonna change your life. But they do.
+1,9,516.0,Helly,HellyR,innie,otc_outside,How many kids do you have?
+1,9,521.0,Angelo,AngeloArteta,outie,otc_outside,"Hey, there you are."
+1,9,523.0,Natalie,Natalie,unsevered,otc_outside,"Angelo, great to see you."
+1,9,525.0,Gabby,GabbyArteta,outie,otc_outside,"Helena, this is my husband, Angelo Arteta."
+1,9,529.0,Angelo,AngeloArteta,outie,otc_outside,"Helena, nice to meet you."
+1,9,531.0,Natalie,Natalie,unsevered,otc_outside,I’ve gotta hop backstage.
+1,9,532.0,Natalie,Natalie,unsevered,otc_outside,I’ll see you in a second.
+1,9,534.0,Angelo,AngeloArteta,outie,otc_outside,"Lovely to see you, Natalie."
+1,9,537.0,Angelo,AngeloArteta,outie,otc_outside,You okay?
+1,9,541.0,Helly,HellyR,innie,otc_outside,Wow. Three kids.
+1,9,542.0,Gabby,GabbyArteta,outie,otc_outside,Couldn’t have done it without a little help.
+1,9,545.0,Gabby,GabbyArteta,outie,otc_outside,"I mean, the idea that people would want to outlaw severance."
+1,9,551.0,Helly,HellyR,innie,otc_outside,I know.
+1,9,571.0,Angelo,AngeloArteta,outie,otc_outside,"The photo display is very moving. I already knew how I’d be voting, but I think…"
+1,9,578.0,Angelo,AngeloArteta,outie,otc_outside,"Well, seeing that and seeing you and hearing what you have to say, all of this could really make a difference."
+1,9,586.0,Helly,HellyR,innie,otc_outside,I hope so.
+1,9,588.0,Angelo,AngeloArteta,outie,otc_outside,Let’s change some minds.
+1,9,591.0,Helly,HellyR,innie,otc_outside,"Well, I’m certainly gonna try."
+1,9,593.0,Angelo,AngeloArteta,outie,otc_outside,Thank you. And please thank your father if you see him.
+1,9,602.0,Helly,HellyR,innie,otc_outside,I will.
+1,9,615.0,Rebeck,Rebeck,outie,otc_outside,Mark. Come here. Saved us a seat.
+1,9,624.0,Rebeck,Rebeck,outie,otc_outside,I just have to find my glasses.
+1,9,628.0,Rebeck,Rebeck,outie,otc_outside,"Mark, can you just hold that for a second?"
+1,9,630.0,Mark,MarkInnie,innie,otc_outside,Yeah.
+1,9,640.0,Mark,MarkInnie,innie,otc_outside,"Oh, my God."
+1,9,643.0,Ricken,RickenHale,outie,otc_outside,"Sorry, you can’t unring the bell-ringing app apparently."
+1,9,652.0,Ricken,RickenHale,outie,otc_outside,Okay. Thank you all for being here.
+1,9,656.0,Ricken,RickenHale,outie,otc_outside,"Before we start, there is one person that I would like to thank first and foremost. Family is both my bedrock and my inspiration. So I dedicate the reading to my firstborn daughter, who is here tonight. Eleanor, I love you."
+1,9,680.0,Mark,MarkInnie,innie,otc_outside,My brother-in-law.
+1,9,682.0,Ricken,RickenHale,outie,otc_outside,And with that… I begin.
+1,9,690.0,Ricken,RickenHale,outie,otc_outside,"“It’s said that as a child, Wolfgang Mozart killed another boy by slamming his head in a piano. Don’t worry. My research for this book has proven the claim untrue. As your heart rate settles though,”"
+1,9,705.0,Ricken,RickenHale,outie,otc_outside,“consider the power an author…”
+1,9,708.0,Cobel,MrsSelvig,unsevered,otc_outside,Can I look at her book too?
+1,9,710.0,Cobel,MrsSelvig,unsevered,otc_outside,I can crane.
+1,9,712.0,Ricken,RickenHale,outie,otc_outside,“…can hold over a reader…”
+1,9,714.0,Ricken,RickenHale,outie,otc_outside,"“…heretofore called you. But what, indeed, is *you*?”"
+1,9,722.0,Angelo,AngeloArteta,outie,otc_outside,Good luck tonight.
+1,9,724.0,Gabby,GabbyArteta,outie,otc_outside,"It was great to meet you, Helena."
+1,9,727.0,Ricken,RickenHale,outie,otc_outside,“How can *you* mean different things to millions of readers around a vast Earth?”
+1,9,733.0,Ricken,RickenHale,outie,otc_outside,"“And perhaps, most importantly, who are you?”"
+1,9,830.0,Ricken,RickenHale,outie,otc_outside,"“All creatures, from the leaping cat to the cowering shrew, think of themselves as *you,* a logical center for the universe. Yet the cat eats the shrew, and we, like Schrödinger, live on to wonder what it means.” End of chapter."
+1,9,854.0,Ricken,RickenHale,outie,otc_outside,Let’s all take a seven-minute reflection break and then come back.
+1,9,860.0,Ricken,RickenHale,outie,otc_outside,Balf. Prepare the neti pot.
+1,9,863.0,Rebeck,Rebeck,outie,otc_outside,It was transformative.
+1,9,865.0,Rebeck,Rebeck,outie,otc_outside,I’m gonna have to change my name again.
+1,9,867.0,Cobel,MrsSelvig,unsevered,otc_outside,What a wordsmith. He seemed to have a little something in his throat.
+1,9,871.0,Mark,MarkInnie,innie,otc_outside,"Oh, yeah."
+1,9,873.0,Devon,DevonHale,outie,otc_outside,"I’m gonna see if she’ll have more bottle. Give me a couple of minutes, then meet me in the baby room?"
+1,9,876.0,Mark,MarkInnie,innie,otc_outside,Okay.
+1,9,882.0,Mark,MarkInnie,innie,otc_outside,Excuse me.
+1,9,894.0,Mark,MarkInnie,innie,otc_outside,Mr. Hale… Ricken?
+1,9,897.0,Ricken,RickenHale,outie,otc_outside,I don’t know why my voice shakes like that. I sound like a sad old hamburger waiter prattling on about sauces.
+1,9,905.0,Ricken,RickenHale,outie,otc_outside,"“Hamburger waiter.” What the fuck is that? Jesus, why do I ever open my buffoon mouth?"
+1,9,910.0,Mark,MarkInnie,innie,otc_outside,It’s going great.
+1,9,911.0,Mark,MarkInnie,innie,otc_outside,"I mean, the book is brilliant, and…"
+1,9,914.0,Ricken,RickenHale,outie,otc_outside,"Thank you, but you don’t have to say that. I’m well aware of how I come across to you."
+1,9,918.0,Mark,MarkInnie,innie,otc_outside,"What? No, I mean it. The… Your book, it… It opened up the world for me."
+1,9,925.0,Ricken,RickenHale,outie,otc_outside,"Mark, are you okay?"
+1,9,926.0,Mark,MarkInnie,innie,otc_outside,Yes. This book changed my whole life.
+1,9,931.0,Ricken,RickenHale,outie,otc_outside,You actually read it?
+1,9,933.0,Mark,MarkInnie,innie,otc_outside,"Ricken, are we friends?"
+1,9,938.0,Ricken,RickenHale,outie,otc_outside,"Look, I know I sometimes make you feel “less than” for having had the procedure. And I regret that."
+1,9,944.0,Ricken,RickenHale,outie,otc_outside,You had to deal with Gemma’s passing in a way that was best for you.
+1,9,949.0,Ricken,RickenHale,outie,otc_outside,"You know, I was scrolling through old pictures this morning, and I found one of the four of us on the crest hike."
+1,9,956.0,Ricken,RickenHale,outie,otc_outside,You remember the funny bees?
+1,9,960.0,Ricken,RickenHale,outie,otc_outside,"Yeah, sure. I should."
+1,9,964.0,Balf,Balf,outie,otc_outside,Ricken. The neti pot is warm.
+1,9,967.0,Ricken,RickenHale,outie,otc_outside,"Mark, I need to flush my sinuses. But thank you. You have no idea how much this has meant to me."
+1,9,984.0,Cobel,MrsSelvig,unsevered,otc_outside,"Mark, I was worried about you."
+1,9,986.0,Mark,MarkInnie,innie,otc_outside,I’m fine. Thanks. I’m just going to check on my sister.
+1,9,991.0,Cobel,MrsSelvig,unsevered,otc_outside,"When you hugged me before, you suddenly became tense. What was that?"
+1,9,997.0,Mark,MarkInnie,innie,otc_outside,I didn’t know I did.
+1,9,998.0,Cobel,MrsSelvig,unsevered,otc_outside,"Well, you did. You’re tense now."
+1,9,1001.0,Mark,MarkInnie,innie,otc_outside,"Yeah, sorry, it’s just parties."
+1,9,1004.0,Cobel,MrsSelvig,unsevered,otc_outside,Did you mean what you said before? About your plans.
+1,9,1011.0,Mark,MarkInnie,innie,otc_outside,Of course.
+1,9,1013.0,Cobel,MrsSelvig,unsevered,otc_outside,Tell me more.
+1,9,1019.0,Mark,MarkInnie,innie,otc_outside,"You know, I’m so sorry. I’m just…I’m on uncle duty for my sister. So I’ll be right back."
+1,9,1024.0,Mark,MarkInnie,innie,otc_outside,Okay?
+1,9,1026.0,Mark,MarkInnie,innie,otc_outside,"Okay. Thanks, Ms. Cobel."
+1,9,1077.0,Devon,DevonHale,outie,otc_outside,"I know. Hey, there you are."
+1,9,1080.0,Devon,DevonHale,outie,otc_outside,"No, I know. I just have to deal with her. She’s having a meltdown. But just meet me in there, okay?"
+1,9,1084.0,Mark,MarkInnie,innie,otc_outside,"Okay, I’ll just… Wait. Okay."
+1,9,1094.0,Devon,DevonHale,outie,otc_outside,"Thank God, Mrs. Selvig. Hi. Can you take her for a sec while I talk to Mark?"
+1,9,1098.0,Cobel,MrsSelvig,unsevered,otc_outside,"Of course, love."
+1,9,1100.0,Cobel,MrsSelvig,unsevered,otc_outside,Is Mark all right?
+1,9,1102.0,Devon,DevonHale,outie,otc_outside,"Thank you, you’re an angel."
+1,9,1115.0,Devon,DevonHale,outie,otc_outside,Okay… I’m all yours.
+1,9,1130.0,Helly,HellyR,innie,otc_outside,"My name is Helena, and I’m an Eagan."
+1,9,1135.0,Helly,HellyR,innie,otc_outside,"So, one of the things you learn growing up as an Eagan is that the workers are our family. And I remember being confused about that as a kid, because I thought that meant I had a few hundred thousand literal brothers and sisters scattered around the world. Oh, my God."
+1,9,1149.0,Helly,HellyR,innie,otc_outside,"But as I grew older, I learned that it’s about shared ideals. My dad used to make me recite the nine Core Principles before bed every night, which I can’t say I always did happily. Sorry, Dad."
+1,9,1160.0,Helly,HellyR,innie,otc_outside,"But those are now the values that I share with everyone who works at Lumon, and that’s what makes them my family. And I would never ever ask them to do anything that I’m not willing or excited to do myself."
+1,9,1173.0,Helly,HellyR,innie,otc_outside,"Look, my dad would love for me to sit here and say that I’m taking this job out of loyalty and that it was the spirit of Kier Eagan calling me to service."
+1,9,1184.0,Helly,HellyR,innie,otc_outside,But I took a severed job because it sounds freaking awesome.
+1,9,1190.0,Helly,HellyR,innie,otc_outside,"So, no, I don’t think severance divides us. I think it brings us together."
+1,9,1214.0,Milchick (voicemail),SethMilchick,unsevered,otc_outside,Greetings. I’m not here right now…
+1,9,1215.0,Cobel,HarmonyCobel,unsevered,otc_outside,"Goddamn it, Milchick!"
+1,9,1331.0,Event Coordinator,EventCoordinator,outie,otc_outside,"Helena. She’s in here, sir."
+1,9,1344.0,Jame,JameEagan,outie,otc_outside,Helena.
+1,9,1348.0,Jame,JameEagan,outie,otc_outside,You look so nice. Like a film.
+1,9,1356.0,Helly,HellyR,innie,otc_outside,Thank you.
+1,9,1361.0,Jame,JameEagan,outie,otc_outside,Are you…Are you still in pain?
+1,9,1368.0,Helly,HellyR,innie,otc_outside,I’m not. Not anymore.
+1,9,1378.0,Jame,JameEagan,outie,otc_outside,I cried in my bed when they told me what she tried to do to you. What that Innie tried to do. I…
+1,9,1389.0,Jame,JameEagan,outie,otc_outside,Thank you for going through with this. The Grandfather would cherish what you’ve done. And one day you will sit with me at my revolving.
+1,9,1405.0,Jame,JameEagan,outie,otc_outside,Are you feeling well?
+1,9,1407.0,Helly,HellyR,innie,otc_outside,"Yeah. I think, I think the drink just hit me a little bit."
+1,9,1415.0,Jame,JameEagan,outie,otc_outside,You’ll be all right for the speech?
+1,9,1419.0,Helly,HellyR,innie,otc_outside,For my speech. Yeah. Of course.
+1,9,1424.0,Jame,JameEagan,outie,otc_outside,Do you remember when I brought home the first chip to show you? The prototype. It had the blue and green lights back then.
+1,9,1438.0,Helly,HellyR,innie,otc_outside,Yeah.
+1,9,1440.0,Jame,JameEagan,outie,otc_outside,"I remember you said to me, “It’s so pretty, Daddy. Everybody in the whole world should get one.”"
+1,9,1451.0,Jame,JameEagan,outie,otc_outside,They will. Because of you. They’ll all be Kier’s children.
+1,9,1465.0,Natalie,Natalie,unsevered,otc_outside,Mr. Eagan. Helena. It’s time to head to stage.
+1,9,1494.0,Helly,HellyR,innie,otc_outside,Forgive me for the harm I’ve caused this world. None may atone for my actions…but me. And only in me shall their stain live on. All I can be is sorry. And that is all I am.
+1,9,1626.0,Devon,DevonHale,outie,otc_outside,You swear you’re not fucking with me?
+1,9,1629.0,Mark,MarkInnie,innie,otc_outside,I swear.
+1,9,1631.0,Devon,DevonHale,outie,otc_outside,This is so insane.
+1,9,1633.0,Mark,MarkInnie,innie,otc_outside,"They need to send people down to check every inch of that place. Like, inspectors or whatever. Is that a thing? Inspectors?"
+1,9,1639.0,Devon,DevonHale,outie,otc_outside,Yeah. There are inspectors.
+1,9,1642.0,Devon,DevonHale,outie,otc_outside,"Mark has b… I mean, out here, you have been trying to figure out what Lumon does. What you do."
+1,9,1647.0,Mark,MarkInnie,innie,otc_outside,Okay. I just…I just want to know why. Why he put me in there.
+1,9,1666.0,Devon,DevonHale,outie,otc_outside,He lost his wife. You lost your wife. A little before you started at Lumon.
+1,9,1672.0,Mark,MarkInnie,innie,otc_outside,Gemma.
+1,9,1675.0,Devon,DevonHale,outie,otc_outside,"It was a car accident, and, at first, you tried to keep teaching."
+1,9,1681.0,Mark,MarkInnie,innie,otc_outside,I was a teacher?
+1,9,1683.0,Devon,DevonHale,outie,otc_outside,"A professor. Of history. You tried to go back to teaching three weeks after she died, and it was a disaster. She was just still in your veins, you know? Making everything hurt."
+1,9,1700.0,Devon,DevonHale,outie,otc_outside,Which is why I guess you thought the severed job would…
+1,9,1707.0,Devon,DevonHale,outie,otc_outside,He hoped you’d be spared from the pain.
+1,9,1718.0,Mark,MarkInnie,innie,otc_outside,It’s a nice name. Gemma.
+1,9,1723.0,Devon,DevonHale,outie,otc_outside,Yeah.
+1,9,1726.0,Devon,DevonHale,outie,otc_outside,We were all really close. It was great.
+1,9,1730.0,Devon,DevonHale,outie,otc_outside,She was wonderful. She made you wonderful.
+1,9,1783.0,Milchick,SethMilchick,unsevered,inside_lumon,They told me not to talk to you.
+1,9,1784.0,Cobel,HarmonyCobel,unsevered,otc_outside,The goddamn OTC’s been triggered! Mark S. is his fucking Innie!
+1,9,1789.0,Milchick,SethMilchick,unsevered,inside_lumon,What? That’s not possible.
+1,9,1792.0,Cobel,HarmonyCobel,unsevered,otc_outside,It’s Dylan. They’ve been plotting this all along.
+1,9,1795.0,Milchick,SethMilchick,unsevered,inside_lumon,Helly’s at the gala.
+1,9,1796.0,Cobel,HarmonyCobel,unsevered,otc_outside,"I’ll take care of Helly. I’ll fix it like I fix everything. Get to the Security Office, and shut it off now!"
+1,9,1804.0,Milchick,SethMilchick,unsevered,inside_lumon,Shit!
+1,9,1825.0,Milchick,SethMilchick,unsevered,inside_lumon,Goddamn it! Dylan! Dylan!
+1,9,1829.0,Milchick,SethMilchick,unsevered,inside_lumon,"I know you’re in there, Dylan. Open the door!"
+1,9,1831.0,Dylan,DylanInnie,innie,inside_lumon,"Fuck you, Mr. Milchick!"
+1,9,1834.0,Milchick,SethMilchick,unsevered,inside_lumon,Dylan! Dylan!
+1,9,1839.0,Devon,DevonHale,outie,otc_outside,"I mean, Ricken knows a lot of high-end journalists in New York."
+1,9,1841.0,Mark,MarkInnie,innie,otc_outside,And you think that’s better than the police?
+1,9,1843.0,Devon,DevonHale,outie,otc_outside,"Well, Lumon has their hands in so many pies. Sorry, do you understand metaphor?"
+1,9,1847.0,Mark,MarkInnie,innie,otc_outside,"Yeah, hands in pies. I get it."
+1,9,1849.0,Devon,DevonHale,outie,otc_outside,I think we have to be really careful about who we talk to.
+1,9,1851.0,Mark,MarkInnie,innie,otc_outside,Okay.
+1,9,1853.0,Mark,MarkInnie,innie,otc_outside,I don’t know. Maybe an hour?
+1,9,1855.0,Devon,DevonHale,outie,otc_outside,Right. Because once your bosses find out…
+1,9,1857.0,Mark,MarkInnie,innie,otc_outside,"Jesus, I totally forgot. Cobel! Why is Cobel here?"
+1,9,1861.0,Devon,DevonHale,outie,otc_outside,What?
+1,9,1862.0,Mark,MarkInnie,innie,otc_outside,My boss from Lumon. Ms. Cobel. She’s at this party.
+1,9,1865.0,Devon,DevonHale,outie,otc_outside,What are you talking about?
+1,9,1866.0,Mark,MarkInnie,innie,otc_outside,"I mean, she’s dressed different. Kind of a flowy, purple outfit, silver hair."
+1,9,1873.0,Devon,DevonHale,outie,otc_outside,"Mark, are you talking about Mrs. Selvig?"
+1,9,1875.0,Mark,MarkInnie,innie,otc_outside,"Maybe, but her name is Harmony Cobel."
+1,9,1878.0,Devon,DevonHale,outie,otc_outside,And she works at Lumon?
+1,9,1880.0,Mark,MarkInnie,innie,otc_outside,"Yeah, she’s my boss."
+1,9,1881.0,Devon,DevonHale,outie,otc_outside,Jesus fucking Christ.
+1,9,1910.0,Milchick,SethMilchick,unsevered,inside_lumon,"Dylan. Why are you doing this, man?"
+1,9,1914.0,Milchick,SethMilchick,unsevered,inside_lumon,Come on. You are the Refiner of the Quarter!
+1,9,1918.0,Ricken,RickenHale,outie,otc_outside,"“While most cultures view sex as ugly or foul, I’ve always seen it…”"
+1,9,1921.0,Devon,DevonHale,outie,otc_outside,Mrs. Selvig?
+1,9,1923.0,Ricken,RickenHale,outie,otc_outside,What?
+1,9,1925.0,Devon,DevonHale,outie,otc_outside,Do you…
+1,9,1925.0,Devon,DevonHale,outie,otc_outside,Mrs. Selvig?
+1,9,1927.0,Ricken,RickenHale,outie,otc_outside,What is going on?
+1,9,1929.0,Ricken,RickenHale,outie,otc_outside,"What? Excuse me a moment, okay. Honey? What did you say?"
+1,9,1934.0,Devon,DevonHale,outie,otc_outside,Mrs. Selvig has Eleanor. Did you see her?
+1,9,1940.0,Devon,DevonHale,outie,otc_outside,"Oh, my God."
+1,9,1942.0,Devon,DevonHale,outie,otc_outside,"Oh, my God. Her car’s gone."
+1,9,1944.0,Devon,DevonHale,outie,otc_outside,"I gave her the baby, and she left!"
+1,9,1946.0,Ricken,RickenHale,outie,otc_outside,She left? With Eleanor?
+1,9,1949.0,Devon,DevonHale,outie,otc_outside,and she left!
+1,9,1950.0,Ricken,RickenHale,outie,otc_outside,Have we looked everywhere?
+1,9,1952.0,Ricken,RickenHale,outie,otc_outside,"Okay, let’s go inside and look."
+1,9,1953.0,Devon,DevonHale,outie,otc_outside,"Oh, my God!"
+1,9,1979.0,Milchick,SethMilchick,unsevered,inside_lumon,"I bet the tempers were disappointed. I can still get you back in there. I can get you any perk you want, Dylan."
+1,9,1986.0,Milchick,SethMilchick,unsevered,inside_lumon,"Hey, there’s stuff you don’t even know about. There’s paintball, there’s coffee cozies."
+1,9,1993.0,Milchick,SethMilchick,unsevered,inside_lumon,"Dylan, come on!"
+1,9,1995.0,Milchick,SethMilchick,unsevered,inside_lumon,"Just say the word, and I’ll get you a coffee cozy literally right now, Dylan."
+1,9,1998.0,Milchick,SethMilchick,unsevered,inside_lumon,"Come on, man!"
+1,9,1999.0,Dylan,DylanInnie,innie,inside_lumon,I wanna remember my fucking kid being born!
+1,9,2005.0,Milchick,SethMilchick,unsevered,inside_lumon,"You have two others. I can tell you about ’em. Open the door, and I’ll tell you their names."
+1,9,2012.0,Milchick,SethMilchick,unsevered,inside_lumon,"Come on, Dylan. Dylan!"
+1,9,2049.0,Valet,Valet,outie,otc_outside,It’s rolling.
+1,9,2052.0,Helly (on video),HelenaEagan,outie,media,"My name is Helena, and I’m an Eagan. So one of the things you learn growing up as an Eagan is that the workers…"
+1,9,2061.0,Event Coordinator,EventCoordinator,outie,otc_outside,We start in two minutes.
+1,9,2063.0,Event Coordinator,EventCoordinator,outie,otc_outside,Good luck.
+1,9,2065.0,Natalie,Natalie,unsevered,otc_outside,I’ll tee you up. Just stick to the talking points. Use the line about how you see your Innie as your sister.
+1,9,2071.0,Natalie,Natalie,unsevered,otc_outside,They’ll love that.
+1,9,2074.0,Natalie,Natalie,unsevered,otc_outside,It’s gonna be great.
+1,9,2120.0,Patton,Patton,outie,otc_outside,She’s not in the baby room.
+1,9,2123.0,Mark,MarkInnie,innie,otc_outside,Have all these rooms been checked?
+1,9,2127.0,Patton,Patton,outie,otc_outside,Thank God.
+1,9,2129.0,Patton,Patton,outie,otc_outside,"Devon! I got her! Devon, she’s here! I found her. I found your child. I’m the one who found her!"
+1,9,2151.0,Milchick,SethMilchick,unsevered,inside_lumon,Dylan! Dylan!
+1,9,2156.0,Natalie,Natalie,unsevered,otc_outside,"…improvements in morale, a happier workplace."
+1,9,2160.0,Natalie,Natalie,unsevered,otc_outside,"As with any transformative technology, there have been setbacks. Bumps in the road."
+1,9,2165.0,Natalie,Natalie,unsevered,otc_outside,But I’m here tonight to tell you that we are on the verge of a revolution. A kind and empathetic revolution that puts the human being at the center of industry…
+1,9,2174.0,Helly,HellyR,innie,otc_outside,"Oh, my God!"
+1,9,2179.0,Helly,HellyR,innie,otc_outside,What are you talking about?
+1,9,2182.0,Cobel,HarmonyCobel,unsevered,otc_outside,"It is you, isn’t it?"
+1,9,2187.0,Helly,HellyR,innie,otc_outside,I’m gonna kill your company.
+1,9,2190.0,Cobel,HarmonyCobel,unsevered,otc_outside,Your company!
+1,9,2192.0,Cobel,HarmonyCobel,unsevered,otc_outside,Who the hell do you think you are? No. Your friends are gonna suffer. Mark will suffer.
+1,9,2201.0,Cobel,HarmonyCobel,unsevered,otc_outside,"You’ll be long gone, but we will keep them alive, in pain."
+1,9,2209.0,Event Coordinator,EventCoordinator,outie,otc_outside,You’re on.
+1,9,2210.0,Natalie,Natalie,unsevered,otc_outside,"…decided that we could do better. He may never have seen a severance chip in his lifetime, but it represents his gentle and elegant vision made manifest."
+1,9,2221.0,Natalie,Natalie,unsevered,otc_outside,"But why don’t we hear from someone who can tell us all about it firsthand? Ladies and gentlemen, our guest of honor, Helena Eagan."
+1,9,2238.0,Helly,HellyR,innie,otc_outside,"Thank you, Natalie."
+1,9,2270.0,Mark,MarkInnie,innie,otc_outside,Devon!
+1,9,2276.0,Helly,HellyR,innie,otc_outside,My name is Helly R. I’m an Innie.
+1,9,2281.0,Helly,HellyR,innie,otc_outside,And everything they’ve told you about severance is a lie!
+1,9,2284.0,Mark,MarkInnie,innie,otc_outside,Devon!
+1,9,2288.0,Irving,IrvingInnie,innie,otc_outside,Burt!
+1,9,2291.0,Irving,IrvingInnie,innie,otc_outside,Burt!
+1,9,2292.0,Helly,HellyR,innie,otc_outside,"No, no, no. Listen, we’re not happy. We’re miserable."
+1,9,2297.0,Irving,IrvingInnie,innie,otc_outside,Burt!
+1,9,2302.0,Helly,HellyR,innie,otc_outside,They torture us down there!
+1,9,2304.0,Irving,IrvingInnie,innie,otc_outside,Burt!
+1,9,2305.0,Mark,MarkInnie,innie,otc_outside,Devon! Please!
+1,9,2309.0,Helly,HellyR,innie,otc_outside,We’re prisoners!
+1,9,2311.0,Mark,MarkInnie,innie,otc_outside,She’s alive!
+1,9,2315.0,Irving,IrvingInnie,innie,otc_outside,Burt!
